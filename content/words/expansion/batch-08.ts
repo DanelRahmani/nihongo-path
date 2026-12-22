@@ -67,7 +67,7 @@ export const BATCH_08: Word[] = [
   x("1176780", "[演|えん]じる", "verb", "to play (a role), to act", "hobbies", "ichidan"),
   // moved to the lessons (n3-relations/to-iu-no-wa): 1481920 うるさい
   // moved to the lessons (n4-giving-voice/te-ageru-kureru-morau): 1599390 [直|なお]す
-  x("1586420", "[暖|あたた]かい", "i-adj", "warm, mild (weather, a room)", "nature"),
+  // moved to the lessons (n3-attitude/marude): 1586420 [暖|あたた]かい
   x("1394600", "ようやく", "adverb", "finally, at last; barely", "everyday"),
   // moved to the lessons (n4-plans/te-shimau): 1208000 [割|わ]る
   x("1435380", "[定|さだ]める", "verb", "to decide, to set, to establish", "everyday", "ichidan"),
@@ -101,7 +101,7 @@ export const BATCH_08: Word[] = [
   // moved to the lessons (n3-degree/bakari): 1505260 [文句|もんく]
   x("1533130", "[免許|めんきょ]", "noun", "licence, permit (e.g. driving)", "everyday"),
   x("1550880", "[離婚|りこん]", "noun", "divorce (する: to divorce)", "people"),
-  x("1583640", "[夫婦|ふうふ]", "noun", "married couple, husband and wife", "people"),
+  // moved to the lessons (n3-attitude/you-ni-mieru): 1583640 [夫婦|ふうふ]
   x("1583840", "[文書|ぶんしょ]", "noun", "document, written text", "school-work"),
   x("1587070", "[生|い]かす", "verb", "to make good use of; to bring to life", "everyday", "godan"),
   // skipped: 2830705 [身体|しんたい] (near-duplicate of 体 からだ (batch 01); formal written word)

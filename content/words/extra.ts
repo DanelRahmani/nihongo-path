@@ -55,7 +55,6 @@ export const EXTRA_WORDS: Word[] = [
   noun("[苦労|くろう]", "hardship, trouble", "feelings"),
   noun("[仲良|なかよ]し", "close friends; being on good terms", "people"),
   noun("[八月|はちがつ]", "August", "time"),
-  iAdj("[明|あか]るい", "bright; cheerful", "everyday"),
   noun("[昨年|さくねん]", "last year (formal)", "time"),
   noun("[配達|はいたつ]", "delivery (する: to deliver)", "everyday"),
   noun("[谷|たに]", "valley", "nature"),

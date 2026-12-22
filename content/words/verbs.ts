@@ -236,4 +236,11 @@ export const VERBS: Word[] = [
   verb("[編|あ]む", "godan", "to knit", "hobbies"),
   verb("[間違|まちが]える", "ichidan", "to make a mistake, to get wrong", "school-work"),
   verb("[支|ささ]える", "ichidan", "to support, to hold up", "people"),
+  // Attitude, inference and intention (unit 十九)
+  verb("やめる", "ichidan", "to stop (doing), to give up", "everyday"),
+  verb("かまう", "godan", "to mind, to care (てもかまわない: I don't mind if)", "everyday"),
+  verb("[限|かぎ]る", "godan", "to limit (とはかぎらない: not necessarily)", "everyday"),
+  verb("[似|に]る", "ichidan", "to look like, to be alike (にている)", "everyday"),
+  verb("[隠|かく]す", "godan", "to hide (something)", "everyday"),
+  verb("[止|と]める", "ichidan", "to stop (something), to park", "travel"),
 ];

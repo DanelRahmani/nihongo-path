@@ -3,6 +3,7 @@ import { hiragana } from "@/content/lessons/hiragana";
 import { katakana } from "@/content/lessons/katakana";
 import { n3Degree } from "@/content/lessons/n3-degree";
 import { n3States } from "@/content/lessons/n3-states";
+import { n3Attitude } from "@/content/lessons/n3-attitude";
 import { n3Reasons } from "@/content/lessons/n3-reasons";
 import { n3Relations } from "@/content/lessons/n3-relations";
 import { n3Time } from "@/content/lessons/n3-time";
@@ -172,6 +173,14 @@ export const UNITS: Unit[] = [
     titleJp: "[様子|ようす]",
     description: "Childish and forgetful, tending to and a touch of, left just as it is, half done and nearly, all the way and too much to finish, doing it over, and each other.",
     lessons: n3States,
+  },
+  {
+    slug: "n3-attitude",
+    kind: "grammar",
+    title: "Attitude, inference and intention",
+    titleJp: "[態度|たいど]",
+    description: "Trying to and refusing to, pretending, it must be, ought to and ought not to, that's how it is and how it used to be, the thing to do and no need to, without doing and can't help doing, getting to do it with thanks, the rule and your own rule, a half-hearted yes and not necessarily, just as if, how it looks and a vague feeling, even though with blame, and I don't mind if and whether or not.",
+    lessons: n3Attitude,
   },
 ];
 

@@ -628,4 +628,15 @@ export const NOUNS: Word[] = [
   noun("[互|たが]い", "each other (お互いに: to each other)", "people"),
   noun("おもちゃ", "toy", "hobbies"),
   noun("[都合|つごう]", "convenience, circumstances (つごうがわるい: it doesn't suit)", "everyday"),
+  // Attitude, inference and intention (unit 十九)
+  noun("[違|ちが]い", "difference; mistake (にちがいない: it must be)", "language"),
+  noun("ふり", "pretence, show (ふりをする: to pretend)", "everyday"),
+  noun("[年寄|としよ]り", "elderly person (お年寄り)", "people"),
+  noun("くせ", "habit, quirk (くせに: even though, said to blame someone)", "language"),
+  noun("[夫婦|ふうふ]", "married couple, husband and wife", "people"),
+  noun("[命令|めいれい]", "order, command (する: to order)", "people"),
+  noun("[昼|ひる]", "daytime, noon", "time"),
+  noun("ごみ", "rubbish, litter", "home"),
+  noun("[毎月|まいつき]", "every month", "time"),
+  noun("ネット", "the internet, the net", "hobbies"),
 ];

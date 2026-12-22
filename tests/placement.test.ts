@@ -9,7 +9,7 @@ const BANDS = placementBands();
 describe("the bands", () => {
   it("are the units after the kana, in path order, two lesson-quiz questions each, typed in Japanese", () => {
     expect(BANDS.map((b) => b.unit)).toEqual(UNITS.map((u) => u.slug).filter((s) => s !== "hiragana" && s !== "katakana"));
-    expect(BANDS).toHaveLength(17);
+    expect(BANDS).toHaveLength(18);
     for (const b of BANDS) {
       expect(b.questions, b.unit).toHaveLength(PER_BAND);
       expect(new Set(b.questions.map((q) => q.prompt)).size, b.unit).toBe(PER_BAND);
@@ -58,6 +58,8 @@ describe("the bands", () => {
         "n3-degree/ba-hodo: With ば〜ほど (use [聞|き]く): “The more I listen to this song, the more I like it”: この[歌|うた]は＿、[好|す]きになる。",
         "n3-states/gachi-gimi: Polite, with がち (use [休|やす]む): “He's been missing a lot of school lately”: [彼|かれ]は[最近|さいきん]、[学校|がっこう]を＿。",
         "n3-states/mama: With まま (use [着|き]る): “I was tired and fell asleep with my coat on”: [疲|つか]れて、[上着|うわぎ]を＿[寝|ね]てしまった。",
+        "n3-attitude/you-to-suru: Polite past, with ようとする (use [乗|の]る): “I tried to catch the last bus, but I didn't make it”: [最後|さいご]のバスに＿が、[間|ま]に[合|あ]いませんでした。",
+        "n3-attitude/zuni: Polite, with ずにはいられない (use [読|よ]む): “With this novel, I can't help reading on to the end”: この[小説|しょうせつ]は、[最後|さいご]まで＿。",
       ]
     `);
   });

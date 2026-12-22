@@ -155,7 +155,7 @@ export const BATCH_07: Word[] = [
   x("1444610", "[渡|わた]す", "verb", "to hand over, to pass; to lay across (a bridge)", "everyday", "godan"),
   x("1199890", "[壊|こわ]す", "verb", "to break, to destroy", "everyday", "godan"),
   // moved to the lessons (n4-plans/te-oku): 1299680 [皿|さら]
-  x("1426250", "[昼|ひる]", "noun", "noon, daytime; lunch (casual)", "time"),
+  // moved to the lessons (n3-attitude/marude): 1426250 [昼|ひる]
   x("1602120", "[日々|ひび]", "noun", "days, daily life; day after day", "time"),
   x("1539080", "[優|すぐ]れる", "verb", "to be excellent, to surpass", "everyday", "ichidan"),
   x("1502630", "ものすごい", "i-adj", "tremendous, incredible (casual)", "everyday"),
@@ -206,7 +206,7 @@ export const BATCH_07: Word[] = [
   x("1123750", "ボウル", "noun", "bowl", "home"),
   x("1333330", "[襲|おそ]う", "verb", "to attack; to hit, to strike (of a disaster)", "everyday", "godan"),
   x("1375040", "[勢|いきお]い", "noun", "force, momentum", "everyday"),
-  x("1279680", "[構|かま]う", "verb", "to mind, to care about (mostly negative: not to mind)", "everyday", "godan"),
+  // moved to the lessons (n3-attitude/temo-kamawanai): 1279680 [構|かま]う
   x("1574550", "だます", "verb", "to trick, to deceive", "everyday", "godan"),
   x("1447000", "[投|な]げる", "verb", "to throw", "hobbies", "ichidan"),
   x("1475480", "[薄|うす]い", "i-adj", "thin; weak (of taste), pale", "everyday"),

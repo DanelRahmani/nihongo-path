@@ -2,7 +2,7 @@
 
 A brief for a fresh session. Read this file, then `CLAUDE.md` (Progress: Next, the JLPT Phase 1 entry under Built, Decisions, Waiting on the owner), `AGENTS.md`, `content/STYLE.md` (all of it; §6 before touching `lib/romaji.ts` or `lib/markup.ts`), `docs/PLAN-jlpt-phase1.md` (the owner's rules, which still apply) and `docs/jlpt-writer-spec.md` (the spec every lesson writer follows). Stop at the end of the phase and report; Phase 3 (N2) starts only when the owner says so.
 
-**Status (2026-12-22):** units 十四–十八 are done (48 lessons). Next: 十九 `n3-attitude` (14 lessons), the last one, as planned in `docs/jlpt-phase2-inventory.md`. For a native speaker, from 十七: あまり暑くて beside あまりに暑くて; もし…ても where the card wants たとえ; 全然 where the card wants なかなか; こちらこそ followed by 本当に助かりました. From 十八: 日を決め直そう; 分からないところを聞き合おう (or 質問し合おう, 教え合おう); 食べかけパン as the ✗.
+**Status (2026-12-22):** all six units, 十四–十九, are done (62 lessons). Phase 2 is finished; Phase 3 starts only when the owner says so. The plan is in `docs/jlpt-phase2-inventory.md`. For a native speaker, from 十七: あまり暑くて beside あまりに暑くて; もし…ても where the card wants たとえ; 全然 where the card wants なかなか; こちらこそ followed by 本当に助かりました. From 十八: 日を決め直そう; 分からないところを聞き合おう (or 質問し合おう, 教え合おう); 食べかけパン as the ✗. From 十九: おいしいに違いないよ in a casual chat and 好きじゃないことはない (both `needsReview`); 部屋が広いように見えます beside 広く見えます; ことだ cards where んだ or ほうがいい can also be said; ちょうど accepted for まるで; かまいません cards that test only the ending.
 
 ## The owner's goal and rules
 

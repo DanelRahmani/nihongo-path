@@ -66,7 +66,7 @@ export const BATCH_01: Word[] = [
   x("2643970", "だって", "conjunction", "but, because (casual); even", "language"),
   x("1316300", "[時代|じだい]", "noun", "period, era, the times", "time"),
   x("1002290", "お[前|まえ]", "pronoun", "you (rough, to equals or juniors)", "people"),
-  x("1310680", "やめる", "verb", "to stop, to quit", "everyday", "ichidan"),
+  // moved to the lessons (n3-attitude/furi-wo-suru): 1310680 やめる
   // skipped: 1633260 [高|たか] (rare reading (amount); small sense for a learner)
   x("1188370", "なんて", "adverb", "what a ...!; such a thing as; what?", "language"),
   x("1203260", "[他|ほか]", "noun", "other, another; besides", "everyday"),
@@ -161,7 +161,7 @@ export const BATCH_01: Word[] = [
   x("1516750", "[放送|ほうそう]", "noun", "broadcast (する: to broadcast)", "hobbies"),
   // moved to the lessons (n3-reasons/wake-dewa-nai): 1584930 あまり
   // skipped: 2021030 とる (artefact: とる kana form is 取る, 撮る, 採る and more)
-  x("1093020", "ネット", "noun", "the Internet, the net; network", "hobbies"),
+  // moved to the lessons (n3-attitude/nai-koto-wa-nai): 1093020 ネット
   x("1211510", "[完全|かんぜん]", "na-adj", "perfect, complete", "everyday"),
   x("1225130", "[技術|ぎじゅつ]", "noun", "technology; technique, skill", "school-work"),
   x("1258520", "[研究|けんきゅう]", "noun", "research, study (する: to research)", "school-work"),
@@ -242,7 +242,7 @@ export const BATCH_01: Word[] = [
   x("1298800", "[撮影|さつえい]", "noun", "filming, shooting (する: to film)", "hobbies"),
   // skipped: 1320300 [室|しつ] (mostly a suffix (-room))
   x("1451210", "[動|うご]く", "verb", "to move; to work, to run (a machine)", "everyday", "godan"),
-  x("1314600", "[似|に]る", "verb", "to resemble, to look like", "everyday", "ichidan"),
+  // moved to the lessons (n3-attitude/marude): 1314600 [似|に]る
   x("1153930", "[安全|あんぜん]", "noun", "safety; safe", "everyday"),
   x("1223340", "[記念|きねん]", "noun", "commemoration, memento (する: to commemorate)", "everyday"),
   x("1254380", "[決定|けってい]", "noun", "decision (する: to decide)", "everyday"),

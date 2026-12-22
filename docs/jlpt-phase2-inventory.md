@@ -328,14 +328,14 @@ Levels: B = Bunpro, S = JLPT Sensei. "-" = not on that list at N3.
 | furi-wo-suru | ふりをする | N3 | N3 |
 | ni-chigainai | に違いない | N3 | N3 |
 | beki | べき / べきではない | N3 | N3 |
-| mono-da | ものだ / たものだ | N3 | - / N3 |
-| koto-da | ことだ / ことはない | N3 | N3 |
+| mono-da | ものだ / たものだ | N3 | N2 / N3 |
+| koto-da | ことだ / ことはない | N3 | N2 / N3 |
 | zuni | ずに / ずにはいられない | N3 | N3 |
 | sasete-morau | させてもらう | N3 | - |
 | koto-ni-natte-iru | ことになっている / ことにしている | N2 / - | N3 / - |
 | nai-koto-wa-nai | ないことはない / とは限らない | N3 | N3 |
 | marude | まるで〜ようだ・みたいだ | N3 | N3 |
-| you-ni-mieru | ように見える / ような気がする | - / N3 | N3 |
+| you-ni-mieru | ように見える / ような気がする | - (にみえる N4) / N3 | N3 |
 | kuse-ni | くせに | N3 | N3 |
 | temo-kamawanai | てもかまわない / ても〜なくても | N3 | N3 |
 

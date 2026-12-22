@@ -85,7 +85,7 @@ export const BATCH_06: Word[] = [
   x("1591660", "[共同|きょうどう]", "noun", "joint, shared (する: to work together)", "school-work"),
   x("1467720", "[熱|あつ]い", "i-adj", "hot (to the touch); passionate", "everyday"),
   // skipped: 1584690 [面|つら] (homograph; rude word for face; bare 面 is read めん)
-  x("1310670", "[止|と]める", "verb", "to stop (something), to park", "everyday", "ichidan"),
+  // moved to the lessons (n3-attitude/temo-kamawanai): 1310670 [止|と]める
   // skipped: 1598820 とどめる (reading check)
   // moved to the lessons (n3-relations/wo-hajime): 1015840 アジア
   x("1590145", "[影|かげ]", "noun", "shadow", "nature"),
@@ -215,7 +215,7 @@ export const BATCH_06: Word[] = [
   // skipped: 1445650 [奴隷|どれい] (sensitive term (slave); rare at this level)
   x("1449210", "[当日|とうじつ]", "noun", "the day itself, that very day", "time"),
   x("1466950", "どうしても", "adverb", "by all means, no matter what; (with a negative) just can't", "everyday"),
-  x("1532160", "[命令|めいれい]", "noun", "order, command (する: to order)", "everyday"),
+  // moved to the lessons (n3-attitude/kuse-ni): 1532160 [命令|めいれい]
   x("1550020", "[理想|りそう]", "noun", "ideal", "feelings"),
   x("1576200", "[一生|いっしょう]", "noun", "whole life, a lifetime", "time"),
   x("1611750", "[見|み]た[目|め]", "noun", "appearance, looks", "everyday"),

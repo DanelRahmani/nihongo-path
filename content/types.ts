@@ -68,7 +68,7 @@ export type Block =
   | { type: "table"; caption?: Rich; headers: Rich[]; rows: Rich[][] }
   | { type: "callout"; kind: "mistake" | "culture" | "tip"; title?: string; text: Rich }
   | { type: "dialogue"; lines: DialogueLine[]; note?: Rich }
-  | { type: "link"; href: string; label: string; text?: Rich }
+  | { type: "link"; href: string; label: Rich; text?: Rich }
   | { type: "quiz"; questions: QuizQuestion[] };
 
 /** Which register a lesson's Japanese is in (content/STYLE.md §9). "neutral": single words only (kana lessons). */

@@ -428,6 +428,13 @@ Content rules: `content/STYLE.md`. Before changing the reading engine (`lib/roma
   - 直す is N4: Bunpro lists it in kana (なおす, N4), JLPT Sensei at N3. The plan had it as missing from Bunpro. まま is N3 (Sensei N4).
   - Little or no cloze practice for verb stem + っぽい, ないまま and most of 切れない (another pattern fits the gap); their quizzes cover them.
   - Checked: 1,028 tests, typecheck, lint, build, check-words (the 23 known findings), three lessons at 375 px. 2,080 cloze cards.
+- **JLPT Phase 2, unit 十九 `n3-attitude` (2026-12-22):** 14 lessons, 25 topics: ようとする, ふりをする, に違いない, べき, ものだ, ことだ/ことはない, ずに, させてもらう, ことになっている, ないことはない/とは限らない, まるで, ように見える, くせに, てもかまわない. The last unit of Phase 2 (62 lessons).
+  - Two Opus writers, seven lessons each; one Sonnet review of the whole unit (6 errors, 5 should-fix, 8 polish), applied by the orchestrating session except S3: the かまいません cards keep testing the ending, because いい would fit a wider gap.
+  - Cards excluded where another pattern fits: べきだった (んだった), ものだ (べきだ), うちでは…ことになっている (している).
+  - Levels: ことになっている is N2 (Bunpro; Sensei N3). ように見える is N3 from Sensei (Bunpro has only にみえる, N4). ものだ and ことだ are N3 on Bunpro, N2 on Sensei: the inventory had Sensei's level wrong for both.
+  - The word-to-lesson index test's ceiling went from 60 to 64 KB; it is almost full.
+  - Found at 375 px: furigana markup in a link block's label showed raw (this unit's ように見える and five older lessons: uchi-ni, te-hoshii, garu, to-omou, dareka-daremo). `LessonRenderer` now draws labels as rich text, like the line under them. Labels still aren't in the corpus snapshot.
+  - Checked: 1,042 tests, typecheck, lint, build, check-words (the 23 known findings), stroke counts of all 656 kanji; all 14 lessons, /grammar, /placement, /cloze and /register at 375 px without sideways scrolling. 2,335 cloze cards, 18 placement bands. Not done: `npm run a11y` (Playwright's Chromium isn't installed here).
 
 ### Decisions
 - 2026-10-27: the owner asked to push JLPT Phase 1 to main. main held GitHub pull request #2's merge commit (e37c33f, tree equal to 1df6d1d), so main got a merge commit (eec9d9b, tree equal to `features` at 3cb01c2) and `features` was fast-forwarded to it. Nothing force-pushed.

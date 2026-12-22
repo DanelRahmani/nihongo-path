@@ -37,7 +37,7 @@ export const BATCH_03: Word[] = [
   // skipped: 1321140 [実施|じっし] (formal, official-notice vocabulary)
   x("1420970", "[地球|ちきゅう]", "noun", "the Earth, the globe", "nature"),
   x("1471560", "[馬|うま]", "noun", "horse", "nature"),
-  x("1487400", "[必|かなら]ず", "adverb", "without fail, always, surely", "everyday"),
+  // moved to the lessons (n3-attitude/nai-koto-wa-nai): 1487400 [必|かなら]ず
   x("1495060", "[不明|ふめい]", "na-adj", "unknown, unclear", "everyday"),
   x("1540150", "[友人|ゆうじん]", "noun", "friend (a little formal)", "people"),
   // moved to the lessons (n4-giving-voice/causative): 1531190 [娘|むすめ]
@@ -233,7 +233,7 @@ export const BATCH_03: Word[] = [
   x("1427900", "[張|は]る", "verb", "to stretch, to spread; to put up (a tent)", "everyday", "godan"),
   // skipped: 1370860 たれ (artefact: spells the ending of たれる; the sauce sense is minor)
   x("1365990", "[進|すす]める", "verb", "to move forward, to advance", "everyday", "ichidan"),
-  x("1170650", "[隠|かく]す", "verb", "to hide (something)", "everyday", "godan"),
+  // moved to the lessons (n3-attitude/you-ni-mieru): 1170650 [隠|かく]す
   x("1078830", "テーマ", "noun", "theme, topic", "school-work"),
   // skipped: 1094900 ハイ (na-adj 'high (spirits)': a katakana artefact of はい 'yes' and 'high-' compounds)
   x("1154120", "[安定|あんてい]", "noun", "stability (する: to become stable)", "everyday"),

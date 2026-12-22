@@ -28,6 +28,8 @@ export const FUNCTION_WORDS = new Set([
   ..."かな かしら".split(" "),
   // さえ (even), こそ (emphasis), ほど (extent), and なんか / なんて after a noun or clause (casual など).
   ..."さえ こそ ほど なんか なんて".split(" "),
+  // もん (もの in speech: そう いう もん だ), べき (ought to) after a plain verb, and すべき, する's shorter form of するべき.
+  ..."もん べき すべき".split(" "),
 ]);
 
 /**
@@ -109,6 +111,8 @@ function naiContractions(neg: Jp): [Jp, string][] {
     [`${neg}で`, "naide"],
     [`${stem}なきゃ`, "nakya"],
     [`${stem}なくちゃ`, "nakucha"],
+    // ずに (without doing): [食|た]べずに; する is せずに.
+    [`${stem === "し" ? "せ" : stem}ずに`, "zuni"],
   ];
 }
 

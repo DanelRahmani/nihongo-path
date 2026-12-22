@@ -46,7 +46,7 @@ export const BATCH_02: Word[] = [
   x("1272780", "[光|ひかり]", "noun", "light", "nature"),
   // moved to the lessons (n3-reasons/wake-da): 1333500 [週間|しゅうかん]
   // moved to the lessons (n3-relations/ni-taishite): 1394800 [全|まった]く
-  x("1455280", "[特別|とくべつ]", "na-adj", "special", "everyday"),
+  // moved to the lessons (n3-attitude/sasete-morau): 1455280 [特別|とくべつ]
   x("1482340", "[番組|ばんぐみ]", "noun", "(TV or radio) programme", "hobbies"),
   x("1581180", "[全国|ぜんこく]", "noun", "the whole country", "places"),
   // moved to the lessons (n4-plans/noni-purpose): 1207590 かかる
@@ -185,9 +185,9 @@ export const BATCH_02: Word[] = [
   // skipped: 1606800 [割|わ]り (割り is an artefact of compounds (割り算, 割り箸); 割 is a ratio)
   x("1365980", "[進|すす]む", "verb", "to advance, go forward", "everyday", "godan"),
   x("1251880", "つながる", "verb", "to be connected", "everyday", "godan"),
-  x("1264640", "[限|かぎ]る", "verb", "to limit, restrict", "everyday", "godan"),
+  // moved to the lessons (n3-attitude/nai-koto-wa-nai): 1264640 [限|かぎ]る
   x("1594400", "しっかり", "adverb", "firmly, reliably (する: to be firm)", "everyday"),
-  x("1594060", "[幸|しあわ]せ", "noun", "happiness, good luck", "feelings"),
+  // moved to the lessons (n3-attitude/nai-koto-wa-nai): 1594060 [幸|しあわ]せ
   x("1153890", "[安心|あんしん]", "noun", "relief, peace of mind (する: to feel relieved)", "feelings"),
   x("1406030", "そのまま", "adverb", "as it is, unchanged", "everyday"),
   x("1075900", "タイトル", "noun", "title", "hobbies"),
@@ -233,7 +233,7 @@ export const BATCH_02: Word[] = [
   x("1365520", "[身|み]", "noun", "body, oneself", "body"),
   x("1399610", "[想像|そうぞう]", "noun", "imagination (する: to imagine)", "feelings"),
   x("1413180", "[大会|たいかい]", "noun", "tournament, competition; convention", "hobbies"),
-  x("1413660", "[大好|だいす]き", "na-adj", "loved, liked very much", "feelings"),
+  // moved to the lessons (n3-attitude/kuse-ni): 1413660 [大好|だいす]き
   // moved to the lessons (n3-relations/ni-taishite): 1451470 [動物|どうぶつ]
   x("1478620", "[判断|はんだん]", "noun", "judgement (する: to judge)", "school-work"),
   x("1217110", "がん", "noun", "cancer", "body"),

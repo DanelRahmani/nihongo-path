@@ -85,6 +85,7 @@ const FORM_LABELS: Record<string, string> = {
   attributive: "attributive form",
   sa: "さ noun",
   naide: "ないで (don't …; without …)",
+  zuni: "ずに (without …)",
   nakya: "なきゃ (casual なければ: must)",
   nakucha: "なくちゃ (casual なくては: must)",
   tari: "たり (doing things like …)",

@@ -64,6 +64,7 @@ Same order as the exemplar:
 - "Fix it" lines whose ✗ is good Japanese (歩きしかない: a noun + しかない), and fixes the lesson itself teaches missing from the answers (the short form, ばっかり, the polite version).
 - Fewer than 4 examples **per word** when one lesson teaches several (six adverbs need four lines each), and a table row or quiz form (たとえ + い-adjective) with no example line.
 - A false "needs a negative" or "belittles" rule: まったく takes positives (まったく同じ), なんか can just suggest.
+- The は-less forms (ずにいられない, ないことない) and ようともしない missing from the answers.
 
 ## Japanese rules (STYLE.md has the full text)
 

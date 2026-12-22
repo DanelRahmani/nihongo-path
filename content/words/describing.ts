@@ -159,4 +159,13 @@ export const DESCRIBING: Word[] = [
   iAdj("[白|しろ]い", "white", "everyday"),
   w("adverb", "やっと", "at last, finally", "time"),
   naAdj("[無理|むり]", "impossible, unreasonable (無理をする: to overdo it)", "everyday"),
+  // Attitude, inference and intention (unit 十九)
+  naAdj("[特別|とくべつ]", "special", "everyday"),
+  naAdj("[幸|しあわ]せ", "happy, fortunate", "feelings"),
+  naAdj("[大好|だいす]き", "loved, liked very much", "feelings"),
+  iAdj("[明|あか]るい", "bright; cheerful", "everyday"),
+  iAdj("[暖|あたた]かい", "warm (of weather, a room)", "nature"),
+  w("adverb", "まるで", "just like, just as if (with ようだ, みたいだ)", "language"),
+  w("adverb", "[必|かなら]ずしも", "(not) necessarily", "language"),
+  w("adverb", "[必|かなら]ず", "without fail, for certain", "everyday"),
 ];

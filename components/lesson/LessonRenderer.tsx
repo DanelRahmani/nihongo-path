@@ -196,7 +196,7 @@ function BlockView({ block, lessonKey, next }: { block: Block; lessonKey: string
           )}
         >
           <span>
-            <span className="block font-medium group-hover:text-accent">{block.label}</span>
+            <Rich text={block.label} className="block font-medium group-hover:text-accent" />
             {block.text && <Rich text={block.text} className="mt-1 block text-sm text-ink-2" />}
           </span>
           <span

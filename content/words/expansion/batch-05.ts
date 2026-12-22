@@ -111,7 +111,7 @@ export const BATCH_05: Word[] = [
   x("1212470", "[感染|かんせん]", "noun", "infection (する: to get infected)", "body"),
   x("1212480", "[感想|かんそう]", "noun", "impressions, thoughts (on something)", "feelings"),
   x("1215910", "[関西|かんさい]", "noun", "Kansai (region around Osaka and Kyoto)", "places"),
-  x("1216280", "まるで", "adverb", "just like, as if; (not) at all", "language"),
+  // moved to the lessons (n3-attitude/marude): 1216280 まるで
   x("1236200", "[強化|きょうか]", "noun", "strengthening (する: to strengthen)", "everyday"),
   // skipped: 1317770 [自殺|じさつ] (sensitive term)
   x("1317970", "[自信|じしん]", "noun", "self-confidence", "feelings"),

@@ -236,7 +236,7 @@ export const BATCH_04: Word[] = [
   x("1578700", "[工場|こうじょう]", "noun", "factory", "places"),
   // moved to the lessons (n4-seeming/to-iu): 1600160 [値段|ねだん]
   x("1191680", "[嫁|よめ]", "noun", "bride; daughter-in-law; (casual) my wife", "people"),
-  x("1369900", "ごみ", "noun", "trash, garbage", "home"),
+  // moved to the lessons (n3-attitude/koto-ni-natte-iru): 1369900 ごみ
   x("1324520", "[弱|よわ]い", "i-adj", "weak", "everyday"),
   x("1324320", "もしくは", "conjunction", "or (formal, written)", "language"),
   x("1070830", "ストーリー", "noun", "story, plot", "hobbies"),

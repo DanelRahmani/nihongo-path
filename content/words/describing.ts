@@ -152,5 +152,6 @@ export const DESCRIBING: Word[] = [
   iAdj("[素晴|すば]らしい", "wonderful, splendid", "feelings"),
   w("adverb", "[別|べつ]に", "(not) particularly (with a negative); separately", "language"),
   iAdj("[悲|かな]しい", "sad", "feelings"),
+  iAdj("[羨|うらや]ましい", "envious, jealous", "feelings"),
   w("adverb", "あまりに", "too (much), excessively", "language"),
 ];

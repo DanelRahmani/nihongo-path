@@ -45,7 +45,7 @@ export const BATCH_03: Word[] = [
   x("1310600", "よす", "verb", "to stop (doing), to give up (casual)", "everyday", "godan"),
   // moved to the lessons (n5-essentials/dake-shika): 1512130 [返|かえ]す
   // moved to the lessons (n4-plans/te-miru): 1604130 [祭|まつ]り
-  x("1232870", "[許|ゆる]す", "verb", "to allow, to permit; to forgive", "everyday", "godan"),
+  // moved to the lessons (n3-degree/sae): 1232870 [許|ゆる]す
   x("1486360", "[美|うつく]しい", "i-adj", "beautiful", "feelings"),
   // skipped: 1581630 [値|あたい] (rare reading; the lessons' everyday word for price is ね)
   // moved to the lessons (n3-reasons/ni-yotte): 1580290 [少女|しょうじょ]

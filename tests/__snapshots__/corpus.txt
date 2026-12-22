@@ -5214,7 +5214,9 @@
 難しいよ。まだ子供の本さえ読めないんだ。 | むずかしい よ。 まだ こども の ほん さえ よめない ん だ。 | muzukashii yo. mada kodomo no hon sae yomenai n da.
 大丈夫。毎日続けさえすれば、読めるようになるよ。 | だいじょうぶ。 まいにち つづけ さえ すれば、 よめる よう に なる よ。 | daijoubu. mainichi tsuzuke sae sureba, yomeru you ni naru yo.
 さえしない | さえ しない | sae shinai
+さえもしない | さえ も しない | sae mo shinai
 にさえ | に さえ | ni sae
+にさえも | に さえ も | ni sae mo
 さえあれば | さえ あれば | sae areba
 押しさえすれば | おし さえ すれば | oshi sae sureba
 休みさえすれば治りますよ。 | やすみ さえ すれば なおります よ。 | yasumi sae sureba naorimasu yo.
@@ -5253,9 +5255,13 @@
 こそは | こそ は | koso wa
 こちらこそ | こちら こそ | kochira koso
 私こそ | わたし こそ | watashi koso
+いいえ、こちらこそ | いいえ、 こちら こそ | iie, kochira koso
+いえ、こちらこそ | いえ、 こちら こそ | ie, kochira koso
 大切だからこそ | たいせつ だ から こそ | taisetsu da kara koso
 大切なものだからこそ | たいせつ な もの だ から こそ | taisetsu na mono da kara koso
+私にとって大切だからこそ | わたし にとって たいせつ だ から こそ | watashi nitotte taisetsu da kara koso
 信じているからこそ | しんじて いる から こそ | shinjite iru kara koso
+信じるからこそ | しんじる から こそ | shinjiru kara koso
 好きだからこそ、毎日続けられる。 | すき だ から こそ、 まいにち つづけられる。 | suki da kara koso, mainichi tsuzukerareru.
 
 ## n3-degree/hodo
@@ -5281,6 +5287,14 @@
 私は兄ほど背が高くないです。 | わたし は あに ほど せ が たかくない です。 | watashi wa ani hodo se ga takakunai desu.
 この店のラーメンは、前ほどおいしくありません。 | この みせ の ラーメン は、 まえ ほど おいしく ありません。 | kono mise no raamen wa, mae hodo oishiku arimasen.
 この店のラーメンは、前ほどおいしくない。 | この みせ の ラーメン は、 まえ ほど おいしくない。 | kono mise no raamen wa, mae hodo oishikunai.
+一時間ほど待ちました。 | いちじかん ほど まちました。 | ichijikan hodo machimashita.
+一時間ほど待った。 | いちじかん ほど まった。 | ichijikan hodo matta.
+五分ほど歩けば、駅です。 | ごふん ほど あるけば、 えき です。 | gofun hodo arukeba, eki desu.
+五分ほど歩けば、駅だ。 | ごふん ほど あるけば、 えき だ。 | gofun hodo arukeba, eki da.
+学生が三十人ほど来た。 | がくせい が さんじゅうにん ほど きた。 | gakusei ga sanjuunin hodo kita.
+学生が三十人ほど来ました。 | がくせい が さんじゅうにん ほど きました。 | gakusei ga sanjuunin hodo kimashita.
+来月、一週間ほど休みます。 | らいげつ、 いっしゅうかん ほど やすみます。 | raigetsu, isshuukan hodo yasumimasu.
+来月、一週間ほど休む。 | らいげつ、 いっしゅうかん ほど やすむ。 | raigetsu, isshuukan hodo yasumu.
 今日は昨日より寒くない。 | きょう は きのう より さむくない。 | kyou wa kinou yori samukunai.
 今日は昨日ほど寒くない。 | きょう は きのう ほど さむくない。 | kyou wa kinou hodo samukunai.
 北海道の冬はどうだった？ | ほっかいどう の ふゆ は どう だった？ | hokkaidou no fuyu wa dou datta?
@@ -5289,10 +5303,17 @@
 すごかった。前が見えないほど降った日もあったよ。 | すごかった。 まえ が みえない ほど ふった ひ も あった よ。 | sugokatta. mae ga mienai hodo futta hi mo atta yo.
 眠れないほど | ねむれない ほど | nemurenai hodo
 ほど | ほど | hodo
+ほどは | ほど は | hodo wa
 高くなかったです | たかくなかった です | takakunakatta desu
 高くありませんでした | たかく ありません でした | takaku arimasen deshita
+高くはなかったです | たかく は なかった です | takaku wa nakatta desu
+高くはありませんでした | たかく は ありません でした | takaku wa arimasen deshita
 バスは電車ほど速くないです。 | バス は でんしゃ ほど はやくない です。 | basu wa densha hodo hayakunai desu.
 バスは電車ほど速くありません。 | バス は でんしゃ ほど はやく ありません。 | basu wa densha hodo hayaku arimasen.
+バスは電車ほど速くない。 | バス は でんしゃ ほど はやくない。 | basu wa densha hodo hayakunai.
+バスは電車ほど速くはないです。 | バス は でんしゃ ほど はやく は ない です。 | basu wa densha hodo hayaku wa nai desu.
+バスは電車ほど速くはありません。 | バス は でんしゃ ほど はやく は ありません。 | basu wa densha hodo hayaku wa arimasen.
+バスは電車ほど速くはない。 | バス は でんしゃ ほど はやく は ない。 | basu wa densha hodo hayaku wa nai.
 
 ## n3-degree/ba-hodo
 ば・ほど | ば・ほど | (label: no romaji)
@@ -5312,6 +5333,12 @@
 町は便利なら便利なほど、住みたい人が増える。 | まち は べんり なら べんり な ほど、 すみたい ひと が ふえる。 | machi wa benri nara benri na hodo, sumitai hito ga fueru.
 返事は早いほどいいです。 | へんじ は はやい ほど いい です。 | henji wa hayai hodo ii desu.
 返事は早いほどいいよ。 | へんじ は はやい ほど いい よ。 | henji wa hayai hodo ii yo.
+家賃は安いほどいい。 | やちん は やすい ほど いい。 | yachin wa yasui hodo ii.
+家賃は安いほどいいです。 | やちん は やすい ほど いい です。 | yachin wa yasui hodo ii desu.
+人が多いほど楽しいです。 | ひと が おおい ほど たのしい です。 | hito ga ooi hodo tanoshii desu.
+人が多いほど楽しいよ。 | ひと が おおい ほど たのしい よ。 | hito ga ooi hodo tanoshii yo.
+駅に近いほど、家賃が高くなる。 | えき に ちかい ほど、 やちん が たかく なる。 | eki ni chikai hodo, yachin ga takaku naru.
+駅に近いほど、家賃が高くなります。 | えき に ちかい ほど、 やちん が たかく なります。 | eki ni chikai hodo, yachin ga takaku narimasu.
 練習するにつれて、上手になってきた。 | れんしゅう する につれて、 じょうず に なって きた。 | renshuu suru nitsurete, jouzu ni natte kita.
 練習すればするほど、上手になる。 | れんしゅう すれば する ほど、 じょうず に なる。 | renshuu sureba suru hodo, jouzu ni naru.
 日本語の本は、読めば読むほど速く読めるようになるね。 | にほんご の ほん は、 よめば よむ ほど はやく よめる よう に なる ね。 | nihongo no hon wa, yomeba yomu hodo hayaku yomeru you ni naru ne.
@@ -5323,6 +5350,7 @@
 簡単なほど | かんたん な ほど | kantan na hodo
 話せば話すほど | はなせば はなす ほど | hanaseba hanasu hodo
 高ければ高いほど、よく売れる。 | たかければ たかい ほど、 よく うれる。 | takakereba takai hodo, yoku ureru.
+高いほど、よく売れる。 | たかい ほど、 よく うれる。 | takai hodo, yoku ureru.
 
 ## n3-degree/kurai-extent
 くらい | くらい | (label: no romaji)
@@ -5361,12 +5389,24 @@
 歩けないぐらい | あるけない ぐらい | arukenai gurai
 くらい言って | くらい いって | kurai itte
 ぐらい言って | ぐらい いって | gurai itte
+くらいは言って | くらい は いって | kurai wa itte
+ぐらいは言って | ぐらい は いって | gurai wa itte
 くらいです | くらい です | kurai desu
 ぐらいです | ぐらい です | gurai desu
+くらいですよ | くらい です よ | kurai desu yo
+ぐらいですよ | ぐらい です よ | gurai desu yo
 くらい作れる | くらい つくれる | kurai tsukureru
 ぐらい作れる | ぐらい つくれる | gurai tsukureru
 くらい作れるよ | くらい つくれる よ | kurai tsukureru yo
 ぐらい作れるよ | ぐらい つくれる よ | gurai tsukureru yo
+くらいは作れる | くらい は つくれる | kurai wa tsukureru
+ぐらいは作れる | ぐらい は つくれる | gurai wa tsukureru
+くらいは作れるよ | くらい は つくれる よ | kurai wa tsukureru yo
+ぐらいは作れるよ | ぐらい は つくれる よ | gurai wa tsukureru yo
+くらいなら作れる | くらい なら つくれる | kurai nara tsukureru
+ぐらいなら作れる | ぐらい なら つくれる | gurai nara tsukureru
+くらいなら作れるよ | くらい なら つくれる よ | kurai nara tsukureru yo
+ぐらいなら作れるよ | ぐらい なら つくれる よ | gurai nara tsukureru yo
 踊りたいくらいうれしかった。 | おどりたい くらい うれしかった。 | odoritai kurai ureshikatta.
 踊りたいぐらいうれしかった。 | おどりたい ぐらい うれしかった。 | odoritai gurai ureshikatta.
 踊りたいほどうれしかった。 | おどりたい ほど うれしかった。 | odoritai hodo ureshikatta.
@@ -5398,6 +5438,10 @@
 母は心配のあまり、夜も眠れませんでした。 | はは は しんぱい の あまり、 よる も ねむれません でした。 | haha wa shinpai no amari, yoru mo nemuremasen deshita.
 急ぐあまり、財布を忘れて出かけた。 | いそぐ あまり、 さいふ を わすれて でかけた。 | isogu amari, saifu o wasurete dekaketa.
 急ぐあまり、財布を忘れて出かけました。 | いそぐ あまり、 さいふ を わすれて でかけました。 | isogu amari, saifu o wasurete dekakemashita.
+考えすぎるあまり、何もできなかった。 | かんがえすぎる あまり、 なに も できなかった。 | kangaesugiru amari, nani mo dekinakatta.
+考えすぎるあまり、何もできませんでした。 | かんがえすぎる あまり、 なに も できません でした。 | kangaesugiru amari, nani mo dekimasen deshita.
+このゲームはあまりに簡単すぎて、面白くない。 | この ゲーム は あまりに かんたんすぎて、 おもしろくない。 | kono geemu wa amarini kantansugite, omoshirokunai.
+このゲームはあまりに簡単すぎて、面白くないです。 | この ゲーム は あまりに かんたんすぎて、 おもしろくない です。 | kono geemu wa amarini kantansugite, omoshirokunai desu.
 あまり寒くないので、外で遊んだ。 | あまり さむくない ので、 そと で あそんだ。 | amari samukunai node, soto de asonda.
 あまり寒いので、家にいた。 | あまり さむい ので、 いえ に いた。 | amari samui node, ie ni ita.
 昨日のコンサート、どうだった？ | きのう の コンサート、 どう だった？ | kinou no konsaato, dou datta?
@@ -5409,6 +5453,10 @@
 あまりにも速く | あまりに も はやく | amarini mo hayaku
 悲しさのあまり、何も食べられなかった。 | かなしさ の あまり、 なに も たべられなかった。 | kanashisa no amari, nani mo taberarenakatta.
 あまりの悲しさに、何も食べられなかった。 | あまり の かなしさ に、 なに も たべられなかった。 | amari no kanashisa ni, nani mo taberarenakatta.
+悲しみのあまり、何も食べられなかった。 | かなしみ の あまり、 なに も たべられなかった。 | kanashimi no amari, nani mo taberarenakatta.
+あまりの悲しみに、何も食べられなかった。 | あまり の かなしみ に、 なに も たべられなかった。 | amari no kanashimi ni, nani mo taberarenakatta.
+あまりに悲しくて、何も食べられなかった。 | あまりに かなしくて、 なに も たべられなかった。 | amarini kanashikute, nani mo taberarenakatta.
+あまりにも悲しくて、何も食べられなかった。 | あまりに も かなしくて、 なに も たべられなかった。 | amarini mo kanashikute, nani mo taberarenakatta.
 
 ## n3-degree/dake-de-naku
 だけでなく | だけでなく | (label: no romaji)
@@ -5452,12 +5500,20 @@
 だけでなくて | だけ で なくて | dake de nakute
 だけじゃなくて | だけ じゃ なくて | dake ja nakute
 だけじゃなく | だけ じゃ なく | dake ja naku
+だけではなく | だけ で は なく | dake de wa naku
+だけではなくて | だけ で は なくて | dake de wa nakute
 有名なだけじゃなくて | ゆうめい な だけ じゃ なくて | yuumei na dake ja nakute
 有名なだけじゃなく | ゆうめい な だけ じゃ なく | yuumei na dake ja naku
 有名なだけでなく | ゆうめい な だけ で なく | yuumei na dake de naku
 有名なだけでなくて | ゆうめい な だけ で なくて | yuumei na dake de nakute
+有名なだけではなく | ゆうめい な だけ で は なく | yuumei na dake de wa naku
+有名なだけではなくて | ゆうめい な だけ で は なくて | yuumei na dake de wa nakute
 はもちろん | は もちろん | wa mochiron
+はもちろんのこと | は もちろん の こと | wa mochiron no koto
 ばかりでなく | ばかり で なく | bakari de naku
+ばかりでなくて | ばかり で なくて | bakari de nakute
+ばかりではなく | ばかり で は なく | bakari de wa naku
+ばかりではなくて | ばかり で は なくて | bakari de wa nakute
 
 ## n3-degree/bakari
 ばかり | ばかり | (label: no romaji)
@@ -5486,12 +5542,19 @@
 最近、食べてばかりいます。 | さいきん、 たべて ばかり います。 | saikin, tabete bakari imasu.
 健太、またスマホを見てばかりいるね。 | けんた、 また スマホ を みて ばかり いる ね。 | kenta, mata sumaho o mite bakari iru ne.
 宿題はもう終わったよ。 | しゅくだい は もう おわった よ。 | shukudai wa mou owatta yo.
-それでも、目によくないから、外で遊びなさい。 | それ でも、 め に よくない から、 そと で あそびなさい。 | sore demo, me ni yokunai kara, soto de asobinasai.
+でも、目によくないから、外で遊びなさい。 | でも、 め に よくない から、 そと で あそびなさい。 | demo, me ni yokunai kara, soto de asobinasai.
 ばかり | ばかり | bakari
+ばっかり | ばっかり | bakkari
 笑ってばかりいます | わらって ばかり います | waratte bakari imasu
+笑ってばっかりいます | わらって ばっかり います | waratte bakkari imasu
 働いてばかりいる | はたらいて ばかり いる | hataraite bakari iru
+働いてばっかりいる | はたらいて ばっかり いる | hataraite bakkari iru
 テレビを見てばかりいないで。 | テレビ を みて ばかり いないで。 | terebi o mite bakari inaide.
 テレビばかり見ていないで。 | テレビ ばかり みて いないで。 | terebi bakari mite inaide.
+テレビを見てばっかりいないで。 | テレビ を みて ばっかり いないで。 | terebi o mite bakkari inaide.
+テレビばっかり見ていないで。 | テレビ ばっかり みて いないで。 | terebi bakkari mite inaide.
+テレビばかり見ないで。 | テレビ ばかり みないで。 | terebi bakari minaide.
+テレビばっかり見ないで。 | テレビ ばっかり みないで。 | terebi bakkari minaide.
 
 ## n3-degree/nanka-nante
 なんか・なんて | なんか・なんて | (label: no romaji)
@@ -5516,8 +5579,8 @@
 こんなところで会うなんて、思いませんでした。 | こんな ところ で あう なんて、 おもいません でした。 | konna tokoro de au nante, omoimasen deshita.
 約束を忘れるなんて、ひどいよ。 | やくそく を わすれる なんて、 ひどい よ。 | yakusoku o wasureru nante, hidoi yo.
 約束を忘れるなんて、ひどいですよ。 | やくそく を わすれる なんて、 ひどい です よ。 | yakusoku o wasureru nante, hidoi desu yo.
-果物はりんごなどが好きです。 | くだもの は りんご など が すき です。 | kudamono wa ringo nado ga suki desu.
-果物はりんごなんかが好きです。 | くだもの は りんご なんか が すき です。 | kudamono wa ringo nanka ga suki desu.
+暑くて、料理などしたくない。 | あつくて、 りょうり など したくない。 | atsukute, ryouri nado shitakunai.
+暑くて、料理なんかしたくない。 | あつくて、 りょうり なんか したくない。 | atsukute, ryouri nanka shitakunai.
 聞いた？佐藤さん、来月結婚するんだって。 | きいた？ さとうさん、 らいげつ けっこん する ん だって。 | kiita? satou-san, raigetsu kekkon suru n datte.
 え、佐藤さんが結婚するなんて！全然知らなかった。 | え、 さとうさん が けっこん する なんて！ ぜんぜん しらなかった。 | e, satou-san ga kekkon suru nante! zenzen shiranakatta.
 私なんか、まだ彼氏もいないのに。 | わたし なんか、 まだ かれし も いない のに。 | watashi nanka, mada kareshi mo inai noni.
@@ -5525,7 +5588,9 @@
 負けたなんて | まけた なんて | maketa nante
 なんか | なんか | nanka
 なんて | なんて | nante
+なんかは | なんか は | nanka wa
 なんか | なんか | nanka
+なんて | なんて | nante
 なんて | なんて | nante
 なんか | なんか | nanka
 
@@ -5550,9 +5615,18 @@
 ううん。やむまで待つしかないね。 | ううん。 やむ まで まつ しか ない ね。 | uun. yamu made matsu shika nai ne.
 じゃあ、あそこのカフェでお茶でも飲もう。 | じゃあ、 あそこ の カフェ で おちゃ でも のもう。 | jaa, asoko no kafe de ocha demo nomou.
 謝るしかない | あやまる しか ない | ayamaru shika nai
+謝るしかないよ | あやまる しか ない よ | ayamaru shika nai yo
+謝るしかないね | あやまる しか ない ね | ayamaru shika nai ne
+謝るしかないな | あやまる しか ない な | ayamaru shika nai na
+謝るしかないんだ | あやまる しか ない ん だ | ayamaru shika nai n da
 諦めるしかありません | あきらめる しか ありません | akirameru shika arimasen
 諦めるしかないです | あきらめる しか ない です | akirameru shika nai desu
+諦めるしかありませんね | あきらめる しか ありません ね | akirameru shika arimasen ne
+諦めるしかないですね | あきらめる しか ない です ね | akirameru shika nai desu ne
+諦めるしかないんです | あきらめる しか ない ん です | akirameru shika nai n desu
 しかない | しか ない | shika nai
+しかないよ | しか ない よ | shika nai yo
+しかないね | しか ない ね | shika nai ne
 バスがないから、歩くしかない。 | バス が ない から、 あるく しか ない。 | basu ga nai kara, aruku shika nai.
 
 ## n3-degree/negative-adverbs
@@ -5574,30 +5648,48 @@
 危ないから、けっして一人で海に入らないでね。 | あぶない から、 けっして ひとり で うみ に はいらないで ね。 | abunai kara, kesshite hitori de umi ni hairanaide ne.
 彼はけっして悪い人じゃない。 | かれ は けっして わるい ひと じゃ ない。 | kare wa kesshite warui hito ja nai.
 彼はけっして悪い人じゃありません。 | かれ は けっして わるい ひと じゃ ありません。 | kare wa kesshite warui hito ja arimasen.
+母はけっしてうそをつかない。 | はは は けっして うそ を つかない。 | haha wa kesshite uso o tsukanai.
+母はけっしてうそをつきません。 | はは は けっして うそ を つきません。 | haha wa kesshite uso o tsukimasen.
 昨日の試験はまったく分からなかった。 | きのう の しけん は まったく わからなかった。 | kinou no shiken wa mattaku wakaranakatta.
 昨日の試験はまったく分かりませんでした。 | きのう の しけん は まったく わかりません でした。 | kinou no shiken wa mattaku wakarimasen deshita.
 この町は昔とまったく変わっていません。 | この まち は むかし と まったく かわって いません。 | kono machi wa mukashi to mattaku kawatte imasen.
 この町は昔とまったく変わっていない。 | この まち は むかし と まったく かわって いない。 | kono machi wa mukashi to mattaku kawatte inai.
+私は料理がまったくできません。 | わたし は りょうり が まったく できません。 | watashi wa ryouri ga mattaku dekimasen.
+私は料理がまったくできない。 | わたし は りょうり が まったく できない。 | watashi wa ryouri ga mattaku dekinai.
+彼の言うことはまったく信じられない。 | かれ の いう こと は まったく しんじられない。 | kare no iu koto wa mattaku shinjirarenai.
+彼の言うことはまったく信じられません。 | かれ の いう こと は まったく しんじられません。 | kare no iu koto wa mattaku shinjiraremasen.
 バスがなかなか来ない。 | バス が なかなか こない。 | basu ga nakanaka konai.
 バスがなかなか来ません。 | バス が なかなか きません。 | basu ga nakanaka kimasen.
 新しい言葉がなかなか覚えられません。 | あたらしい ことば が なかなか おぼえられません。 | atarashii kotoba ga nakanaka oboeraremasen.
 新しい言葉がなかなか覚えられない。 | あたらしい ことば が なかなか おぼえられない。 | atarashii kotoba ga nakanaka oboerarenai.
+今日は仕事がなかなか終わらない。 | きょう は しごと が なかなか おわらない。 | kyou wa shigoto ga nakanaka owaranai.
+今日は仕事がなかなか終わりません。 | きょう は しごと が なかなか おわりません。 | kyou wa shigoto ga nakanaka owarimasen.
+子供がなかなか寝ません。 | こども が なかなか ねません。 | kodomo ga nakanaka nemasen.
+子供がなかなか寝ない。 | こども が なかなか ねない。 | kodomo ga nakanaka nenai.
 父は忙しくて、家にめったにいません。 | ちち は いそがしくて、 いえ に めったに いません。 | chichi wa isogashikute, ie ni mettani imasen.
 父は忙しくて、家にめったにいない。 | ちち は いそがしくて、 いえ に めったに いない。 | chichi wa isogashikute, ie ni mettani inai.
 この辺では、雪はめったに降らない。 | この へん で は、 ゆき は めったに ふらない。 | kono hen de wa, yuki wa mettani furanai.
 この辺では、雪はめったに降りません。 | この へん で は、 ゆき は めったに ふりません。 | kono hen de wa, yuki wa mettani furimasen.
 兄はめったに怒らないけど、怒ると怖い。 | あに は めったに おこらない けど、 おこる と こわい。 | ani wa mettani okoranai kedo, okoru to kowai.
 兄はめったに怒らないけど、怒ると怖いです。 | あに は めったに おこらない けど、 おこる と こわい です。 | ani wa mettani okoranai kedo, okoru to kowai desu.
+映画はめったに見ません。 | えいが は めったに みません。 | eiga wa mettani mimasen.
+映画はめったに見ない。 | えいが は めったに みない。 | eiga wa mettani minai.
 別に怒ってないよ。 | べつに おこって ない よ。 | betsuni okotte nai yo.
 別に怒っていませんよ。 | べつに おこって いません よ。 | betsuni okotte imasen yo.
 この映画は別に面白くなかった。 | この えいが は べつに おもしろくなかった。 | kono eiga wa betsuni omoshirokunakatta.
 この映画は別に面白くなかったです。 | この えいが は べつに おもしろくなかった です。 | kono eiga wa betsuni omoshirokunakatta desu.
 別に行きたくないけど、誘われたから行く。 | べつに いきたくない けど、 さそわれた から いく。 | betsuni ikitakunai kedo, sasowareta kara iku.
 別に行きたくないけど、誘われたから行きます。 | べつに いきたくない けど、 さそわれた から いきます。 | betsuni ikitakunai kedo, sasowareta kara ikimasu.
+別に急いでいないから、ゆっくり食べて。 | べつに いそいで いない から、 ゆっくり たべて。 | betsuni isoide inai kara, yukkuri tabete.
+別に急いでいないので、ゆっくり食べてください。 | べつに いそいで いない ので、 ゆっくり たべて ください。 | betsuni isoide inai node, yukkuri tabete kudasai.
 こんなにたくさん、一日ではとても終わらない。 | こんな に たくさん、 いちにち で は とても おわらない。 | konna ni takusan, ichinichi de wa totemo owaranai.
 こんなにたくさん、一日ではとても終わりません。 | こんな に たくさん、 いちにち で は とても おわりません。 | konna ni takusan, ichinichi de wa totemo owarimasen.
 あんな難しい曲、私にはとても弾けないよ。 | あんな むずかしい きょく、 わたし に は とても ひけない よ。 | anna muzukashii kyoku, watashi ni wa totemo hikenai yo.
 あんな難しい曲、私にはとても弾けませんよ。 | あんな むずかしい きょく、 わたし に は とても ひけません よ。 | anna muzukashii kyoku, watashi ni wa totemo hikemasen yo.
+この荷物は、一人ではとても運べません。 | この にもつ は、 ひとり で は とても はこべません。 | kono nimotsu wa, hitori de wa totemo hakobemasen.
+この荷物は、一人ではとても運べない。 | この にもつ は、 ひとり で は とても はこべない。 | kono nimotsu wa, hitori de wa totemo hakobenai.
+恥ずかしくて、とても言えない。 | はずかしくて、 とても いえない。 | hazukashikute, totemo ienai.
+恥ずかしくて、とても言えません。 | はずかしくて、 とても いえません。 | hazukashikute, totemo iemasen.
 この料理はとてもおいしい。 | この りょうり は とても おいしい。 | kono ryouri wa totemo oishii.
 この料理はとても食べられない。 | この りょうり は とても たべられない。 | kono ryouri wa totemo taberarenai.
 最近、山田さんに会った？ | さいきん、 やまださん に あった？ | saikin, yamada-san ni atta?
@@ -5606,15 +5698,21 @@
 けっして言いません | けっして いいません | kesshite iimasen
 けっして言わないです | けっして いわない です | kesshite iwanai desu
 なかなか眠れない | なかなか ねむれない | nakanaka nemurenai
+なかなか眠れないよ | なかなか ねむれない よ | nakanaka nemurenai yo
+なかなか眠れないんだ | なかなか ねむれない ん だ | nakanaka nemurenai n da
 めったに飲みません | めったに のみません | mettani nomimasen
 めったに飲まないです | めったに のまない です | mettani nomanai desu
 別に好きじゃない | べつに すき じゃ ない | betsuni suki ja nai
 別に好きではない | べつに すき で は ない | betsuni suki de wa nai
+別に好きじゃないよ | べつに すき じゃ ない よ | betsuni suki ja nai yo
+別に好きでもない | べつに すき で も ない | betsuni suki de mo nai
 こんなにたくさん、とても食べられない。 | こんな に たくさん、 とても たべられない。 | konna ni takusan, totemo taberarenai.
+こんなにたくさん、とても食べられません。 | こんな に たくさん、 とても たべられません。 | konna ni takusan, totemo taberaremasen.
 
 ## n3-degree/tatoe-temo
 たとえ | たとえ | (label: no romaji)
 たとえ雨が降っても | たとえ あめ が ふって も | tatoe ame ga futte mo
+たとえ高くても | たとえ たかくて も | tatoe takakute mo
 たとえ冗談でも | たとえ じょうだん で も | tatoe joudan de mo
 どんなに忙しくても | どんなに いそがしくて も | donnani isogashikute mo
 いくら食べても | いくら たべて も | ikura tabete mo
@@ -5622,10 +5720,10 @@
 たとえ雨が降っても、試合は行われるよ。 | たとえ あめ が ふって も、 しあい は おこなわれる よ。 | tatoe ame ga futte mo, shiai wa okonawareru yo.
 たとえ親に反対されても、彼と結婚する。 | たとえ おや に はんたい されて も、 かれ と けっこん する。 | tatoe oya ni hantai sarete mo, kare to kekkon suru.
 たとえ親に反対されても、彼と結婚します。 | たとえ おや に はんたい されて も、 かれ と けっこん します。 | tatoe oya ni hantai sarete mo, kare to kekkon shimasu.
+たとえ眠くても、宿題はします。 | たとえ ねむくて も、 しゅくだい は します。 | tatoe nemukute mo, shukudai wa shimasu.
+たとえ眠くても、宿題はする。 | たとえ ねむくて も、 しゅくだい は する。 | tatoe nemukute mo, shukudai wa suru.
 たとえ冗談でも、そんなことを言ってはいけないよ。 | たとえ じょうだん で も、 そんな こと を いって は いけない よ。 | tatoe joudan de mo, sonna koto o itte wa ikenai yo.
 たとえ冗談でも、そんなことを言ってはいけませんよ。 | たとえ じょうだん で も、 そんな こと を いって は いけません よ。 | tatoe joudan de mo, sonna koto o itte wa ikemasen yo.
-たとえ小さなミスでも、報告してください。 | たとえ ちいさな ミス で も、 ほうこく して ください。 | tatoe chiisana misu de mo, houkoku shite kudasai.
-たとえ小さなミスでも、報告してね。 | たとえ ちいさな ミス で も、 ほうこく して ね。 | tatoe chiisana misu de mo, houkoku shite ne.
 たとえ一日五分でも、毎日続けることが大切です。 | たとえ いちにち ごふん で も、 まいにち つづける こと が たいせつ です。 | tatoe ichinichi gofun de mo, mainichi tsuzukeru koto ga taisetsu desu.
 たとえ一日五分でも、毎日続けることが大切だよ。 | たとえ いちにち ごふん で も、 まいにち つづける こと が たいせつ だ よ。 | tatoe ichinichi gofun de mo, mainichi tsuzukeru koto ga taisetsu da yo.
 どんなに忙しくても、家族との時間は大切にしたい。 | どんなに いそがしくて も、 かぞく と の じかん は たいせつ に したい。 | donnani isogashikute mo, kazoku to no jikan wa taisetsu ni shitai.
@@ -5634,10 +5732,16 @@
 どんなに頑張っても、彼には勝てませんでした。 | どんなに がんばって も、 かれ に は かてません でした。 | donnani ganbatte mo, kare ni wa katemasen deshita.
 どんなに高くても、この絵が欲しい。 | どんなに たかくて も、 この え が ほしい。 | donnani takakute mo, kono e ga hoshii.
 どんなに高くても、この絵が欲しいです。 | どんなに たかくて も、 この え が ほしい です。 | donnani takakute mo, kono e ga hoshii desu.
+どんなに遠くても、会いに行きます。 | どんなに とおくて も、 あい に いきます。 | donnani tookute mo, ai ni ikimasu.
+どんなに遠くても、会いに行くよ。 | どんなに とおくて も、 あい に いく よ。 | donnani tookute mo, ai ni iku yo.
 いくら食べても太らない人が羨ましい。 | いくら たべて も ふとらない ひと が うらやましい。 | ikura tabete mo futoranai hito ga urayamashii.
 いくら食べても太らない人が羨ましいです。 | いくら たべて も ふとらない ひと が うらやましい です。 | ikura tabete mo futoranai hito ga urayamashii desu.
 いくら電話しても、彼女は出ませんでした。 | いくら でんわ して も、 かのじょ は でません でした。 | ikura denwa shite mo, kanojo wa demasen deshita.
 いくら電話しても、彼女は出なかった。 | いくら でんわ して も、 かのじょ は でなかった。 | ikura denwa shite mo, kanojo wa denakatta.
+いくら考えても、答えが分からない。 | いくら かんがえて も、 こたえ が わからない。 | ikura kangaete mo, kotae ga wakaranai.
+いくら考えても、答えが分かりません。 | いくら かんがえて も、 こたえ が わかりません。 | ikura kangaete mo, kotae ga wakarimasen.
+いくら安くても、使わないものは買いません。 | いくら やすくて も、 つかわない もの は かいません。 | ikura yasukute mo, tsukawanai mono wa kaimasen.
+いくら安くても、使わないものは買わない。 | いくら やすくて も、 つかわない もの は かわない。 | ikura yasukute mo, tsukawanai mono wa kawanai.
 失敗しても、気にしない。 | しっぱい して も、 き に しない。 | shippai shite mo, ki ni shinai.
 たとえ失敗しても、気にしない。 | たとえ しっぱい して も、 き に しない。 | tatoe shippai shite mo, ki ni shinai.
 明日の相手は強いですね。 | あした の あいて は つよい です ね。 | ashita no aite wa tsuyoi desu ne.
@@ -5645,6 +5749,7 @@
 はい。どんなに疲れても、走り続けます。 | はい。 どんなに つかれて も、 はしりつづけます。 | hai. donnani tsukarete mo, hashiritsuzukemasu.
 寒くても | さむくて も | samukute mo
 でも | で も | de mo
+であっても | で あって も | de atte mo
 どんなに急いでも | どんなに いそいで も | donnani isoide mo
 いくら待っても | いくら まって も | ikura matte mo
 たとえ高くても、買います。 | たとえ たかくて も、 かいます。 | tatoe takakute mo, kaimasu.

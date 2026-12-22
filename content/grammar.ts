@@ -2877,7 +2877,7 @@ export const GRAMMAR: GrammarGroup[] = [
         jlpt: jlpt("N3", "JLPT Sensei lists けっして〜ない at N3 but not まったく〜ない."),
         examples: [
           { jp: "[今日|きょう] の こと は {けっして} [忘|わす]れません。", en: "I'll never forget today.", register: "Polite" },
-          { jp: "[今日|きょう] の こと は {けっして} [忘|わす]れない よ。", en: "I'll never forget today.", register: "Casual" },
+          { jp: "[昨日|きのう] の [試験|しけん] は {まったく} [分|わ]からなかった。", en: "I didn't understand a thing in yesterday's exam.", register: "Casual" },
         ],
       },
       {
@@ -2888,7 +2888,7 @@ export const GRAMMAR: GrammarGroup[] = [
         jlpt: jlpt("N3"),
         examples: [
           { jp: "この [辺|へん] で は、 [雪|ゆき] は {めったに} [降|ふ]らない。", en: "It hardly ever snows around here.", register: "Casual" },
-          { jp: "この [辺|へん] で は、 [雪|ゆき] は {めったに} [降|ふ]りません。", en: "It hardly ever snows around here.", register: "Polite" },
+          { jp: "バス が {なかなか} [来|き]ません。", en: "The bus just won't come.", register: "Polite" },
         ],
       },
       {
@@ -2899,12 +2899,12 @@ export const GRAMMAR: GrammarGroup[] = [
         jlpt: jlpt("N3"),
         examples: [
           { jp: "あんな [難|むずか]しい [曲|きょく]、 [私|わたし] に は {とても} [弾|ひ]けない よ。", en: "A piece that hard? There's no way I could play it.", register: "Casual" },
-          { jp: "あんな [難|むずか]しい [曲|きょく]、 [私|わたし] に は {とても} [弾|ひ]けません よ。", en: "A piece that hard? There's no way I could play it.", register: "Polite" },
+          { jp: "この [映画|えいが] は {[別|べつ]に} [面白|おもしろ]くなかった です。", en: "This film wasn't anything special.", register: "Polite" },
         ],
       },
       {
         slug: "tatoe-temo",
-        pattern: "たとえ + Verb て form + も · たとえ + Noun + でも",
+        pattern: "たとえ + Verb て form + も · い-adjective くても · Noun + でも",
         meaning: "Even if, even supposing: a stronger ても.",
         lesson: "n3-degree/tatoe-temo",
         jlpt: jlpt("N3"),
@@ -2921,7 +2921,7 @@ export const GRAMMAR: GrammarGroup[] = [
         jlpt: jlpt("N3"),
         examples: [
           { jp: "{どんなに} [頑張|がんば]って も、 [彼|かれ] に は [勝|か]てなかった。", en: "No matter how hard I tried, I couldn't beat him.", register: "Casual" },
-          { jp: "{どんなに} [頑張|がんば]って も、 [彼|かれ] に は [勝|か]てません でした。", en: "No matter how hard I tried, I couldn't beat him.", register: "Polite" },
+          { jp: "{いくら} [電話|でんわ] して も、 [彼女|かのじょ] は [出|で]ません でした。", en: "However many times I phoned, she didn't answer.", register: "Polite" },
         ],
       },
     ],

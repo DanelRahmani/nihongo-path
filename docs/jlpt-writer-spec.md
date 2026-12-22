@@ -3,8 +3,8 @@
 The spec every lesson-writer agent follows in the JLPT phases (written for Phase 1, kept up to date with each unit's review). The orchestrating session gives each writer its batch (unit, lessons, slugs, levels) and the two local paths below; the writer writes those lessons, integrates them, gets the checks green and reports. Writers don't commit, push or edit `CLAUDE.md`.
 
 Local paths the orchestrator fills in (outside the repo, never committed):
-- `<JMDICT>`: `jmdict-eng-common-3.6.2.json`, extracted from `~/Downloads/jmdict-eng-common-3.6.2+20261012204142.json.zip`.
-- `<KANJIDIC>`: `kanjidic2-en-3.6.2.json`, extracted from `~/Downloads/kanjidic2-en-3.6.2+20261012204142.json.zip`. Stroke counts and meanings: `characters.find(c => c.literal === "座").misc.strokeCounts[0]`, and `readingMeaning.groups[].meanings` with `lang === "en"`.
+- `<JMDICT>`: `jmdict-eng-common-3.6.2.json`, extracted from `~/OneDrive/01 Studies/Japanese/Dictionaries/jmdict-eng-common-3.6.2+20261012204142.json.zip`.
+- `<KANJIDIC>`: `kanjidic2-en-3.6.2.json`, extracted from `~/OneDrive/01 Studies/Japanese/Dictionaries/kanjidic2-en-3.6.2+20261012204142.json.zip`. Stroke counts and meanings: `characters.find(c => c.literal === "座").misc.strokeCounts[0]`, and `readingMeaning.groups[].meanings` with `lang === "en"`.
 - `<SOURCES>`: the phase's saved JLPT lists (Bunpro and JLPT Sensei, by level).
 
 The repo is on Windows with CRLF line endings: prefer the Edit/Write tools over shell text munging.
@@ -60,6 +60,10 @@ Same order as the exemplar:
 - Quiz answers missing the optional extra particle (より も, 割に は, というより も) or the polite email forms (でしょう か, に なります か).
 - A cloze gap that is all of a pattern where only one word teaches it: narrow the highlight to that word (に {比べて}, と {いえば}), keep the shared word outside, and add the true variants (比べる と, いう と) to `CLOZE_ALSO`. Don't narrow a gap until it tests nothing about the point (a bare ん in んだって).
 - Pairs that change two things at once: say so in the `diff` ("a different sentence on purpose, to show the two jobs"), or change one thing.
+- One cloze rule per unit (unit 十七): a word that says the same (an everyday synonym like 全然 for まったく, 絶対に for けっして, ほとんど for めったに, or another form the lesson teaches: ではなく, ばっかり, こそは, しかないです) goes in `CLOZE_ALSO` on **every** card it fits; a different pattern that fits the English (が for さえ〜ば, ほうが for 早いほど) excludes the card.
+- "Fix it" lines whose ✗ is good Japanese (歩きしかない: a noun + しかない), and fixes the lesson itself teaches missing from the answers (the short form, ばっかり, the polite version).
+- Fewer than 4 examples **per word** when one lesson teaches several (six adverbs need four lines each), and a table row or quiz form (たとえ + い-adjective) with no example line.
+- A false "needs a negative" or "belittles" rule: まったく takes positives (まったく同じ), なんか can just suggest.
 
 ## Japanese rules (STYLE.md has the full text)
 

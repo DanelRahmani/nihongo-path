@@ -12,7 +12,7 @@ import { plainOf, readingOf } from "@/lib/markup";
 /** Particles, the copula and other grammar words: resolved, but not dictionary entries. */
 export const FUNCTION_WORDS = new Set([
   ..."は が を に で へ と や も の か ね よ な".split(" "),
-  ..."よね から まで より って とか けど けれど けれども でも し など だけ しか くらい ぐらい ばかり ながら".split(" "),
+  ..."よね から まで より って とか けど けれど けれども でも し など だけ しか くらい ぐらい ばかり ばっかり ながら".split(" "),
   ..."だ です でした だった じゃ だったら なら でしょう でしょ だろう ん なん なの ので のに".split(" "),
   // かもしれない (written in kana, かも alone in casual speech) and によると (according to), one grammar word each.
   ..."かも しれない しれません によると".split(" "),

@@ -2,6 +2,8 @@
 
 A brief for a fresh session. Read this file, then `CLAUDE.md` (Progress: Next, the JLPT Phase 1 entry under Built, Decisions, Waiting on the owner), `AGENTS.md`, `content/STYLE.md` (all of it; §6 before touching `lib/romaji.ts` or `lib/markup.ts`), `docs/PLAN-jlpt-phase1.md` (the owner's rules, which still apply) and `docs/jlpt-writer-spec.md` (the spec every lesson writer follows). Stop at the end of the phase and report; Phase 3 (N2) starts only when the owner says so.
 
+**Status (2026-12-22):** units 十四–十七 are done (41 lessons). Next: 十八 `n3-states` (7 lessons), then 十九 `n3-attitude` (14), as planned in `docs/jlpt-phase2-inventory.md`. For a native speaker, from 十七: あまり暑くて beside あまりに暑くて; もし…ても where the card wants たとえ; 全然 where the card wants なかなか; こちらこそ followed by 本当に助かりました.
+
 ## The owner's goal and rules
 
 Nihongo Path's grammar should cover JLPT N5 to N2, in the style and quality of the existing lessons, with every new point wired into the drills. Phase 1 (2026-10-27, on main) added the missing N5 points and N4: 74 lessons in units 九–十三. Phase 2 adds N3.

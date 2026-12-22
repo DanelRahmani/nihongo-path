@@ -219,6 +219,7 @@ export const VERBS: Word[] = [
   verb("おごる", "godan", "to treat (someone to a meal or drink)", "food"),
   // Degree, limits and emphasis (unit 十七)
   verb("[謝|あやま]る", "godan", "to apologise", "everyday"),
+  verb("[許|ゆる]す", "godan", "to forgive; to allow", "everyday"),
   verb("[倒|たお]れる", "ichidan", "to fall over, to collapse", "everyday"),
   verb("やむ", "godan", "to stop (rain, wind, noise)", "nature"),
   verb("[行|おこな]う", "godan", "to do, to carry out, to hold (an event)", "everyday"),

@@ -651,4 +651,6 @@ export const KANJI: Kanji[] = [
   k("別", ["separate","another"], 7, ["[別|べつ]に"]),
   k("冗", ["superfluous"], 4, ["[冗談|じょうだん]"]),
   k("告", ["tell","announce"], 7, ["[報告|ほうこく]"]),
+  k("羨", ["envious"], 13, ["[羨|うらや]ましい"]),
+  k("許", ["permit","forgive"], 11, ["[許|ゆる]す"]),
 ];

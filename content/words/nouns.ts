@@ -615,4 +615,5 @@ export const NOUNS: Word[] = [
   noun("コンサート", "concert", "hobbies"),
   noun("[冗談|じょうだん]", "joke", "language"),
   noun("[目|め]", "eye", "body"),
+  noun("[悲|かな]しみ", "sadness, grief", "feelings"),
 ];

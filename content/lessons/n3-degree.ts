@@ -30,7 +30,7 @@ export const n3Degree: Lesson[] = [
       },
       {
         type: "text",
-        text: "さえ takes the place of が and を, while other particles stay in front of it (に さえ, と さえ). After a person who is the subject, でさえ is common: [先生|せんせい]でさえ. も can also mean “even” ([名前|なまえ]も[知|し]らない), but it can just as well mean “also”; さえ is always “even”, and stronger. Many さえ sentences are negative (if not even the easiest thing works, nothing harder will), but a positive one is fine too: [子供|こども]でさえ[知|し]っている (even a child knows).",
+        text: "さえ takes the place of が and を, while other particles stay in front of it (にさえ, とさえ). After a person who is the subject, でさえ is common: [先生|せんせい]でさえ. も can also mean “even” ([名前|なまえ]も[知|し]らない), but it can just as well mean “also”; さえ is always “even”, and stronger. Many さえ sentences are negative (if not even the easiest thing works, nothing harder will), but a positive one is fine too: [子供|こども]でさえ[知|し]っている (even a child knows).",
       },
       {
         type: "text",
@@ -92,9 +92,9 @@ export const n3Degree: Lesson[] = [
             alt: "[住所|じゅうしょ] {さえ} [分|わ]かれば、 [地図|ちず] で [探|さが]せる。",
           },
           {
-            jp: "[謝|あやま]り {さえ} すれば、 [彼女|かのじょ] は [怒|おこ]らなく なる と [思|おも]う。",
-            en: "If you just apologise, I think she'll stop being angry.",
-            alt: "[謝|あやま]り {さえ} すれば、 [彼女|かのじょ] は [怒|おこ]らなく なる と [思|おも]います。",
+            jp: "[謝|あやま]り {さえ} すれば、 [彼女|かのじょ] は [許|ゆる]して くれる と [思|おも]う。",
+            en: "If you just apologise, I think she'll forgive you.",
+            alt: "[謝|あやま]り {さえ} すれば、 [彼女|かのじょ] は [許|ゆる]して くれる と [思|おも]います。",
             note: "With a verb, さえ follows the stem and する takes the ば.",
           },
         ],
@@ -129,16 +129,16 @@ export const n3Degree: Lesson[] = [
           },
           {
             prompt: "With さえ, after a particle: “I didn't even tell my parents”: [両親|りょうしん]＿[言|い]わなかった。",
-            answers: ["に さえ"],
+            answers: ["に さえ", "に さえ も"],
             explanation: "に stays, and さえ follows it: [両親|りょうしん]にさえ.",
           },
           {
-            prompt: "Polite, with さえ…ば (use ある): “As long as there's rice, I'm fine”:ご[飯|はん]＿、[大丈夫|だいじょうぶ]です。",
+            prompt: "Polite, with さえ…ば (use ある): “As long as there's rice, I'm fine”: ご[飯|はん]＿、[大丈夫|だいじょうぶ]です。",
             answers: ["さえ あれば"],
             explanation: "Noun + さえ + the conditional: ご[飯|はん]さえあれば (that's all it takes).",
           },
           {
-            prompt: "With さえ (use [押|お]す): “You just press this button, and it starts”: このボタンを＿、[動|うご]きます。",
+            prompt: "With さえ…ば (use [押|お]す): “You just press this button, and it starts”: このボタンを＿、[動|うご]きます。",
             answers: ["[押|お]し さえ すれば"],
             explanation: "A verb's stem + さえすれば: [押|お]しさえすれば.",
           },
@@ -276,17 +276,17 @@ export const n3Degree: Lesson[] = [
           },
           {
             prompt: "Polite reply, with こそ: “Thank you for today.” “No, thank *you*.”: [今日|きょう]はありがとうございました。―＿、ありがとうございました。",
-            answers: ["こちら こそ", "[私|わたし] こそ"],
+            answers: ["こちら こそ", "[私|わたし] こそ", "いいえ、 こちら こそ", "いえ、 こちら こそ"],
             explanation: "こちらこそ is the set reply: “no, it's me who should thank you”.",
           },
           {
             prompt: "With からこそ (use [大切|たいせつ]): “I'm careful with it precisely because it matters to me”: ＿、[丁寧|ていねい]に[使|つか]っています。",
-            answers: ["[大切|たいせつ] だ から こそ", "[大切|たいせつ] な もの だ から こそ"],
+            answers: ["[大切|たいせつ] だ から こそ", "[大切|たいせつ] な もの だ から こそ", "[私|わたし] にとって [大切|たいせつ] だ から こそ"],
             explanation: "A な-adjective takes だ before から: [大切|たいせつ]だからこそ.",
           },
           {
             prompt: "Polite, with からこそ (use [信|しん]じる): “I'm telling you precisely because I trust you, Mori-san”: [森|もり]さんを＿、[話|はな]すんです。",
-            answers: ["[信|しん]じて いる から こそ"],
+            answers: ["[信|しん]じて いる から こそ", "[信|しん]じる から こそ"],
             explanation: "The reason + からこそ: [信|しん]じているからこそ (the very reason I'm telling you).",
           },
           {
@@ -329,7 +329,7 @@ export const n3Degree: Lesson[] = [
       },
       {
         type: "text",
-        text: "AはBほど〜ない nearly always ends negative: A falls short of B. より compares upwards (A is more … than B); ほど〜ない says A is less. With a number, ほど also means “about”, a little more formal than くらい: [一時間|いちじかん]ほど (about an hour).",
+        text: "AはBほど nearly always takes a negative ending: A falls short of B. より compares upwards (A is more … than B); ほど〜ない says A is less. With a number, ほど also means “about”, a little more formal than くらい: [一時間|いちじかん]ほど (about an hour).",
       },
       { type: "link", href: "/learn/n5-essentials/comparing", label: "Comparing: より and のほうが", text: "A is more … than B." },
       { type: "heading", text: "ほど: so … that, to the point of" },
@@ -403,6 +403,16 @@ export const n3Degree: Lesson[] = [
             en: "If you walk for about five minutes, you're at the station.",
             alt: "[五分|ごふん] {ほど} [歩|ある]けば、 [駅|えき] だ。",
           },
+          {
+            jp: "[学生|がくせい] が [三十人|さんじゅうにん] {ほど} [来|き]た。",
+            en: "About thirty students came.",
+            alt: "[学生|がくせい] が [三十人|さんじゅうにん] {ほど} [来|き]ました。",
+          },
+          {
+            jp: "[来月|らいげつ]、 [一週間|いっしゅうかん] {ほど} [休|やす]みます。",
+            en: "I'm taking about a week off next month.",
+            alt: "[来月|らいげつ]、 [一週間|いっしゅうかん] {ほど} [休|やす]む。",
+          },
         ],
       },
       {
@@ -437,16 +447,16 @@ export const n3Degree: Lesson[] = [
           {
             prompt: "Not as … as, with ほど: “I'm not as good at cooking as my mother”: [私|わたし]は[母|はは]＿[料理|りょうり]が[上手|じょうず]じゃない。",
             answers: ["ほど", "ほど は"],
-            explanation: "AはBほど + negative:[母|はは]ほど[上手|じょうず]じゃない.",
+            explanation: "AはBほど + negative: [母|はは]ほど[上手|じょうず]じゃない.",
           },
           {
             prompt: "Polite, with ほど (use [高|たか]い): “The hotel wasn't as expensive as I'd thought”: ホテルは[思|おも]ったほど＿。",
-            answers: ["[高|たか]くなかった です", "[高|たか]く ありません でした"],
+            answers: ["[高|たか]くなかった です", "[高|たか]く ありません でした", "[高|たか]く は なかった です", "[高|たか]く は ありません でした"],
             explanation: "ほど compares in the negative: [思|おも]ったほど[高|たか]くなかったです.",
           },
           {
             prompt: "Fix it (“The bus isn't as fast as the train”): バスは[電車|でんしゃ]ほど[速|はや]いです。",
-            answers: ["バス は [電車|でんしゃ] ほど [速|はや]くない です。", "バス は [電車|でんしゃ] ほど [速|はや]く ありません。", "バス は [電車|でんしゃ] ほど [速|はや]くない。"],
+            answers: ["バス は [電車|でんしゃ] ほど [速|はや]くない です。", "バス は [電車|でんしゃ] ほど [速|はや]く ありません。", "バス は [電車|でんしゃ] ほど [速|はや]くない。", "バス は [電車|でんしゃ] ほど [速|はや]く は ない です。", "バス は [電車|でんしゃ] ほど [速|はや]く は ありません。", "バス は [電車|でんしゃ] ほど [速|はや]く は ない。"],
             explanation: "AはBほど needs a negative ending: [速|はや]くないです.",
           },
         ],
@@ -531,6 +541,16 @@ export const n3Degree: Lesson[] = [
             en: "The cheaper the rent, the better.",
             alt: "[家賃|やちん] は [安|やす]い {ほど} いい です。",
           },
+          {
+            jp: "[人|ひと] が [多|おお]い {ほど} [楽|たの]しい です。",
+            en: "The more people there are, the more fun it is.",
+            alt: "[人|ひと] が [多|おお]い {ほど} [楽|たの]しい よ。",
+          },
+          {
+            jp: "[駅|えき] に [近|ちか]い {ほど}、 [家賃|やちん] が [高|たか]く なる。",
+            en: "The closer you get to the station, the higher the rent.",
+            alt: "[駅|えき] に [近|ちか]い {ほど}、 [家賃|やちん] が [高|たか]く なります。",
+          },
         ],
       },
       {
@@ -577,7 +597,7 @@ export const n3Degree: Lesson[] = [
           },
           {
             prompt: "Fix it (“The more expensive it is, the better it sells”): [高|たか]いば[高|たか]いほど、よく[売|う]れる。",
-            answers: ["[高|たか]ければ [高|たか]い ほど、 よく [売|う]れる。"],
+            answers: ["[高|たか]ければ [高|たか]い ほど、 よく [売|う]れる。", "[高|たか]い ほど、 よく [売|う]れる。"],
             explanation: "An い-adjective's ば form is ければ: [高|たか]ければ[高|たか]いほど.",
           },
         ],
@@ -735,12 +755,12 @@ export const n3Degree: Lesson[] = [
           },
           {
             prompt: "Polite, with くらい: “The teacher is about the only one who knows this song”: この[歌|うた]を[知|し]っているのは[先生|せんせい]＿。",
-            answers: ["くらい です", "ぐらい です"],
+            answers: ["くらい です", "ぐらい です", "くらい です よ", "ぐらい です よ"],
             explanation: "AはBくらいだ: about the only one. Polite: くらいです.",
           },
           {
             prompt: "Casual, with くらい (use [作|つく]る): “I can make curry, at least”: カレー＿。",
-            answers: ["くらい [作|つく]れる", "ぐらい [作|つく]れる", "くらい [作|つく]れる よ", "ぐらい [作|つく]れる よ", "くらい は [作|つく]れる", "ぐらい は [作|つく]れる", "くらい は [作|つく]れる よ", "ぐらい は [作|つく]れる よ"],
+            answers: ["くらい [作|つく]れる", "ぐらい [作|つく]れる", "くらい [作|つく]れる よ", "ぐらい [作|つく]れる よ", "くらい は [作|つく]れる", "ぐらい は [作|つく]れる", "くらい は [作|つく]れる よ", "ぐらい は [作|つく]れる よ", "くらい なら [作|つく]れる", "ぐらい なら [作|つく]れる", "くらい なら [作|つく]れる よ", "ぐらい なら [作|つく]れる よ"],
             explanation: "くらい makes curry the easy thing: カレーくらい[作|つく]れる.",
           },
           {
@@ -847,6 +867,11 @@ export const n3Degree: Lesson[] = [
             en: "I was in such a rush that I went out without my wallet.",
             alt: "[急|いそ]ぐ {あまり}、 [財布|さいふ] を [忘|わす]れて [出|で]かけました。",
           },
+          {
+            jp: "[考|かんが]えすぎる {あまり}、 [何|なに] も できなかった。",
+            en: "I thought about it so much that I ended up doing nothing.",
+            alt: "[考|かんが]えすぎる {あまり}、 [何|なに] も できません でした。",
+          },
         ],
       },
       { type: "heading", text: "あまりに + すぎる: far too …" },
@@ -870,7 +895,7 @@ export const n3Degree: Lesson[] = [
         type: "callout",
         kind: "mistake",
         title: "Before のあまり, a noun",
-        text: "✗ うれしいのあまり ✓ うれしさのあまり. のあまり follows a noun, so an い-adjective turns into one with さ first: うれしさ, [悲|かな]しさ, [寒|さむ]さ.",
+        text: "✗ うれしいのあまり ✓ うれしさのあまり. のあまり follows a noun, so an い-adjective turns into one with さ first: うれしさ, [悲|かな]しさ, [寒|さむ]さ. (The noun [悲|かな]しみ works too: [悲|かな]しみのあまり.)",
       },
       {
         type: "dialogue",
@@ -900,7 +925,7 @@ export const n3Degree: Lesson[] = [
           },
           {
             prompt: "Fix it (“I was so sad I couldn't eat anything”): [悲|かな]しいのあまり、[何|なに]も[食|た]べられなかった。",
-            answers: ["[悲|かな]しさ の あまり、 [何|なに] も [食|た]べられなかった。", "あまり の [悲|かな]しさ に、 [何|なに] も [食|た]べられなかった。"],
+            answers: ["[悲|かな]しさ の あまり、 [何|なに] も [食|た]べられなかった。", "あまり の [悲|かな]しさ に、 [何|なに] も [食|た]べられなかった。", "[悲|かな]しみ の あまり、 [何|なに] も [食|た]べられなかった。", "あまり の [悲|かな]しみ に、 [何|なに] も [食|た]べられなかった。", "あまりに [悲|かな]しくて、 [何|なに] も [食|た]べられなかった。", "あまりに も [悲|かな]しくて、 [何|なに] も [食|た]べられなかった。"],
             explanation: "のあまり follows a noun: [悲|かな]しさのあまり (or あまりの[悲|かな]しさに).",
           },
         ],
@@ -1013,7 +1038,7 @@ export const n3Degree: Lesson[] = [
           },
           {
             jp: "[兄|あに] は [料理|りょうり] {は もちろん}、 [掃除|そうじ] も [得意|とくい] です。",
-            en: "My brother's good at cleaning too, and cooking, of course.",
+            en: "My brother's good at cooking, of course, and at cleaning too.",
             alt: "[兄|あに] は [料理|りょうり] {は もちろん}、 [掃除|そうじ] も [得意|とくい] だ。",
           },
           {
@@ -1038,7 +1063,7 @@ export const n3Degree: Lesson[] = [
       {
         type: "callout",
         kind: "tip",
-        text: "A な-adjective keeps な before だけ: [便利|べんり]なだけでなく、[安|やす]い (not only convenient but cheap).",
+        text: "A な-adjective keeps な before だけ: [便利|べんり]なだけでなく、[値段|ねだん]も[安|やす]い (not only convenient but cheap too).",
       },
       {
         type: "dialogue",
@@ -1064,12 +1089,12 @@ export const n3Degree: Lesson[] = [
           },
           {
             prompt: "With はもちろん: “This seaside town has lots of visitors in winter too, never mind in summer”: この[町|まち]は[夏|なつ]＿、[冬|ふゆ]も[旅行|りょこう]で[来|く]る[人|ひと]が[多|おお]い。",
-            answers: ["は もちろん"],
+            answers: ["は もちろん", "は もちろん の こと"],
             explanation: "The obvious case + はもちろん: [夏|なつ]はもちろん, and the news is winter.",
           },
           {
             prompt: "Written, with ばかりでなく: “Not only the students but the teachers were surprised too”: [学生|がくせい]＿、[先生|せんせい]も[驚|おどろ]いた。",
-            answers: ["ばかり で なく", "ばかり で なくて", "ばかり で は なく"],
+            answers: ["ばかり で なく", "ばかり で なくて", "ばかり で は なく", "ばかり で は なくて"],
             explanation: "ばかりでなく is the written だけでなく: [学生|がくせい]ばかりでなく、[先生|せんせい]も.",
           },
         ],
@@ -1102,7 +1127,7 @@ export const n3Degree: Lesson[] = [
       },
       {
         type: "text",
-        text: "ばかり is written in kana. It usually complains: there's too much of one thing, and not enough of anything else. だけ says “only” without that feeling. が and を drop before ばかり; other particles stay in front of it.",
+        text: "ばかり is written in kana. It usually complains: there's too much of one thing, and not enough of anything else. だけ says “only” without that feeling. が and を are usually dropped before ばかり; other particles stay in front of it.",
       },
       {
         type: "text",
@@ -1207,7 +1232,7 @@ export const n3Degree: Lesson[] = [
           },
           {
             prompt: "Fix it (“Don't just watch TV all the time”): テレビを[見|み]るばかりいないで。",
-            answers: ["テレビ を [見|み]て ばかり いないで。", "テレビ ばかり [見|み]て いないで。"],
+            answers: ["テレビ を [見|み]て ばかり いないで。", "テレビ ばかり [見|み]て いないで。", "テレビ を [見|み]て ばっかり いないで。", "テレビ ばっかり [見|み]て いないで。", "テレビ ばかり [見|み]ないで。", "テレビ ばっかり [見|み]ないで。"],
             explanation: "ばかりいる follows the て form: [見|み]てばかりいないで. テレビばかり[見|み]ていないで says it too.",
           },
         ],
@@ -1241,7 +1266,7 @@ export const n3Degree: Lesson[] = [
       },
       {
         type: "text",
-        text: "など gives examples in a neutral way; なんか and なんて are how people say it in conversation. They take the place of が and を; other particles stay in front (テレビになんか). Said of yourself, they're modest ([私|わたし]なんか、まだまだです). Said of someone else's things or people, they belittle, so take care.",
+        text: "など gives examples in a neutral way; なんか and なんて are how people say it in conversation. They take the place of が and を; other particles stay in front (テレビになんか). Said of yourself, they're modest ([私|わたし]なんか、まだまだです). Said of someone else, or their things, they can easily sound belittling, so take care.",
       },
       {
         type: "text",
@@ -1314,7 +1339,7 @@ export const n3Degree: Lesson[] = [
         type: "callout",
         kind: "mistake",
         title: "Careful with other people",
-        text: "✗ [先生|せんせい]なんかに[聞|き]いてみます (sounds as if the teacher is no one special) ✓ [先生|せんせい]に[聞|き]いてみます. なんか about yourself is modest; about someone else, or their things, it belittles them.",
+        text: "✗ [先生|せんせい]なんかに[聞|き]いてみます (sounds as if the teacher is no one special) ✓ [先生|せんせい]に[聞|き]いてみます. なんか about yourself is modest; about another person, or their things, it can easily sound belittling.",
       },
       {
         type: "dialogue",
@@ -1334,12 +1359,12 @@ export const n3Degree: Lesson[] = [
           },
           {
             prompt: "Modest, with なんか (polite): “Oh, my cooking's nothing special”: [私|わたし]の[料理|りょうり]＿、[大|たい]したことないです。",
-            answers: ["なんか", "なんて"],
+            answers: ["なんか", "なんて", "なんか は"],
             explanation: "About your own things, なんか (or なんて) is modest.",
           },
           {
             prompt: "Casual, with なんか, suggesting: “How about something like a scarf as a present?”: プレゼントは、マフラー＿どう？",
-            answers: ["なんか"],
+            answers: ["なんか", "なんて"],
             explanation: "Noun + なんか offers it loosely: マフラーなんかどう？",
           },
           {
@@ -1435,21 +1460,21 @@ export const n3Degree: Lesson[] = [
         questions: [
           {
             prompt: "Casual, with しかない (use [謝|あやま]る): “I've upset her, so all I can do is apologise”: [彼女|かのじょ]を[怒|おこ]らせてしまったから、＿。",
-            answers: ["[謝|あやま]る しか ない", "[謝|あやま]る しか ない よ", "[謝|あやま]る しか ない ね"],
+            answers: ["[謝|あやま]る しか ない", "[謝|あやま]る しか ない よ", "[謝|あやま]る しか ない ね", "[謝|あやま]る しか ない な", "[謝|あやま]る しか ない ん だ"],
             explanation: "Plain non-past + しかない: [謝|あやま]るしかない.",
           },
           {
             prompt: "Polite, with しかない (use [諦|あきら]める): “There are no tickets left, so we'll have to give up”: チケットがもうないので、＿。",
-            answers: ["[諦|あきら]める しか ありません", "[諦|あきら]める しか ない です"],
+            answers: ["[諦|あきら]める しか ありません", "[諦|あきら]める しか ない です", "[諦|あきら]める しか ありません ね", "[諦|あきら]める しか ない です ね", "[諦|あきら]める しか ない ん です"],
             explanation: "Polite: [諦|あきら]めるしかありません.",
           },
           {
-            prompt: "With しか, only (casual, end with ない): “There's only one bus an hour”: バスは[一時間|いちじかん]に[一本|いっぽん]＿。",
-            answers: ["しか ない"],
+            prompt: "Casual, with しか, only (use ある): “There's only one bus an hour”: バスは[一時間|いちじかん]に[一本|いっぽん]＿。",
+            answers: ["しか ない", "しか ない よ", "しか ない ね"],
             explanation: "After a number, しか + negative means “only”: [一本|いっぽん]しかない.",
           },
           {
-            prompt: "Fix it (“There's no bus, so we'll have to walk”): バスがないから、[歩|ある]きしかない。",
+            prompt: "Fix it (“There's no bus, so we'll have to walk”): バスがないから、[歩|ある]いてしかない。",
             answers: ["バス が ない から、 [歩|ある]く しか ない。"],
             explanation: "しかない follows the plain non-past: [歩|ある]くしかない.",
           },
@@ -1492,7 +1517,7 @@ export const n3Degree: Lesson[] = [
         type: "text",
         text: "なかなか〜ない is “not easily”: you wait or try, and it doesn't happen. With a positive, なかなか means “quite, pretty” (なかなかおいしい), so the ending decides. めったに〜ない is “hardly ever”, rarer than あまり〜ない. [別|べつ]に〜ない shrugs: not especially, no particular reason; [別|べつ]に alone is a curt “not really”. とても with a negative, usually a potential (can …), means “there's no way”; with a positive, it's “very”.",
       },
-      { type: "heading", text: "けっして, まったく: never, not at all" },
+      { type: "heading", text: "けっして: never, by no means" },
       {
         type: "examples",
         items: [
@@ -1512,6 +1537,17 @@ export const n3Degree: Lesson[] = [
             alt: "[彼|かれ] は {けっして} [悪|わる]い [人|ひと] じゃ ありません。",
           },
           {
+            jp: "[母|はは] は {けっして} うそ を つかない。",
+            en: "My mother never tells lies.",
+            alt: "[母|はは] は {けっして} うそ を つきません。",
+          },
+        ],
+      },
+      { type: "heading", text: "まったく: not at all" },
+      {
+        type: "examples",
+        items: [
+          {
             jp: "[昨日|きのう] の [試験|しけん] は {まったく} [分|わ]からなかった。",
             en: "I didn't understand a thing in yesterday's exam.",
             alt: "[昨日|きのう] の [試験|しけん] は {まったく} [分|わ]かりません でした。",
@@ -1521,9 +1557,19 @@ export const n3Degree: Lesson[] = [
             en: "This town hasn't changed at all since the old days.",
             alt: "この [町|まち] は [昔|むかし] と {まったく} [変|か]わって いない。",
           },
+          {
+            jp: "[私|わたし] は [料理|りょうり] が {まったく} できません。",
+            en: "I can't cook at all.",
+            alt: "[私|わたし] は [料理|りょうり] が {まったく} できない。",
+          },
+          {
+            jp: "[彼|かれ] の [言|い]う こと は {まったく} [信|しん]じられない。",
+            en: "I can't believe a word he says.",
+            alt: "[彼|かれ] の [言|い]う こと は {まったく} [信|しん]じられません。",
+          },
         ],
       },
-      { type: "heading", text: "なかなか, めったに: not easily, hardly ever" },
+      { type: "heading", text: "なかなか: not easily, just won't" },
       {
         type: "examples",
         items: [
@@ -1537,6 +1583,22 @@ export const n3Degree: Lesson[] = [
             en: "New words just won't stick, however hard I try.",
             alt: "[新|あたら]しい [言葉|ことば] が {なかなか} [覚|おぼ]えられない。",
           },
+          {
+            jp: "[今日|きょう] は [仕事|しごと] が {なかなか} [終|お]わらない。",
+            en: "I just can't seem to get my work finished today.",
+            alt: "[今日|きょう] は [仕事|しごと] が {なかなか} [終|お]わりません。",
+          },
+          {
+            jp: "[子供|こども] が {なかなか} [寝|ね]ません。",
+            en: "The children just won't go to sleep.",
+            alt: "[子供|こども] が {なかなか} [寝|ね]ない。",
+          },
+        ],
+      },
+      { type: "heading", text: "めったに: hardly ever" },
+      {
+        type: "examples",
+        items: [
           {
             jp: "[父|ちち] は [忙|いそが]しくて、 [家|いえ] に {めったに} いません。",
             en: "My father's so busy he's hardly ever at home.",
@@ -1552,15 +1614,20 @@ export const n3Degree: Lesson[] = [
             en: "My brother hardly ever gets angry, but when he does, he's scary.",
             alt: "[兄|あに] は {めったに} [怒|おこ]らない けど、 [怒|おこ]る と [怖|こわ]い です。",
           },
+          {
+            jp: "[映画|えいが] は {めったに} [見|み]ません。",
+            en: "I hardly ever watch films.",
+            alt: "[映画|えいが] は {めったに} [見|み]ない。",
+          },
         ],
       },
-      { type: "heading", text: "[別|べつ]に, とても: not particularly, can't possibly" },
+      { type: "heading", text: "[別|べつ]に: not particularly" },
       {
         type: "examples",
         items: [
           {
             jp: "{[別|べつ]に} [怒|おこ]って ない よ。",
-            en: "I'm not particularly angry.",
+            en: "I'm not angry or anything.",
             alt: "{[別|べつ]に} [怒|おこ]って いません よ。",
           },
           {
@@ -1574,6 +1641,17 @@ export const n3Degree: Lesson[] = [
             alt: "{[別|べつ]に} [行|い]きたくない けど、 [誘|さそ]われた から [行|い]きます。",
           },
           {
+            jp: "{[別|べつ]に} [急|いそ]いで いない から、 ゆっくり [食|た]べて。",
+            en: "I'm not in a hurry or anything, so take your time eating.",
+            alt: "{[別|べつ]に} [急|いそ]いで いない ので、 ゆっくり [食|た]べて ください。",
+          },
+        ],
+      },
+      { type: "heading", text: "とても: can't possibly" },
+      {
+        type: "examples",
+        items: [
+          {
             jp: "こんな に たくさん、 [一日|いちにち] で は {とても} [終|お]わらない。",
             en: "There's so much of it: there's no way I'll finish in a day.",
             alt: "こんな に たくさん、 [一日|いちにち] で は {とても} [終|お]わりません。",
@@ -1582,6 +1660,16 @@ export const n3Degree: Lesson[] = [
             jp: "あんな [難|むずか]しい [曲|きょく]、 [私|わたし] に は {とても} [弾|ひ]けない よ。",
             en: "A piece that hard? There's no way I could play it.",
             alt: "あんな [難|むずか]しい [曲|きょく]、 [私|わたし] に は {とても} [弾|ひ]けません よ。",
+          },
+          {
+            jp: "この [荷物|にもつ] は、 [一人|ひとり] で は {とても} [運|はこ]べません。",
+            en: "There's no way I can carry this luggage on my own.",
+            alt: "この [荷物|にもつ] は、 [一人|ひとり] で は {とても} [運|はこ]べない。",
+          },
+          {
+            jp: "[恥|は]ずかしくて、 {とても} [言|い]えない。",
+            en: "It's so embarrassing, I couldn't possibly say it.",
+            alt: "[恥|は]ずかしくて、 {とても} [言|い]えません。",
           },
         ],
       },
@@ -1595,7 +1683,7 @@ export const n3Degree: Lesson[] = [
         type: "callout",
         kind: "mistake",
         title: "They need the negative",
-        text: "✗ [彼|かれ]はけっして[遅|おく]れます ✓ [彼|かれ]はけっして[遅|おく]れません. けっして, まったく, めったに and [別|べつ]に set up a negative ending; without it the sentence doesn't hold together. (なかなか and とても do take positives, but then they mean “quite” and “very”.)",
+        text: "✗ [彼|かれ]はけっして[遅|おく]れます ✓ [彼|かれ]はけっして[遅|おく]れません. けっして and めったに set up a negative ending; without it the sentence doesn't hold together. まったく and [別|べつ]に mean “not at all” and “not particularly” only with a negative (まったく[同|おな]じ is “exactly the same”). なかなか and とても take positives too, but then they mean “quite” and “very”.",
       },
       {
         type: "dialogue",
@@ -1625,12 +1713,12 @@ export const n3Degree: Lesson[] = [
           },
           {
             prompt: "Casual, with [別|べつ]に (use [好|す]き): “I don't especially like sweet things”: [甘|あま]いものは＿。",
-            answers: ["[別|べつ]に [好|す]き じゃ ない", "[別|べつ]に [好|す]き で は ない"],
+            answers: ["[別|べつ]に [好|す]き じゃ ない", "[別|べつ]に [好|す]き で は ない", "[別|べつ]に [好|す]き じゃ ない よ", "[別|べつ]に [好|す]き で も ない"],
             explanation: "[別|べつ]に + a negative shrugs: not especially.",
           },
           {
             prompt: "Fix it (“There's no way I can eat all this”): こんなにたくさん、とても[食|た]べられる。",
-            answers: ["こんな に たくさん、 とても [食|た]べられない。"],
+            answers: ["こんな に たくさん、 とても [食|た]べられない。", "こんな に たくさん、 とても [食|た]べられません。"],
             explanation: "For “can't possibly”, とても needs a negative: とても[食|た]べられない.",
           },
         ],
@@ -1657,6 +1745,7 @@ export const n3Degree: Lesson[] = [
         headers: ["Before it", "Example"],
         rows: [
           ["たとえ + Verb て form + も", "たとえ [雨|あめ] が [降|ふ]って も"],
+          ["たとえ + い-adjective くても", "たとえ [高|たか]くて も"],
           ["たとえ + Noun or な-adjective + でも", "たとえ [冗談|じょうだん] で も"],
           ["どんなに + い-adjective くても", "どんなに [忙|いそが]しくて も"],
           ["いくら + Verb て form + も", "いくら [食|た]べて も"],
@@ -1682,14 +1771,14 @@ export const n3Degree: Lesson[] = [
             alt: "{たとえ} [親|おや] に [反対|はんたい] されて も、 [彼|かれ] と [結婚|けっこん] します。",
           },
           {
+            jp: "{たとえ} [眠|ねむ]くて も、 [宿題|しゅくだい] は します。",
+            en: "Even if I'm sleepy, I'll do my homework.",
+            alt: "{たとえ} [眠|ねむ]くて も、 [宿題|しゅくだい] は する。",
+          },
+          {
             jp: "{たとえ} [冗談|じょうだん] で も、 そんな こと を [言|い]って は いけない よ。",
             en: "Even as a joke, you mustn't say things like that.",
             alt: "{たとえ} [冗談|じょうだん] で も、 そんな こと を [言|い]って は いけません よ。",
-          },
-          {
-            jp: "{たとえ} [小|ちい]さな ミス で も、 [報告|ほうこく] して ください。",
-            en: "Please report any mistake, however small.",
-            alt: "{たとえ} [小|ちい]さな ミス で も、 [報告|ほうこく] して ね。",
           },
           {
             jp: "{たとえ} [一日|いちにち] [五分|ごふん] で も、 [毎日|まいにち] [続|つづ]ける こと が [大切|たいせつ] です。",
@@ -1698,7 +1787,7 @@ export const n3Degree: Lesson[] = [
           },
         ],
       },
-      { type: "heading", text: "どんなに, いくら〜ても: no matter how" },
+      { type: "heading", text: "どんなに〜ても: no matter how" },
       {
         type: "examples",
         items: [
@@ -1718,6 +1807,17 @@ export const n3Degree: Lesson[] = [
             alt: "{どんなに} [高|たか]くて も、 この [絵|え] が [欲|ほ]しい です。",
           },
           {
+            jp: "{どんなに} [遠|とお]くて も、 [会|あ]い に [行|い]きます。",
+            en: "However far it is, I'll come and see you.",
+            alt: "{どんなに} [遠|とお]くて も、 [会|あ]い に [行|い]く よ。",
+          },
+        ],
+      },
+      { type: "heading", text: "いくら〜ても: no matter how much" },
+      {
+        type: "examples",
+        items: [
+          {
             jp: "{いくら} [食|た]べて も [太|ふと]らない [人|ひと] が [羨|うらや]ましい。",
             en: "I envy people who never put on weight, however much they eat.",
             alt: "{いくら} [食|た]べて も [太|ふと]らない [人|ひと] が [羨|うらや]ましい です。",
@@ -1726,6 +1826,16 @@ export const n3Degree: Lesson[] = [
             jp: "{いくら} [電話|でんわ] して も、 [彼女|かのじょ] は [出|で]ません でした。",
             en: "However many times I phoned, she didn't answer.",
             alt: "{いくら} [電話|でんわ] して も、 [彼女|かのじょ] は [出|で]なかった。",
+          },
+          {
+            jp: "{いくら} [考|かんが]えて も、 [答|こた]え が [分|わ]からない。",
+            en: "No matter how much I think about it, I can't work out the answer.",
+            alt: "{いくら} [考|かんが]えて も、 [答|こた]え が [分|わ]かりません。",
+          },
+          {
+            jp: "{いくら} [安|やす]くて も、 [使|つか]わない もの は [買|か]いません。",
+            en: "However cheap it is, I don't buy things I won't use.",
+            alt: "{いくら} [安|やす]くて も、 [使|つか]わない もの は [買|か]わない。",
           },
         ],
       },
@@ -1739,7 +1849,7 @@ export const n3Degree: Lesson[] = [
         type: "callout",
         kind: "mistake",
         title: "たとえ needs ても",
-        text: "✗ たとえ[雨|あめ]が[降|ふ]ったら ✓ たとえ[雨|あめ]が[降|ふ]っても. たとえ, どんなに and いくら go with ても (or でも), never with たら or ば.",
+        text: "✗ たとえ[雨|あめ]が[降|ふ]ったら ✓ たとえ[雨|あめ]が[降|ふ]っても. たとえ, どんなに and いくら go with a ても ending (ても, でも), never with たら or ば.",
       },
       {
         type: "dialogue",
@@ -1759,7 +1869,7 @@ export const n3Degree: Lesson[] = [
           },
           {
             prompt: "With たとえ, after a noun: “Even if you're the company president, you have to keep the rules”: たとえ[社長|しゃちょう]＿、ルールは[守|まも]らなければならない。",
-            answers: ["で も"],
+            answers: ["で も", "で あって も"],
             explanation: "A noun takes でも: たとえ[社長|しゃちょう]でも.",
           },
           {

@@ -1,0 +1,853 @@
+# Progress history
+
+The full project log, moved out of `CLAUDE.md` on 2026-12-22 so it no longer loads into every session. Search it by phase id (A1–I10, Phase 0, JLPT Phase 1, JLPT Phase 2) or feature name; don't read it whole. Add new Built, How it was checked, Numbers and dated Decisions entries here. The Next and Waiting on the owner sections below are as they stood on 2026-10-29; the live ones are in `CLAUDE.md`.
+
+## Progress
+
+Plan: `docs/PLAN-features.md` (sub-phases A1–H3). Work happens on branch `features`; nothing merges into `main` unless the owner asks, and hosting/protection settings stay untouched. No deploys unless the owner asks.
+
+Content rules: `content/STYLE.md`. Before changing the reading engine (`lib/romaji.ts`, `lib/markup.ts`), read its §6: the corpus snapshot must stay unchanged unless the change is the point.
+
+### Next
+- **Owner's JLPT prompt (2026-10-21):** Phase 0 (progress export) is done and on main (2026-10-21). The owner then chose (2026-10-21) to do Phases 1–3 (N5–N2 grammar wired into the drills, placement to N2) and 4 (an LLM sentence checker, design first) now. **Phase 1's brief: `docs/PLAN-jlpt-phase1.md`** (start there); one phase per commit, then a report and a stop. Keep new tests to an absolute minimum (owner). JLPT phases fill the export's `jlptLevel` and `grammarPointId` (docs/EXPORT_FORMAT.md; bump `BACKUP_VERSION`).
+  - **Phase 1 is done (2026-10-27)** and reported (see Built). Its brief is `docs/PLAN-jlpt-phase2.md`; writers follow `docs/jlpt-writer-spec.md` (the Phase 1 spec with its review lessons, moved into the repo).
+  - **Phase 2 (N3) is under way (brief `docs/PLAN-jlpt-phase2.md`).** Step 0 (2026-10-28): both N3 lists fetched (Bunpro 220 points, JLPT Sensei 182); `docs/jlpt-phase2-inventory.md` classifies every Bunpro point (12 taught, 99 in the plan, 43 optional, 66 skipped, each with its reason) and holds the plan the owner approved ("six units", 62 lessons, 十四 `n3-reasons` to 十九 `n3-attitude`; no seventh unit). `KANJI_NUMERALS` goes to 十九. **Unit 十四 `n3-reasons` is done (checkpoint, 2026-10-28):** 7 lessons, 14 topics; written by Opus, reviewed by Sonnet (2 errors, 14 should-fix, 9 polish; all applied except two optional polish items), fixed by Sonnet; no needsReview left. **Unit 十五 `n3-time` is done (checkpoint, 2026-10-28):** 9 lessons, 13 topics; review 2 errors, 14 should-fix, 10 polish, all applied (P6 as a 無く → なく keyboard fold instead); no needsReview left. Notes: STYLE §5 lists うち, たび, とたん, ごと, おき in kana; `lib/quiz.ts` folds a keyboard's 毎/置き for ごと/おき only after a kanji word or at the start, 度/途端 as whole words, and 無く → なく (not 亡く); た上で has no cloze card (あとで fits every gap), たびに keeps noun-line cards only (と fits the verb lines); 週 is a counter; placement 14 bands; word-lessons ceiling 48 KB. Can't-verify, for the owner: 席は一つおきに vs 一席おきに; positive or neutral ばかりだ (仕事は大変になるばかり); 季節の変化につれて. **Unit 十六 `n3-relations` is done (checkpoint, 2026-10-29):** 13 lessons, 22 topics; review 3 errors, 16 should-fix, 11 polish, all applied; one needsReview kept (疲れるよりむしろ元気になります, the only verb + よりむしろ line, for a native speaker). Notes: STYLE §7 now states the compound-particle rule (について, にとって, として, をはじめ, に関して, に対して one word; に 比べて, に 代わって, に して は, と いう split); `lib/quiz.ts` accepts a keyboard's 言 for いう/いえ only after quoting と or って; として is disputed (Bunpro has としては/としても at N2); cloze highlights narrowed for に比べて, というのは and といえば/というと; にしては cards accept の割に (taught beside it); topic って, んだって and ということだ have no cloze card (は, そうだ/らしい, とのこと fit), recorded in `content/cloze-exclusions.ts`; どういう is one word; placement 15 bands; word-lessons ceiling 52 KB. Can't-verify, for the owner: むしろ for かえって in 薬を飲んだけどむしろ悪くなった; a busy Sunday with にしては; 来週の金曜日というと、十日ですね; 安いにしては never heard; 意見に対して反対する; 食べ物についてはどうですか; 友達にとって、料理を作りました as the ✗; narrowed というのは cards where とは also fits. **Stopped mid-fix on unit 十七 `n3-degree` (2026-10-29, owner asked to stop; WIP commit, not a checkpoint).** The Opus writer finished all 12 lessons (24 topics) and every test passed (1,021, after I raised the search-split ceiling in `tests/search-split.test.ts` from a third to two fifths: the lessons, topics and kanji grow while the words stay). A Sonnet review (3 errors, 13 should-fix, 16 polish, 6 can't-verify; findings were in the session scratchpad, `review/n3-degree-findings.md`, and may be gone) was being applied by a Sonnet fixer, stopped part-way. The tree typechecks; 6 tests fail: corpus and cloze snapshots (changed lines not yet read and accepted), placement (the `sae#2` prompt now says さえ…ば: read and accept), kanji (`羨` listed wrongly: missing or doubled in `content/kanji.ts`), words (`ばっかり` in three `bakari` quiz answers doesn't resolve: add support in `lib/words.ts` or drop it; `[羨|うらや]ましい` in `tatoe-temo` no longer resolves), and kanji-deck (follows from 羨). To resume: re-run the review if the findings file is gone (or diff against 5a18590), finish the fixes (E1 それでも as one word; E2 shika-nai Q3 prompt; E3 the では forms of だけでなく/ばかりでなく; S1 at least 4 examples per adverb and for いくら; S6 keyboard folds 何て, 勿論, 幾ら; one cloze rule across the unit), read and accept the snapshot diffs, run tests/typecheck/lint, look at one lesson at 375 px, and make unit 十七's checkpoint commit. Then units 十八–十九, each with a Sonnet reviewer and fixer, the checks, a 375 px look and a checkpoint commit. To start a writer, extract the JMdict common and KANJIDIC2 zips from `~/Downloads` into the session scratchpad and refetch the two lists if needed (curl worked for both). Unit 十四 notes: N2 is in `JLPT_FILTER_LEVELS` (ないわけにはいかない is tagged N2, Bunpro); `lib/quiz.ts` accepts a keyboard's 行 for いく only right after わけ に (は/も), in `acceptedForms`, so the quiz, cloze and register drills all take it (STYLE §5 lists the idiom); によって/による/によれば are function words in `lib/words.ts`; ni-yotte's cause/means lines have no cloze cards (で fits every gap); placement has 13 bands; the word-lessons ceiling is 44 KB. Can't-verify, for the owner: whether cause ために with a non-past state is "rather formal"; 約束を忘れるわけがない / 怒るわけがない (はずがない odd with your own will); わけにいかない and わけには いかない です as accepted forms.
+    - Unit 十二: the conjugation trainer asks the passive, causative, causative-passive, honorific and humble forms. Keigo cloze cards where the plain polite verb fits are excluded (keigo is drilled by the quizzes and the trainer). The checker folds 致し, 頂き and 仰る to kana.
+    - How the units are made: one writer agent per batch from a shared spec (`writer-spec.md` in the session's side-session notes, with the review lessons appended), then a fresh reviewer and a fixer. Owner, 2026-10-22: reviewers and fixers on Sonnet from here on, one review per unit, Haiku only for mechanical passes.
+    - Step 3's engine is done: `lib/conjugate.ts` builds `causativePassive` (書かせられる, short 書かされる as a variant, not for す-verbs), `honorific` (お〜に なる; special verbs from a table) and `humble` (お〜 する for an allow-list; special verbs from a table), with golden rows. The trainer asks ば (from `n4-conditions/ba`); the other new forms wait for unit 十二's lessons.
+    - The quiz checker (`lib/quiz.ts`) now accepts a keyboard's kanji for whole-word grammar nouns (時, 事, 方, 頃…), すぎ → 過ぎ, ほしい → 欲しい and helper verbs after て (見る, 置く, 行く, 来る), and the ている contraction (てる, てた, てます). STYLE §5 records it.
+    - Skipped for Phase 2 (N3 on both lists, checked live on Bunpro): ために, ずに. Tagged N3 inside N4 units (Bunpro N3, Sensei N4): のに (purpose), ことにする/ことになる, ことがある (sometimes); the `/grammar` filter offers N3.
+    - Vitest's per-test timeout is 20 s (deck-building tests take seconds under the full run's load). The More words deck shrinks as lessons take its words (1,974 cards after 十一 part 1).
+    - Earlier (2026-10-21): Step 0 and the exemplar lesson, approved by the owner.
+    - Step 0: `jlpt` tags (`content/jlpt.ts`, Bunpro primary, JLPT Sensei cross-check; both lists saved in the side-session notes) on 37 lessons and every grammar topic (required on `GrammarTopic`); `needsReview` on examples, dialogue lines and quiz questions, printed by `npm run dump` as `REVIEW`; the `/grammar` level chips (`components/GrammarLevels.tsx`, CSS in `app/globals.css`); `KANJI_NUMERALS` to 十三; the export fills `lessons[].jlptLevel` and `items[].lessonId/jlptLevel/grammarPointId` (`/data` passes Type it line keys and single-topic lessons).
+    - Exemplar: unit 九 `n5-essentials` with `temo-ii` (てもいい / てはいけない), two topics in a new grammar group, two placement picks. Other units are added as their lessons are written (no empty tabs).
+    - Words a lesson takes from the expansion leave their batch (a `// moved to the lessons` comment) and join `MOVED_TO_LESSONS` in `content/words/expansion/index.ts`; extra (kanji-example) words move into the lesson lists. Studied More words cards for them stay saved but are no longer asked.
+    - `lib/words.ts` resolves the ちゃ/じゃ contraction of ては/では.
+    - Disputed so far: contrastive は (Sensei N4), counters (no list item), the word-order topics (not list items). Bunpro has がほしい, かた, とき, てある at N4 where Sensei has N5.
+  - Every new drill answers through `logAnswer()` (or `recordReview()`) in `lib/stores.ts` with `{answer, ms, mode}`, so it reaches the history; lessons are marked done through `setLessonsDone()`, which logs the time.
+- **The feature plan (A1–H3) and the owner's ten follow-up items (I1–I10) are done.** `features` was pushed to `main` on 2026-10-15 with the owner's permission (see Decisions). Where to pick up:
+  - After the deploy, check the live site:
+    - the browser offers to install the app, with the red-dot icon;
+    - `/keyboard` loads and is in the Practice menu;
+    - a kanji page lists its lessons, and the word card shows "In the lessons";
+    - a quiz offers "Try the N you missed again", and then "Mark this lesson as done" once every answer is right;
+    - "Study the More words deck too" on `/vocabulary` loads cards;
+    - "New cards a day" on the Today card;
+    - search finds words, and `/search-items.json` is about 139 KB (`/search-index.json` is gone);
+    - a page's font stylesheet has about 180 `@font-face` rules.
+  - The items under "Waiting on the owner" below.
+  - `npm run expand-refresh` on JMdict 3.6.2 reports 17 "part of speech now …" findings. They are G2's reviewed corrections (`// pos: was X`), present before I10. Teach the script to accept a correction marked in the batch, so it exits 0 again.
+  - I8 idea: a sweep pass that lays the home page out with the web fonts blocked and then loaded, and fails if anything above the fold moves. The remaining 0.03 CLS is the Today card's date wrapping its last word in the fallback (date- and width-dependent).
+  - Optional: more expansion batches (from candidate 2251; proper nouns only for countries, major cities and the modern era names).
+  - The quiz retry and finish panel (I4, I5) are pure in `lib/quiz-rounds.ts`; the daily new-card limit (I7) is in `lib/new-cards.ts`, with `answerScheduled` in `lib/stores.ts` as the one way a drill answers a scheduled card.
+  - More expansion batches, if wanted: candidates 2251 on, written and reviewed as G2 was (writer spec in the session scratchpad; restate it in the agent prompt: keep id/jp/pos/verb as given, short English meanings of 60 characters at most in British spelling, verbs start "to", "(する: to …)" for suru nouns, a topic from the list, `// skipped: id jp (reason)` lines, `kana: "reading"` candidates skipped for the owner; proper nouns skipped except countries, major cities and the modern era names).
+  - The credits page, the footer credit line and the dictionary JSON's licence field are already live for the existing JMdict/KANJIDIC2 data.
+  - Before each later session's batches, `npm run expand-refresh -- <jmdict-eng.json>` (the full file) checks every word against the newest JMdict.
+  - Installing devDependencies: use `npx -y npm@11 i -D …` (npm 10 strips the lockfile's `libc` fields). Playwright stays pinned at 1.56.1, which matches the pre-installed Chromium at /opt/pw-browsers; don't run `playwright install`. Run the sweep on a sample first (`--route`), then the whole site.
+  - The service worker is live on any build that reaches main: to remove it, set `RETIRE_WORKER` in `lib/service-worker.ts` and deploy (its header comment says why deleting the route isn't enough).
+  - E2's kanji set is the interim lesson set; when Waller's lists arrive, build `kanji-n5`/`kanji-n4` decks with `kanjiDeck(cards, id)` (learned kanji count across every deck whose id starts with "kanji"). Keep a deck's same-word siblings in different groups, and say on the answer side which kanji a card is for (as now).
+  - A new deck registers in three places: its card data in `lib/review-data.ts` (`reviewData` and `reviewIds`), its deck in `components/review/ReviewQueue.tsx` (`queueFrom`), and its id in `lib/notebook.ts` if the home page names it.
+  - Deck and card builders (E) must never import `content/reading.ts` or `lib/corpus.ts`; `tests/reading.test.ts` checks this.
+  - The "new kanji only" furigana rules (`furiganaCss`, specificity 0,3,1) must stay less specific than the reading view's (`:root body .reading-view …`, 0,3,2), or the reading view would show readings for unlearned kanji. New pages that show kanji outside the lessons and the dictionary must add them to `furiganaKanji()` (`tests/kanji-deck.test.ts` checks the corpus, grammar and date).
+  - Keep `lib/joyo.ts` (and its 135 KB `content/data/joyo.json`) out of client code; `tests/lookup.test.ts` and `tests/dictionary.test.ts` check the client imports. The 常用 readings reach the client through `/dictionary-data.json`, loaded by `lib/load-dictionary.ts`.
+  - The N5/N4 kanji wait for Jonathan Waller's lists (see Waiting on the owner); E2 shipped on the lesson kanji meanwhile.
+  - Lessons written later still follow these rules:
+    - Every typed answer needs all its correct alternatives listed. The checker ignores spaces and punctuation and folds a few keyboard kanji spellings (美味しい); nothing else. Digit forms (3本) are listed by hand where a number is typed.
+    - Reviewers in B2–B5 all flagged quiz questions that copy a lesson's own lines, or lines from other units. Use fresh words in quizzes, and grep the other units before writing an example.
+    - Quiz prompts must name the register when both are possible ("Casual negative"), or list both.
+    - A quiz that tests a reading must ask for kana and list only kana answers: a ruby answer also accepts the kanji, which gives the reading away.
+
+### Built
+- **Phase 0 (2026-10-07):** repository audit and feature plan. No code changes.
+- **A1 Style guide and reading safety net (2026-10-07):**
+  - `content/STYLE.md` rewritten: furigana, kana vs kanji (checked against the official 常用漢字表 text), the romaji scheme, word spaces, punctuation, registers, the lesson template and the review process.
+  - `lib/corpus.ts` walks every Japanese line. `npm run dump [-- unit|lesson]` prints the reviewers' dump (location, Japanese, reading, romaji, English). `scripts/ts-paths.mjs` lets Node run TypeScript scripts with the app's `@/` imports.
+  - `tests/golden-readings.test.ts` pins the romaji scheme case by case. `tests/__snapshots__/corpus.txt` pins every line's reading and romaji (accept a reviewed diff with `npm test -- -u`).
+  - Reading engine:
+    - A kanji word read は/へ/を (歯, 葉) is no longer read as a particle. Proven by an unchanged snapshot.
+    - ・ separates words, and 『』 become quotes.
+    - Name hyphens come from an explicit `-` in the markup (`[田中|たなか]-さん`), hidden in Japanese, instead of a guess. Family words now read okaasan, not okaa-san, and titles read yamada-sensei.
+  - New content checks: readings in hiragana, full-width punctuation in sentences, 〜 and ー written correctly, no half-width kana or full-width digits, stacked particles written separately, names joined with `-`.
+  - Content fixes (each shows in the snapshot diff):
+    - 寿司 → すし, お腹 → おなか, 相槌 → あいづち: these readings and kanji are not 常用.
+    - Word spacing: よくない, 静か な, ません でした, 一緒 に, そう なん だ.
+    - Set greetings written as one word: いってきます, いってらっしゃい, おかえりなさい.
+    - Names joined with `-` in 9 lines; one grammar note corrected (よい is still the usual written form).
+
+- **A2 Versioned stores (2026-10-07):** every localStorage store is saved as `{"v": n, "data": …}`. `lib/envelope.ts` decodes with a migration chain. Raw values from before envelopes are read as version 0. Data written by a newer build is used as the fallback and never overwritten. Corrupt data falls back safely. `lib/schemas.ts` holds each store's version, migrations and validation; the validation repairs what it can, such as dropping one bad kana card instead of the whole schedule. The keys are unchanged (`np:settings`, `np:progress`, `np:srs`, `np:path-filter`), and the path filter store moved into `lib/stores.ts`.
+- **A2b Path tabs (owner request, 2026-10-07):** the path shows one unit per tab instead of one long list. The tabs follow the WAI-ARIA tab pattern: arrows, Home and End move between tabs, and only the open tab is a Tab stop.
+  - The first tab shown is the unit of the next unfinished lesson, and the reader's last choice is remembered. The path-filter store is now v2 `{unit, hideDone}`, migrated from v1's kind filter.
+  - `/#unit` links (the lesson breadcrumb) open their tab, and choosing a tab updates the address.
+  - The kind chips and the "All" list are gone. "Hide finished lessons" works per tab.
+- **A3 Design system and fresh look (owner request, 2026-10-08):**
+  - Tokens in `app/globals.css`: layered surfaces (paper, paper-2, paper-3, surface), ink, lines, accent, a "good" green, radii, shadows and an easing curve, all mapped to Tailwind utilities. Light and dark sets are ready for A4's `[data-theme]` override.
+  - Shared components in `components/ui/`: Button and ButtonLink, Chip, Panel (surface, outline, tint, well), Feedback (○ correct, ✕ wrong), Eyebrow, ProgressBar.
+  - The look:
+    - a soft sun behind the home title and a raised continue card with overall progress;
+    - pill nav and pill path tabs, with no scrollbar and faded edges;
+    - the unit in a raised panel with a progress bar;
+    - tinted idea panels and A/B pair cards;
+    - callouts coloured by kind: red mistake, quiet culture note, green tip;
+    - dialogues as chat bubbles;
+    - kana chips and a refreshed drill.
+  - Japanese inside English prose and table cells now carries `lang="ja"`: `langRuns()` groups each Japanese stretch into one span. `:lang(ja)` gets `line-break: strict`. Reduced motion also turns off transitions.
+- **A4 Display settings before paint (2026-10-08):**
+  - Settings v2: furigana kana/all/new/none, romaji, size S/M/L, Japanese typeface mincho/gothic, theme system/light/dark. Migrated from v1's script mode (furigana → all, kanji → none).
+  - `lib/display.ts`: `HEAD_SCRIPT` is plain ES5 inlined in `<head>` through `components/InlineScript.tsx`, the Next guide's helper. It sets five `data-*` attributes on `<html>` before the first paint. The server sends the defaults, and `suppressHydrationWarning` lets the script change them.
+  - `Jp`/`Rich`/`Cell` no longer read settings. Every Japanese line carries all its variants: ruby, the bare kana reading, word spaces and the romaji line. CSS picks one.
+  - Each kanji word carries `data-k` for E2's "new kanji only" mode, and `furiganaCss()` writes that mode's rules. The mode itself stays hidden in the menu until E2.
+  - Text size zooms `main`, so the header always fits a phone. The typeface is a CSS variable used by Japanese lines; titles and decorative marks stay mincho.
+  - The display panel is rebuilt on a shared `Segmented` radio-group component. A layout effect re-applies the attributes after React's development-mode remount.
+- **B1 Lesson template (2026-10-08):**
+  - Lessons gain `register` (polite/plain/both), `kinds`, `exempt` (template parts left out, each with a reason), and `alt` on examples and dialogue lines for the other register, shown beneath with a Casual/Polite label.
+  - A `quiz` block of typed questions, `components/lesson/Quiz.tsx`. Enter that confirms a Japanese keyboard's conversion doesn't submit.
+  - `lib/quiz.ts` checks answers exactly: each kanji word is accepted in kanji or kana, width is folded, and spaces and final punctuation are ignored. Near misses are named: romaji typed, a katakana word typed in hiragana, or は typed as わ.
+  - `lib/template.ts` and `tests/template.test.ts` enforce the template on every lesson not listed in `content/retrofit-pending.ts`, and fail if a listed lesson already passes, so the list can only shrink.
+  - `lib/register.ts`: a heuristic register classifier. Tests check that no line mixes registers, that every alt is the other register, and that polite and plain lessons stay so.
+  - `lib/romaji-input.ts`: a lenient romaji matcher (si/shi, tu/tsu, kyō/kyoo/kyou) for B2's kana quizzes and D3's search.
+  - Dialogue sides now follow the speaker, not the line number.
+  - Content: start/polite-and-casual follows the full template (4 core examples with alts, 2 pairs, a mistake callout, a dialogue, a culture note and a 4-question quiz). A new check stops word spaces inside Japanese in English prose, and one grammar caption was fixed by it.
+  - Phones: the nav links, the Display button and the chart chips keep their English names for screen readers.
+- **B2 Start, kana and word order on the template (2026-10-08):** 15 lessons converted: three-scripts, Hiragana 1–5, Katakana 1–4 and the 5 Word order lessons. 46 lessons remain.
+  - Quiz answer types:
+    - `answerIn: "romaji"`: kana lessons ask how a word is read, and the learner types romaji, since a Japanese keyboard would write the kana for them.
+      - `checkRomaji` matches leniently through `lib/romaji-input.ts`: si/shi, kyō/kyou, m/n before b, m, p, ん typed as nn, and dzu.
+      - It names a small っ or a long vowel that is missing or added, and ー typed as ei.
+    - `answerIn: "name"`: three-scripts asks for a script's name in English letters; the Japanese, in either kana, counts too.
+    - Typed Japanese answers now ignore punctuation inside the answer as well (はい、食べました).
+  - Markup `[!漢字|かんじ]` keeps a kanji and its furigana visible even in Kana only mode. three-scripts uses it so the learner can see what kanji look like, and Katakana 2 uses it for katakana that look like kanji (カ/力).
+  - Register `neutral` for lessons of single words (the kana lessons). It is tested: no word spaces, no sentence punctuation, no alt lines.
+  - Kana lessons:
+    - the highlights mark the kana being taught, and the pairs are minimal pairs (つき/すき, ふね/ほね, おと/おっと, シール/ツール, ビル/ビール, バッグ/バック);
+    - "in real conversation" is a culture note;
+    - quiz words never appear in the lesson's examples;
+    - beat splits show the sound (ko-o) and romaji the spelling (kou).
+  - Word order: dialogues in four lessons, alt lines in verb-last and topic-comment, and quizzes on reordering, dropping words and describing nouns.
+  - STYLE.md:
+    - kana lessons write every word in kana;
+    - the romaji and name answer types;
+    - the neutral register;
+    - the `[!…]` markup;
+    - the kana-lesson template notes;
+    - a named exception for 象は鼻が長い, credited to Mikami Akira.
+- **B3 Particles on the template (2026-10-08):** all 14 Particles lessons converted; 32 lessons remain.
+  - Every lesson has highlighted core examples, a one-change pair, a ✗/✓ mistake, a dialogue (a culture note in e-vs-ni) and a 4–5 question typed quiz listing every particle that fits: に/へ, を/から, から/ので/ですから, や/とか, と/って, ね/よね, contrast は, には.
+  - Answers of two particles are written with ・ (は・が), so the answer shown after a wrong try doesn't read as one word (はは, "mother"). Stacked particles in one blank are written as separate words (へ の, まで に), and the stacked-particle content test now covers への, にも, へも, からも and までに.
+  - Repeats removed: dialogues and examples that copied the Word order unit or each other were replaced (the pudding thief in wa-vs-ga, the morning walk in wo-object, the lost umbrella in no-linking, the cake in yo-ne).
+  - Checker:
+    - "Same sound, different spelling" now also fires inside longer answers (わが for は・が, わたしわ…). It compares romaji with the answer's own word spaces.
+    - Kanji spellings a keyboard offers for words the lessons write in kana (美味しい, 綺麗, 可愛い, 寿司, お腹, 林檎, 蜘蛛, 下さい) are folded to kana.
+- **C1 Conjugation engine (2026-10-08):** `lib/conjugate.ts`, pure. Dictionary form and class in, lesson markup out, so furigana and STYLE §7 word spaces carry through.
+  - 22 verb forms (polite and plain × affirmative/negative × non-past/past, て, たい, stem, potential, volitional, passive, causative, ば, たら, 〜なさい, 〜てください, plain imperative, な prohibitive), each tagged with its register. 13 adjective forms for i-adjectives, na-adjectives and nouns.
+  - Results are `{ok, jp, variants, colloquial?, note?}` or `{ok:false, reason}`. Variants: ないです/じゃないです negatives, いい → よい, the ろ/よ imperative, いらした. Colloquial: ら抜き potentials (見れる, 来れる).
+  - Exceptions: 行く (って/った), 問う/請う (うて), ある (ない), the honorific verbs (います stem and imperative, with a note), 下さる, ござる, stative verbs (見える, 聞こえる, 要る), and the forms that 分かる, できる and くれる lack. Exception tables are keyed by the written form, so 分かる and わかる both match.
+  - Compounds keep their head: 勉強 する, 持って くる. One-kanji する verbs (愛する) are refused rather than guessed.
+  - `tests/conjugate.test.ts`: golden tables typed by hand for 15 verbs (every form) and 7 adjectives and nouns, plus partial checks for 13 more. `tests/lesson-tables.test.ts` checks every conjugation cell in the grammar and verbs tables against the engine.
+  - Notes for later phases: E3's form identifier must name ambiguous forms (食べられる potential or passive; くれ and いらっしゃい stem or imperative). D1 needs a stative flag and JMdict's adj-ix tag, and should normalise 下さる and 持って来る at import. D2's reverse index must match multi-word outputs.
+- **B4 Core grammar and Verbs on the template (2026-10-08):** 17 lessons converted; 15 remain (Suffixes and Culture).
+  - Core grammar: です/だ, い- and な-adjectives, ある/いる, こそあど, question words, numbers and counters. Each has core examples with alts, a one-change pair, a ✗/✓ mistake, a dialogue, and a quiz.
+    - Numbers: quiz answers also accept digits (3本, 3人), because a Japanese keyboard often converts them. よじ, よにん and the いち of [一万|いちまん] are taught, and [何名|なんめい][様|さま] answers accept [三名|さんめい].
+    - The な-adjective traps きれい and 嫌い, なに/なん (the callout is written in kana so ✗ and ✓ differ in every display mode), and いい → よかった, with 良かった accepted.
+  - Verbs: groups (帰る/変える share a kana spelling), ます, ない, て, た, ている/てください, たい (and たがっている), volitional, potential and たら.
+    - The て lesson teaches the い-adjective くて (この店は安くておいしい), which particles/to-ya promised.
+    - Quizzes accept the contractions taught (食べてる, 食べてます, 来たがってる) and ら抜き where the lesson mentions it (起きれる).
+  - Every conjugation table is checked against the C1 engine. The masu-form example cells now read "飲みます: I drink".
+  - Renderer: callout titles render markup (a ruby title showed raw brackets). The corpus walks callout titles too.
+  - Content tests: the stacked-particle check covers more pairs, and 何名 is exempt from the name-join check.
+- **B5 Suffixes and Culture on the template (2026-10-08):** the last 15 lessons converted. All 62 lessons now follow the template, and `content/retrofit-pending.ts` is empty.
+  - Suffixes: さん/くん/ちゃん/様, titles (先生, 先輩, 部長, 社長), たち/ら/方, 人/語, 中, 屋, さ and お/ご.
+    - 中 teaches three uses: ちゅう for in the middle of (電話中) and for during or within (午前中, 夏休み中に), and じゅう for all through or all over (一日中, 世界中), with time words learned one by one. Its quiz asks for the reading in hiragana, so typing 中 doesn't count.
+    - 先輩 as a suffix is for school and clubs; at work seniors are usually さん. くん covers male friends and juniors, and at work any junior.
+  - Culture: polite or casual, avoiding あなた, すみません, aizuchi, soft refusals, uchi/soto and set phrases. Each now has core examples, a pair, a mistake, and a quiz with the openers and variants learners actually type (あの、すみません, え、ほんと？, 部長の佐藤, 大変申し訳ございません).
+  - Checker: a Japanese keyboard's kanji for set phrases (行ってきます, 行ってらっしゃい, お帰り, ご馳走様, 頂きます) are folded to kana.
+  - Content test: shop words ending in 屋 (本屋さん) aren't names, so they don't need the name hyphen.
+- **D1 Lesson dictionary and kanji data (2026-10-09):**
+  - `content/data/joyo.json`: the official 常用漢字表 (2010), parsed from the bunka.go.jp PDF by `scripts/data/parse-joyo.mjs`. It holds all 2,136 kanji and 4,388 readings (2,352 on, 2,036 kun, with the indented "special" ones marked), and the 付表's 116 entries (123 words). The script cross-checks every reading with KANJIDIC2, takes the okurigana split from it, and refuses to write unless the totals match the table's own.
+  - `lib/joyo.ts` checks a ruby reading against the table, kanji by kanji. It allows rendaku, small っ before the k/s/t/p rows (after く/き only before k/p), p sounds only after っ or ん, verb noun forms and stems (試合, 切手), 付表 words at the start of a word, 来's き/こ alone, and a short named list (日本 にほん, 大阪, 渋谷). STYLE.md §5 describes it.
+  - `tests/joyo.test.ts` runs it on every ruby in the lessons. Quiz answers may start voiced only when their prompt's blank follows a word.
+  - The lesson dictionary, `content/words/`: 537 words with written form, meaning, part of speech, verb class and topic, plus 94 extra words that serve only as kanji examples, and 14 names.
+    - `lib/words.ts` resolves every word of every lesson line. It accepts:
+      - an entry, or a form the C1 engine builds from one (forms of forms too: 食べたくない, 話せます, 来たがってる);
+      - an entry with a prefix or suffix (お客様, 会議中);
+      - a number and counter, where the reading must end in the counter's reading;
+      - a name with its suffix or title;
+      - a function word;
+      - a chart fragment, only in kana charts, tables and answers.
+    - Kana spellings resolve by reading. Homophones the lessons write in kana (つき, かき, よる, きた) are listed with the meaning the lessons intend.
+    - `tests/words.test.ts` checks full coverage, including the kanji words in English prose.
+    - `npm run check-words -- <jmdict.json>` checks every word against JMdict: all 631 agree on part of speech and verb class; 16 aren't in JMdict's common-words file (affixes, おばさん, ござる, 五段…).
+  - `content/kanji.ts`: all 404 kanji the lessons use, with meanings chosen for learners, KANJIDIC2 stroke counts, and one or two example words from the dictionary. Readings come from joyo.json. `tests/kanji.test.ts` checks coverage and examples.
+  - Licences: kanji.ts and joyo.json say they're CC BY-SA 4.0 (derived from KANJIDIC2 © EDRDG). The 常用漢字表 is a government notice, outside copyright.
+  - Content: 伊藤 became 遠藤, because 伊 isn't in the 常用漢字表. よい is written in kana, and the quiz answer 良かった is accepted as a keyboard's spelling.
+- **D2 Word inspector and kanji pages (2026-10-14):**
+  - Every Japanese line (examples, pairs, dialogue, alts, Japanese-only table cells) is a toolbar of words. The line is one Tab stop (a roving tab index); arrows, Home and End move between words, Enter or Space opens a card, and Escape closes it and returns focus to the word. Tapping a word opens it; tapping elsewhere closes it. The card is a bottom sheet, so narrow table cells and the romaji line don't move. A hidden status line announces the word and meaning.
+  - `Jp.tsx` groups the parsed tokens at word spaces, so a highlight across two words ({じゃ ありません}) stays whole, and rebuilds each word's markup for the lookup. Marks and titles inside links and headings, the vertical lesson mark and the quiz answer opt out (`inspect={false}`).
+  - `lib/lookup.ts`: exact on written form and reading, inflected forms through the resolver's engine index ("polite past of 食べる"), no fuzzy match. Counters, names, numbers, particles and table endings get their own labels. Lesson words win over the 94 extra words, which still beat a bare name or number ([森|もり] is "forest"). A word with no entry still shows its kanji.
+  - The card shows the dictionary form, its reading, the meaning, the form or affix, and each kanji with its meanings and 常用 readings (special ones dimmed), linked to its page.
+  - `/dictionary-data.json` is a `force-static` route (118 KB) fetched on the first tap; a failed fetch is retried on the next one.
+  - `/kanji/[char]`: 404 static pages with the table's on and kun readings (okurigana in brackets, special readings dashed), stroke count, and example words shown in kanji in every furigana mode, each inspectable.
+
+- **D3 Dictionary page (2026-10-14):** `/dictionary`, linked from the nav as 辞書.
+  - `lib/dictionary.ts`, pure: entries from the dictionary data (lesson words, then the 94 extra words as "Expansion"), each with its written form, kana reading, romaji, kana row and match keys.
+    - Search by kanji or kana (katakana folded to hiragana; ー, おう and えい folded, so こうひい finds コーヒー), by romaji through `lib/romaji-input.ts` (si/shi, nn, kyō; long vowels shortened as a whole-word fallback, so kyo and sensee work), or by English (a whole gloss, a gloss word that starts with the query, then a word start anywhere; "to", "a" and "the" ignored; accents folded).
+    - Ranking: exact, then prefix, then inside; ties put lesson words first, then shorter readings.
+    - Filters: topic, source, starting kana row (voiced kana count with their row), and My words.
+    - CSV: RFC 4180 quoting, a UTF-8 byte order mark and CRLF. Columns: Japanese, reading, romaji, meaning, part of speech, topic, source.
+    - The growth reducer shows 40 results per batch and starts again at one batch for each new search.
+  - My words: store `np:my-words` v1, a list of entry ids (`written markup#pos`, since 本 is a noun and a counter), validated to unique strings and listed in `SCHEMAS` for H3. Ids that no longer match an entry are kept but not counted.
+  - `components/dictionary/DictionaryBrowser.tsx`: the page's HTML holds no words. The data is fetched when the browser is idle, or at once when the search box gets focus. Results are built in a transition, the query is deferred, and the list grows in a transition when its end nears the screen (IntersectionObserver) or through a "Show more" button. Each row is the word with forced furigana (inspectable), its meaning, part of speech and topic, and a ☆ toggle. The kana beside the word shows only when furigana is hidden.
+  - `lib/load-dictionary.ts`: the shared fetch, moved out of InspectorLine.
+  - Header: four nav links fit 375 px (tighter phone padding); under 375 px the wordmark hides and the dot stays as the home link.
+- **F1 Grammar overview (2026-10-14):** `/grammar`, linked from a new "Reference" section on the home page (with the dictionary).
+  - `content/grammar.ts`: 61 topics in five groups (how a sentence works, particles, nouns and adjectives, existence and questions, verb forms), from 37 lessons. Each has a pattern with English placeholders, a meaning, its lesson and one to three examples (96 in all), copied verbatim from the lesson's examples, pairs, dialogue or alt lines, with the lesson's English. Examples that differ only in register carry a Polite or Casual label.
+  - `tests/grammar.test.ts`: every example appears verbatim (Japanese and English) in its lesson; every particle, grammar and verb lesson has a topic; topics follow path order; examples are highlighted (two copied lines have no highlight in their lesson); register labels agree with `lib/register.ts`; no word space after a particle in the prose.
+  - `lib/corpus.ts` adds the patterns and meanings as prose fields, so the content, 常用, kanji and word-coverage tests check them. The examples aren't added again, so the corpus snapshot is unchanged.
+  - The page: a strip of group links, then one card per topic (pattern as its heading, meaning, inspectable examples, a link to the lesson). Each topic has an anchor.
+- **F2 Reading view (2026-10-14):** `/read`, linked from the home page's Reference section.
+  - `content/reading.ts`: original texts (a shop-door sign, a café menu with prices, a casual chat, a news headline and lead, a seven-line story) and four haiku (Bashō: 古池や, 閑かさや; Issa: 雀の子, 名月を), each with its poet and the edition to check it against. Translations are ours.
+  - Kanji show without furigana by default, whatever the global furigana mode. A "Show readings over the kanji" checkbox shows them with CSS alone (`:has()`); it sticks under the header and isn't offered where `:has()` is missing. Each line has a "Meaning" disclosure with its romaji and English. Words are inspectable, except in the haiku.
+  - Styling is CSS only: a double-bordered sign, a menu with dotted leaders, chat bubbles (an ordered list, with "You:" and the friend's name for screen readers), a ruled headline, a story card and a tinted haiku panel.
+  - Reading texts write numbers in digits with one ruby group over the number and counter (`[10時|じゅうじ]`, `[400円|よんひゃくえん]`), so the furigana and romaji give the spoken number; STYLE §8 says so, and `tests/joyo.test.ts` checks the counter's kanji against the end of the reading.
+  - Quoted texts: STYLE §5 now lets the haiku keep their edition's kanji (蛙, 蝉, 雀, 閑 しず). The corpus marks them `quoted`, and the 常用, kanji-data and dictionary tests skip them; the markup and content tests still cover them.
+  - Corpus: `readingFields()` adds every line and price, so the snapshot gained 48 lines (no existing line changed).
+  - Dictionary: 9 new lesson words for the texts (本日, 今朝, 店長, 休業, 初雪, アイス, うれしい, ぬれる, オッケー), and 午後 moved from the extra words.
+  - `tests/reading.test.ts`: only the page and the corpus import the texts, and only tests and scripts import the corpus (aliases, relative paths and dynamic imports); digits, not kanji numerals; every haiku names its poet and edition and is quoted; the chat stays casual, the story polite, signs and news polite or bare phrases.
+- **Extras menu (owner request, 2026-10-14):** the nav's 辞書 link became 参考 (Extras), a native popover menu with the grammar overview, the dictionary and the reading view. It replaces one link, so the header still fits 375 px; the button is highlighted on those pages and on kanji pages. Checked in the browser at 375 px, light and dark: links navigate and close the menu, Escape and outside taps close it, Tab reaches the menu items with a visible ring, console clean.
+
+- **F3 Search (2026-10-14):** a search button in the header, and / or Ctrl/⌘K anywhere outside a text field, open a search dialog over pages, lessons, grammar topics, kanji and words.
+  - `lib/search.ts`, pure: `buildSearchIndex` and `searchIndex`. Japanese matches written forms and readings (katakana as hiragana; long vowels in one spelling a half step below). Romaji matches through `lib/romaji-input.ts`, with long vowels shortened as a whole-word fallback. English matches a whole name, then a word in a name that starts with the query, then a word start anywhere. Equal scores list pages, lessons, grammar, kanji, then words.
+    - Lesson marks of two parts (は・が) match either part. Particles read as particles in particle lessons and grammar patterns (wa finds the は lessons, e no finds への), but a kana lesson's mark and a kanji's readings read literally (Hiragana 2 is ha; 生 は.える is haeru).
+    - Titles are also indexed with their Japanese in romaji, so "te form" finds the て form lesson. A kanji's reading match ranks a quarter step below, so "you" lists あなた before the kanji read よう, and "taberu" lists 食べる before 食.
+  - `lib/search-sources.ts` gathers the content at build time (it reads the 常用 table), and the `force-static` route `/search-index.json` serves the index (262 KB, 60 KB gzipped).
+  - `lib/search-shortcut.ts` has no imports, so the header's launcher doesn't pull the search code into every page. It ignores / and Ctrl/⌘K in text inputs, textareas, selects and contenteditable (not checkboxes or radios), while an IME is composing, with Alt, and Ctrl+Shift+K (Firefox's console).
+  - `components/search/SearchLauncher.tsx` loads `SearchDialog` with `next/dynamic` (`ssr: false`) on the first request, and preloads it on hover or focus. The dialog is a native `<dialog>` opened with `showModal()`: a combobox over a listbox with `aria-activedescendant`. Arrows move, Enter opens (an Enter that confirms an IME conversion doesn't, Safari's keyCode 229 included; an Enter typed before the deferred list updates opens the best match for the box), and Escape or a backdrop tap closes it, with focus returned by the browser. Each result shows its kind. A persistent status line gives the count.
+  - `/dictionary` reads `?q=` (in its own Suspense boundary, so the page stays prerendered). A link clears the filters, and typing writes the query back with `history.replaceState`, so a link to the word already shown still works.
+  - Header: the 日本語の道 wordmark hides below 420 px (the dot stays as the home link), which makes room for the search button.
+  - Also: `lib/romaji-input.ts` no longer folds the hu of shu and chu into fu (keys read renshuu, not rensfuu); the Quiz ignores an IME-confirming Enter in Safari; `lib/idle.ts` holds `whenIdle`, shared with the Today card.
+
+- **F4 Today card (2026-10-14):** a card on the home page, between the title and the next lesson, replacing the kana badge.
+  - Today's date in the Japanese calendar, with its era from `Intl` (`ja-JP-u-ca-japanese`), as reading-view markup (`[令和|れいわ] [8年|はちねん] [10月|じゅうがつ] [14日|じゅうよっか] [水曜日|すいようび]`), so it follows the furigana mode and romaji. 元年, the irregular months and every day of the month have hand-typed tests. An era the app can't read shows no Japanese line. The English date sits below.
+  - A daily goal ring (5, 10 or 20 answers; 10 by default) and the streak of days the goal was met. Each day keeps the goal that applied, so changing the goal doesn't rewrite the past; a higher goal picked after today's is met starts tomorrow. Answers are kana drill cards and quiz checks (checking the same answer twice counts once). History older than 400 days is folded into one stored streak, so a streak can outlive it.
+  - Kana due for review (the old badge's link), refreshed each minute and when the tab comes back.
+  - The word of the day: lesson words that stand alone (484), at index day × stride mod N, with the stride the number nearest 0.618 N that is coprime to N. `/today-words.json` (25 KB, `force-static`) is fetched when the page is idle.
+  - Store `np:activity` v1 (`lib/schemas.ts`, in `SCHEMAS`): days validated as real calendar days.
+  - The server sends the whole card with its numbers hidden, so it doesn't change size on load.
+
+- **E1 SRS generalised and mistake notebook (2026-10-14):**
+  - `lib/srs.ts` schedules any deck. Store `np:srs` v2 keeps one schedule per deck (`{decks: {id: {cards, extraGroups}}}`). The A2 chain migrates v0 and v1: every kana card keeps its box, due time and counts, hand-unlocked rows carry over, and unknown cards and decks are dropped. Keys such as `__proto__` stay ordinary keys.
+  - Unlocking is one pass over cached groups. A card already studied stays askable after a lapse in an earlier group, so one miss no longer hides the due cards of later rows. `dueCards` lists the due cards, most overdue first, for E7.
+  - `lib/decks.ts`: the registry. Each deck has its cards, groups, `card(id)`, a prompt and `check → {correct, canonical, note}`. The six kana decks are there, and kana typed instead of romaji is named. `askItem(deckId, cardId)` gives a ready-to-ask item, or null for a deck or card this build doesn't have.
+  - `lib/notebook.ts` and store `np:notebook` v1 (in `SCHEMAS`):
+    - every miss in the kana drill (practice included) and every first try at a quiz question enters the notebook;
+    - an item leaves after two right answers in a row;
+    - a right answer counts only 10 minutes or more after the miss, so copying the answer just shown doesn't clear it;
+    - quiz questions are named by lesson and a hash of the prompt;
+    - items whose card is gone are kept but not counted.
+  - `logAnswer(deck, card, correct)` in `lib/stores.ts` feeds both the daily goal and the notebook. The Today card shows "N mistakes waiting".
+  - A store update that changes nothing no longer writes to localStorage.
+  - The drill reads its answer box label and the answer shown from the deck.
+
+- **E2 Kanji cards and "furigana on new kanji" (2026-10-14):** `/kanji/drill`, linked from the kana drill page, the Today card and search.
+  - Interim set: the 404 lesson kanji, most used first, in 41 groups of 10. Waller's N5/N4 lists aren't downloaded, so the decision is the owner's (Waiting on the owner).
+  - A card shows a word's reading and meaning (the meaning's Japanese in kana, so it never shows the answer); the learner types it with a Japanese keyboard and picks the kanji spelling. Only the reviewed written form counts.
+    - Named near misses: the reading in kana, romaji (full-width too), digits for a kanji numeral, another spelling that keeps the kanji (子ども), another kanji for the reading (髪 for 紙).
+    - After a miss the answer side shows the word with furigana and which kanji the card is for, linked to its page.
+  - Each card asks a word no other card asks when one exists: the kanji's examples first, then other dictionary words, with the kanji that have the fewest words choosing first. 49 cards still share a word (冷 蔵 庫 all ask 冷蔵庫).
+  - `lib/kanji-deck.ts` (client, pure) builds the deck from card data; `lib/kanji-cards.ts` (server) builds the cards from `content/kanji.ts` and the dictionary, and the page passes them as props. No kanji content reaches other pages' bundles.
+  - "Furigana on new kanji" is now offered in Display (a 2×2 picker). A plain-ES5 head script (`furiganaScript` in `lib/display.ts`) reads the stored schedule (current version only; readable cards at box ≥ 3 in decks named `kanji…`) and writes `<style id="furigana-new">` before the first paint. `FuriganaRules` rewrites it when a kanji is learned or forgotten. Words with an unlearned kanji keep their reading; the reading view and kana-only mode are untouched.
+  - Dictionary content: 町 is "town (smaller than a city)", 街 "streets, downtown", 測る "to measure (length, temperature)", so their cards can be told apart.
+  - Also: both drills now move focus to "Next card" after a miss (Enter did nothing before), and announce the answer to screen readers; `Button` takes a ref; `formatWait` moved to `lib/srs.ts`.
+
+- **E3 Conjugation trainer (2026-10-14):** `/conjugation`, linked from the kana drill page and search; the Drill tab is highlighted there.
+  - One verb or adjective and a form name; the learner types the form with a Japanese keyboard, in kanji or kana. Questions are random among the open ones, with notebook misses coming back one pick in four.
+  - A form opens with the lesson that teaches it (15 verb forms, 9 adjective forms, each linked to its lesson). A word opens with any lesson whose examples, pairs or dialogue use it. `lib/word-lessons.ts` works this out at build time through `lib/words.ts`, skipping the kana lessons and words inside other words (お願い doesn't teach 願う).
+  - Not asked:
+    - おく (an auxiliary), 結構 (only in 結構です) and ござる;
+    - the will-based forms of 降る, 晴れる, すく and 開く (降りたい would be another verb's spelling, 開ける another verb);
+    - 知ります and "let's know", since the lessons teach 知っています;
+    - forms the engine refuses.
+  - The checker accepts the engine's form and its variants with the quiz rules, plus 出来 and 良 as a keyboard writes them (now folded for every quiz answer too). Notes name:
+    - another form of the word ("That's the casual past (た)"; 食べられる is "the potential (can) or the passive");
+    - a ら-less potential (counted, named as casual);
+    - a casual form made polite with です;
+    - romaji.
+  - Built on the drills' patterns: rendered after mounting, the answer announced on a miss, an always-mounted status line, a way back from "Practise every form anyway".
+
+- **E4 Vocabulary deck (2026-10-14):** `/vocabulary`, linked from the kana drill page, the Today card and search.
+  - English on the front (with the part of speech for adjectives, adverbs and the like); the learner types the word with a Japanese keyboard. The reviewed kanji form, the kana reading, or the two mixed as the markup allows all count, width ignored.
+  - Notes say which form was typed: kana for a word usually written in kanji, the other reading (何 なん), another word with the same meaning or a reviewed near-synonym (多い/たくさん, 今夜/今晩, 少し/ちょっと, クラス/授業, 私/僕). Wrong answers get the quiz notes, plus a kanji word typed in katakana and a conjugated form (食べます) named.
+  - Reviewed extra spellings: digits (1つ, 3人), 子ども, 友だち, よい, 一緒に, the full set phrases (ありがとうございます, ごちそうさまでした, お疲れ様です), へー, じゃ, お箸, and 空く for すく.
+  - 378 cards from `lib/vocab-cards.ts` (server): lesson words that stand alone, with meanings cut to their English so the prompt never shows the answer (a "(Japanese: English)" bracket keeps its English). Left out: words whose meaning is all Japanese (よろしく, 申し訳), あ, え, the kana lessons' minimal-pair fillers, 結構, ござる.
+  - A card joins when any lesson that uses its word is done (`SrsDeck.isOpen`); new cards come in path order and wait while 10 studied cards are still below box 3.
+  - `components/drill/TypedDrill.tsx` is the shared drill for typed decks; the kanji cards now use it too, with no change in behaviour.
+
+- **E5 Fill the gap (2026-10-14):** `/cloze`, linked from the kana drill page, the Today card and search.
+  - 247 cards: every highlighted line of the lessons' examples, alt lines, pairs and dialogues becomes a line with ＿＿ for the highlight, with its English (italics rendered) as the hint. A card joins when its lesson is marked done.
+  - Left out by rule, each with its reason: pair lines whose two sides read the same apart from the highlight (the other side fits too; pairs with different frames, such as に/で with different verbs, are kept), lines with several highlights, highlights covering most of the line, and the kana lessons.
+  - Left out by hand in `content/cloze-exclusions.ts`, each with its line and reason (28): gaps another particle or word fits equally (へ, を, が, あれ/それ, names), the 中 cards (typing ちゅう gives the kanji), and gaps the English gives away (the る and ます endings).
+  - Alternatives come only from reviewed data: the engine's variants (じゃ ない takes で は ない, いい です takes よい です) and `CLOZE_ALSO` (へ for に where the lesson says both fit, とか, ので, ほんと, digits for the counting lines).
+  - A gap holding the line's final predicate names its register (polite or casual), so む and みます aren't both right; particle and noun gaps carry none. Typing the word part already shown (飲みます for 飲＿＿) is named.
+  - `lib/engine-forms.ts`: every engine form of a dictionary word (verbs, adjectives, nouns with the copula), shared by the decks.
+  - Kana only mode breaks drill lines and the Today card's date only between words (`.keep-words` in `app/globals.css`); the other modes wrap normally.
+
+- **E6 Polite and casual (2026-10-14):** `/register`, linked from the kana drill page, the Today card and search.
+  - Two decks, one per direction (into casual, into polite), from the 30 lesson lines that have their other-register version (`alt`): the polite side converts to the casual side and back. A switch picks the direction; each deck is scheduled on its own, and a card joins when its lesson is done.
+  - The learner types the whole line; spaces and punctuation are ignored. Accepted: the lesson's line, the engine's variants swapped in by whole word runs (じゃ ありません でした takes じゃ なかった です and で は ありません でした; none before an inviting か; no stiff よい on the casual side), and reviewed alternatives in `content/register-also.ts` (casual keeps or drops を; a noun or な-adjective ends bare or with だ, as STYLE §9 says; よ kept; お元気ですか).
+  - A wrong answer says where it parts from the accepted line it follows furthest: "Expected ありません; yours has ないでした", "じゃ is missing", "Every word is there, with よ extra at the end", or that it's the line as given.
+  - Engine: a noun's polite past negative also takes で は なかった です (checked by the lesson tables).
+  - The drill gained `focusFirst`, so switching direction keeps focus on the switch.
+
+- **E7 One review queue (2026-10-14):** `/review`, reached from the Today card's badge ("Review 2 due and 1 mistake"), the Drill tab and search.
+  - `lib/review-queue.ts`: `buildQueue` merges every deck's due cards, most overdue first (ties keep deck order), then the notebook's items that aren't already due and that a right answer would count for now, oldest miss first. Items of unknown decks or removed cards are left out (kept in the store). `applyReview`: a due card is scheduled in its own deck; a notebook item goes to the notebook only (the schedule is left alone, as practice does). Every answer counts toward the daily goal.
+  - Each item is asked with its own deck's prompt and checker, on one card face: the text (Japanese or English), a hint (the English, the meaning, the form asked), and after a miss the answer with its furigana, the deck's note (which kanji a card is for) and a quiz question's explanation. Quiz and conjugation items come back through askers (`lib/review-askers.ts`) and link their lesson.
+  - The card data (266 KB) is the static `/review-data.json`, fetched only when something is due. The queue is fixed when the page opens.
+  - The home badge counts from the stores and, once the static `/review-ids.json` index has loaded at idle, only the ids this build can ask, so it matches what `/review` shows.
+  - Notebook: a right answer now counts only 10 minutes after the last right answer as well as after the miss, so a reload can't clear an item in a minute.
+  - Decks gained an optional `answerJp` and `answerNote`, and prompts an optional `hint` and `answerIn` (Japanese, romaji or a name). "New kanji" furigana now covers the search's page names too.
+
+- **E8 Placement check (2026-10-14):** `/placement`, linked from the home page under the next-lesson card (until 10 lessons are finished) and from search.
+  - Seven bands, one per unit except the kana, each two lesson-quiz questions picked by hand (`PICKS` in `lib/placement-bands.ts`, pinned by a test): the ます/casual switch and a noun's casual form, は/が and a describing clause, が for a question-word subject and で for where you work, な before a noun and あれ, the て and ない forms, ちゃん and 先生, うち の 兄 and a soft ちょっと.
+  - `lib/placement.ts`, pure: the first band with two misses is where to start; one miss is a slip, and the check stops as soon as a band places.
+  - An answer with no kana or kanji isn't counted: the reader is asked to switch to a Japanese keyboard. A miss shows the answer, what was typed, the checker's note and the lesson's explanation; a right answer moves on. Answers don't go to the notebook or the daily goal.
+  - The result names where to start ("Start at the beginning" for the first band, "No unit stopped you" when all pass), links the lessons of slipped questions, and offers to mark the earlier units' lessons finished, with the 9 kana lessons ticked by default (every question is in kana). Only unfinished lessons are counted and marked, Undo puts the progress back, and "Take it again" restarts. Focus moves to the result's heading, then to Undo.
+
+- **E9 Type it (2026-10-14):** `/type`, linked from the kana drill page and search; the Drill tab is highlighted there.
+  - A random line from the finished lessons (all lessons before any is finished): every example, alt and dialogue line of the sentence lessons, each once (373). The learner copies it with a Japanese keyboard, in kana or in kanji (a switch). The kana line is shown without spaces, wrapping only between the lesson's words; the kanji line shows its furigana.
+  - `lib/type-it.ts`, pure: `compareTyped` walks the line in the markup's pieces. Slips are named and stepped over, so one doesn't hide the rest: a space (half or full width, at the end too), `,` `.` `?` `!` and their full- and half-width forms for 、 。 ？ ！, `...` or 。。。 for …, `-` for ー, the reading left in kana (merged across a word: にほんご for 日本語), another kanji run from the keyboard's list (taken only when the typing lines up again after it, and worded without claiming a reading), digits for a numeral (3本), the keyboard's kanji for a word the lessons write in kana (下さい), katakana and hiragana swapped (half-width ｺｰﾋｰ too), and わ, え or お for the particles は, へ, を. Anything else stops the walk where it differs, and the page shows what was typed there (or the extra at the end). `compareLine` adds that kana mode's typing is the line in kanji.
+  - A line counts toward the daily goal once, when first typed exactly; pasting is turned off. Focus goes to the box after Start, Next and Skip (never the same line twice running), and to "Next line" after an exact line; switching scripts leaves focus on the switch. An always-mounted status announces each result and each new line.
+  - `KANA_WORDS` is now exported from `lib/quiz.ts`.
+
+- **H3 Backup, restore and offline (2026-10-14):** `/data` ("Your data"), linked from the footer and search, and a service worker.
+  - `lib/backup.ts`, pure: `makeBackup` writes every `np:*` store as stored, in one file `{"app": "nihongo-path", "backup": 1, "exported", "stores"}`, named by the local date. `readBackup` checks the file, then runs each store through its own migration chain (version 0 included) and validation; a store from a newer build or one that can't be used is left out and named, and a store this browser holds from a newer build is kept. The page lists what will happen to each store, writes on "Restore and reload" (putting back the earlier stores if the browser runs out of room part-way), and reloads. Files over 5 MB aren't read; a slow read of an earlier choice can't replace a later one. With storage blocked, the page says so instead of offering an empty backup.
+  - Stores now drop their in-memory copy on any `storage` event, subscribed or not, so another tab's next write can't put old data back over a restore.
+  - `lib/service-worker.ts` and the `force-static` route `/sw.js`, registered when idle in production builds only. Install saves the home page, the practice pages, `/data`, `/placement`, `/dictionary` and the data JSON in this build's page cache, and the build files those pages name in a build-file cache kept across builds (pruned on activate to what the new build's pages name). The page posts the build files it loaded before the worker took over. Pages and data are network-first, returned at once and kept afterwards (a failed save never costs the page); pages are kept by path, so `?q=` doesn't add copies. Build files are cache-first. Router payloads (`.txt`, `?_rsc=`), Range requests, other origins and non-GET requests go to the network untouched. Only whole 200 same-origin responses are kept. A page never visited gets an offline notice.
+  - Kill switch: `RETIRE_WORKER` makes `/sw.js` a worker that deletes the caches, unregisters itself and reloads open tabs, and the page unregisters instead of registering.
+
+- **G1 Expansion source pipeline (2026-10-14):** `scripts/expand/`, run by `npm run expand-candidates -- <jmdict-eng-common.json> <wordfreq large_ja.msgpack.gz> [count]`.
+  - Sources (owner-approved; the owner uploaded jmdict-simplified 3.6.2 of 2026-10-12, since this environment can't reach github.com; wordfreq 3.1.1 came from PyPI, checksum checked): kept outside the repo. Only `content/data/expand-candidates.json` is committed (5,000 candidates, CC BY-SA 4.0, its note credits both sources and says what was changed).
+  - `scripts/expand/msgpack.ts`: a small MessagePack decoder for wordfreq's files (no new dependency). `scripts/expand/expand.ts`, pure: wordfreq's cB lists; a lemmatiser for the word forms wordfreq counts (認め → 認める, 思っ → 思う, 高かっ → 高い); crediting counts to entries (kana tokens only to kana-written words, あり to ある, a shared token split with the lessons' reading, grammar and verb readings weighted over content and noun ones); the filter (content parts of speech, nouns that are also suffixes kept, verb classes the engine refuses, vulgar/archaic/slang notes, specialist fields other than food, sport, computing and anatomy, STYLE's grammar words, adult terms and insults by form and reading, one-kana fragments); and the STYLE §5 form (uk → hiragana, 常用 kanji and readings checked kanji by kanji or as a whole word, 付表 words such as 今日 きょう, 々, otherwise hiragana with the reason). Lesson words are recognised by JMdict id, so the kana lesson's かき is 柿 but 牡蠣 stays a candidate. Candidates carry `suru`, `kana` (why written in kana), `proper` and `homograph` flags for the writer.
+  - `scripts/expand/refresh.ts` (`npm run expand-refresh -- <jmdict-eng.json>`): checks expansion words by JMdict id (gone, form or reading gone or now rare, uk added, part of speech changed, common lost, new vulgar or archaic notes), lesson words by (written, reading), and whether the candidate list is over 31 days older than the file; exits 1 on findings. First run on 3.6.2: nothing to look at.
+  - App side, ready for G2: `content/words/expansion/` (`EXPANSION_WORDS`, empty, and `NON_LESSON_WORDS`), wired into `/dictionary-data.json`, search and the "new kanji" furigana rules (not the kanji cards or decks); `Word.jmdict`; `/credits` (JMdict, KANJIDIC2, the 常用漢字表, wordfreq, the fonts, the quoted texts) linked from the footer and search; a footer credit line on every page; a licence field in `/dictionary-data.json`. `tests/expansion.test.ts` is the batch checker.
+
+- **G2 Expansion batches (2026-10-14):** 2,052 words in nine batches (`content/words/expansion/batch-01.ts`…`batch-09.ts`), candidates 1–2250 of `content/data/expand-candidates.json`; 198 skipped, each with its reason on a `// skipped:` line. They appear in the dictionary (source "Expansion"), search and the word inspector, never in the decks, drills or kanji cards.
+  - Each batch was written by a Sonnet agent to one spec and read by a fresh Opus reviewer, who applied every finding: the useful sense first, British spelling, register notes ((casual), (formal), (written)), "(する: to …)" for suru nouns, pos corrections marked `// pos: was X`, topics.
+  - Skipped by rule: artefacts of endings and longer words (具体 from 具体的, 知れる from かもしれない, かっこ), suffix-like single kanji (術, 科, 野), clipped forms (スト), katakana words counted from names and teams (レッド, キング), words the resolver already builds (人たち, お客様, ついてる), proper nouns other than countries, major cities and (owner, 2026-10-15) the modern era names, slang (いけめん), weapons, and rare readings of lesson words (今日 こんにち, 博士 はくし).
+  - `tests/expansion.test.ts` checks each batch on its own (`it.each`): the candidate's form, 常用 kanji and readings, hiragana readings, English-only meanings of 60 characters at most, verbs that start "to" and conjugate, topics from the list, and no word twice or already in the lessons.
+  - Search: lesson words now rank before expansion words of equal score (あなた before 君 and 用 for "you").
+  - The dictionary page says what the expansion is and links Credits.
+
+- **H2 Accessibility sweep (2026-10-14):** `npm run a11y` (`scripts/a11y-sweep.mjs`, after `npm run build`). Every page at 375 px, light and dark, reduced motion, one browser per worker: overflow (page scroll width, and any element past the viewport outside a scroller, since `main` clips), every Tab stop once (up to 400) with a focus indicator that focus itself adds (outline, shadow or border compared with the element unfocused, transitions off), 3:1 contrast for it, not clipped by an overflow ancestor, not under the sticky header; animations after load and after each Tab; status 200 (the 404 page too); console errors. Then interactive states (the search dialog with results, the Extras menu, the Display popover, the word card, the kana drill and a quiz after a miss, home with saved progress), an overflow pass at text size L with furigana and romaji, and Lighthouse accessibility on ten pages (must be 100). Exits 1 on findings, 2 on a stale build or bad arguments; `--css "*:focus{outline:none!important}"` checks the sweep itself (it must fail).
+  - Fixes it found: rings cut off in the path tabs, the grammar strip and wide lesson tables (strips get more room, focusable elements a scroll margin, and `components/FocusIntoView.tsx` scrolls a half-hidden focused element fully into its horizontal scroller); the Display popover and Extras menu now close when Tab moves focus out of them (they covered the focused element); links inside sentences are underlined (`.link-inline`, not colour alone); the reading view's Meaning toggles and the Today card's deck links reach 24 px.
+  - Design system: `fieldClass()` (`components/ui/field.ts`) for the seven typed-answer boxes, `.ring-within` for labels around hidden radios and checkboxes.
+  - `scripts/serve-out.mjs`: the shared static server (clean URLs, no path escape, cached build files). devDependencies `playwright` 1.56.1 (pinned: it matches the pre-installed browsers; no install scripts, no browser download) and `lighthouse` 13.5.0.
+
+- **H1 Performance (2026-10-14):**
+  - `npm run perf -- <out-A> [<out-B>] [--runs 9] [--route /path]…` (`scripts/perf-ab.mjs`): Lighthouse's mobile preset (simulated slow 4G, 4× CPU) on one or two static builds, runs interleaved A/B/A/B with the order alternating, medians with their range per page (score, FCP, LCP, TBT, CLS, bytes, font bytes and requests). Lighthouse's simulated timings come in steps and fall in clusters, so use 9 runs or more. `scripts/serve-out.mjs` sends Brotli or gzip as the host does.
+  - The fonts: every page's render-blocking CSS held next/font's 731 `@font-face` rules for the two Japanese families (Google's unicode-range slices × 6 weights): 544 KB, 51 KB with Brotli (199 KB gzipped). `npm run build` now runs `scripts/fonts/run.ts` after `next build`: it reads every character the export can show (pages, router payloads, data JSON, scripts and CSS, escapes included: 1,573), drops the 372 rules whose slice holds none of them (the others keep Google's full range, so a typed character in a loaded slice shows in the app's font), deletes the 372 font files nothing names, and gives each rewritten stylesheet a new name with the hash of its contents, pointing every page and payload at it (build files are cached as immutable, so a changed file can't keep its name). The CSS is 20 KB with Brotli (29 KB gzipped). The build fails if a lesson kanji or drill kana is missing from the scan, or a file still names an old stylesheet. `scripts/fonts/trim.ts` is pure and tested (`tests/fonts.test.ts`).
+  - The service worker keeps the fonts this build's stylesheets name when it prunes on activate (they're fetched as pages need them, not on install).
+  - Next G batches: the new words' characters join the scan by themselves at the next build.
+  - Not done, with reasons: no font is preloaded (each page's first paint needs a different handful of slices, and a preload competes with the CSS on a slow link; `display: swap` paints text at once); mincho isn't loaded lazily (it is the default face for Japanese lines and titles, so first paint uses it); `font-display: optional` would remove the swap shift but show system fonts on a first visit (a design change for the owner).
+
+- **Practice menu, one Kana page, strip arrows (owner request, 2026-10-14):**
+  - The navbar's 練習 link is now a Practice menu (a shared `NavMenu` popover, like Extras): Review, Kana drill, Kanji cards, Vocabulary, Fill the gap (穴埋め), Polite and casual, Conjugation, Type it. The English labels show from 800 px (they overflowed the header from 640 to 793 px).
+  - `/kana` holds the drill (`#drill`) and then the charts (`#charts`). `/kana/drill` is a noindex page that sends old links and bookmarks on (script and meta refresh) and stays precached for offline bookmarks; the sweep skips noindex pages. Links, search entries ("Kana drill", "Kana charts") and the precache point at the new page.
+  - `components/ui/ArrowStrip.tsx`: ‹ › buttons on the path tabs, the grammar strip and the dictionary's row chips, on devices with a fine pointer, while there is more to scroll that way. They're mouse-only (no Tab stop, hidden from screen readers, and a click doesn't take focus).
+  - The sweep has a Practice menu scenario and an overflow pass at 768 and 800 px.
+
+- **I1 Installable app (2026-10-14):** follow-up items I1–I10 (owner's list of ten, one commit each).
+  - `app/manifest.ts` (`force-static`, served as `/manifest.webmanifest`): 日本語の道 Nihongo Path, id and start_url `/`, standalone, the light paper as theme and background colour, `categories: ["education"]`. `THEME_COLORS` in `lib/display.ts` holds both themes' paper for the manifest and the layout's viewport.
+  - Icons: `scripts/icons/mark.svg` (the header's dot and ring, in the header's proportions) is drawn by `npm run icons` (`scripts/icons/make-icons.mjs`, the pinned Playwright Chromium, no new dependency) to `public/icon-192.png`, `icon-512.png`, `icon-maskable-512.png` (full-bleed paper; the ring sits inside the 40 % safe zone, tested) and `app/apple-icon.png` (180 px, Next's apple-touch-icon). The PNGs are committed.
+  - Layout metadata: `applicationName` and `appleWebApp.title` (so iOS doesn't offer a page's own title for the home screen).
+  - The theme colour follows the Display setting: an explicit Light or Dark adds a `<meta name="theme-color" id="theme-color">` first in `<head>` (the head script before the first paint, then `DisplaySettings`), removed for System. Next rewrites `<head>` on navigation, so a MutationObserver puts the tag back.
+  - The service worker is unchanged: the manifest and icons are kept network-first when first fetched; an offline launch opens `/`, which is precached.
+- **I2 Set up a Japanese keyboard (2026-10-14):** `/keyboard`, in the Practice menu (キーボード), search, the Kana page's intro, the placement intro, Type it's intro and the precache.
+  - Steps for iPhone and iPad, Android (Gboard, with a note for phones that ship another keyboard), Windows (Microsoft IME) and Mac: adding the keyboard, switching to it, typing kana and converting (Live Conversion on the Mac, Control + J/K to keep kana). Menu names are given as places to look, with "search your settings" where they differ.
+  - A table for typing kana in English letters: ん (nn before a vowel or y: konnya, not konya), small っ (doubling, tch), small ゃ, small kana alone (x/l), loanword sounds (thi, fa), ー, 。、？・, を, は/へ, katakana. Kana is enough except on the kanji cards; the kana drill and romaji questions need English letters.
+  - `components/ui/KeyboardHelp.tsx`: "No Japanese keyboard yet? Set up a Japanese keyboard", shown after a miss typed in English letters only (`typedWithoutJapanese`, full-width letters too) in the quiz (Japanese-answer questions), the typed drills and review (when the card's answer is Japanese), the conjugation trainer and Type it. The placement check shows it outside its status line, saying the check starts again on return.
+  - Search: page reading keys are now folded to hiragana as well (キーボード gave a katakana key).
+- **I3 Lessons on kanji pages and in the word card (2026-10-14):**
+  - `lib/word-lessons.ts`: `wordLessons()` is worked out once per build process and returned read-only. `kanjiLessons(char)` lists the lessons whose example, pair or dialogue lines show the kanji, any word counting (names, counters, 電話中), kana lessons left out. `wordLessonLinks()` packs, per dictionary entry id (`${jp}#${pos}`, so 本 the counter and 本 the book differ), the lessons in which the card finds the word: as itself or a form, with an affix (お客様 credits 客 and 様), or as a counter.
+  - `/kanji/[char]` has an "In the lessons" list (number and title); 279 of 404 kanji have lessons, the rest say "No lesson sentence uses this kanji yet."
+  - `/dictionary-data.json` gains `lessons: {list: [key, title][], words: {id: index[]}}`; `lessonsOf(word, data)` in `lib/lookup.ts`. The word card (everywhere it opens) shows "In the lessons": four links, then "Used in N more lessons". On a lesson page the current lesson is left out and the list starts with the lessons after it ("In other lessons").
+  - `components/LangText.tsx`: plain text with `lang="ja"` on its Japanese runs (InspectorLine can't use `Rich`: Jp.tsx imports InspectorLine).
+- **I4 Retry missed quiz questions (2026-10-14):**
+  - `lib/quiz-rounds.ts` (pure): a quiz runs in rounds; a round's verdict on a question is its first check there. Once every question in the round has been checked, "Try the N you missed again" asks the first-try misses in fresh boxes ("Second try", "Third try", then "Try 4"), round after round. `right` records questions answered right at a round's first check (a miss fixed in the same box, with the answer on screen, doesn't count; for I5).
+  - `Quiz.tsx`: retry boxes log to the daily goal but never to the notebook (first tries only, as before). While a question is asked again, its first box hides the answer ("Missed at the first try: it's asked again below"). The first retry box takes focus and is described by the round's heading; an always-mounted status announces each round's end with the score and the offer ("3 of 5 right at the first try. "Try the 2 you missed again" is below the quiz"), the new round, and "Second try: all right". The header's "N/M right" counts the same as `right`.
+  - `npm run a11y`: `--route` is repeatable and `--states` adds the interactive states to a route sweep; a "quiz retry" scenario walks the second-try boxes.
+- **I5 Finishing a lesson from its quiz (2026-10-14):** once every question is right at a round's first check (I4), the quiz ends with "Every answer right. Marking the lesson done opens its words and lines in the drills." and a primary "Mark this lesson as done" button, which takes focus when the last answer lands (never on load) and is described by the panel's message (the status stays quiet then, so it isn't read twice; if the lesson is already done, the status says so instead). It writes the same progress as the footer's button (`useLessonDone` in `components/Progress.tsx`, shared); the panel then shows the 済 seal (decorative there, played once) and "Lesson done. Next: …" (the next lesson, passed from the page through `LessonRenderer`); focus moves to that link, described by "Lesson done.", or to the line itself on the last lesson, and the status says "Lesson marked as done." `Hanko` now never shrinks and takes a `decorative` flag. The footer's "Mark lesson as done" stays. A "quiz all right" sweep scenario checks the focused button.
+- **I6 More words (2026-10-15):** an opt-in deck, `vocab-more`, of the 2,052 expansion words, on `/vocabulary` under the lesson deck.
+  - `lib/vocab-more-cards.ts` (server): cards like the lesson vocabulary (English-only meaning, `checkVocab`, same-meaning words accepted, lesson words of the same meaning too), most frequent first by the rank in `content/data/expand-candidates.json`, in sets of 50; each card's id is its JMdict id. Words whose count comes mostly from suffixes and compounds (者, 会, 県, 名, 世, 部, 版, 用, 生, 元, and ただ counted from the adverb) are moved after rank 1000, so the deck opens on 自分. A lesson word with the card's main sense but a different bracket (`near`: 食べる for 食う "to eat (rough)", 私 for 俺) is named, not counted.
+  - `vocabMoreDeck(cards, enabled)` in `lib/vocab-deck.ts`: every card open while the switch is on, new cards held back while 10 studied ones are below box 3; "Practise anyway" asks only studied cards (`SrsDeck.practiceStudied`). `VOCAB_FACES` is shared with the lesson deck.
+  - Store `np:study` v1 `{moreWords}` (off by default; in `SCHEMAS` and the backup). The switch is a checkbox, "Study the More words deck too", hidden until mounted so it never shows the default; loading, arrival ("2,052 words on") and failure (with "Try again") are announced.
+  - `/vocab-more.json` (packed tuples, 128 KB, 52 KB gzipped) is fetched only when the switch is on (`lib/load-more-words.ts`). The review fetches it only while the switch is on and the schedule or the notebook holds a More words card (`deckInUse` in `lib/review-queue.ts`), so `/review-data.json` is unchanged; if the fetch fails, the other decks are still asked. Switched off, its cards stay saved but leave Review and the home badge. `/review-ids.json` gains the ids (62 → 82 KB; 13.5 → 21 KB gzipped), and the home page now fetches it only when something is waiting, so a new visitor never does.
+  - No lesson deck reads the expansion (tested), and the expansion index's comment says so. Five G2 meanings were made distinct for their cards: 変化 "change (that happens)", 変更 "change, alteration", 企画 "project, proposal", 回答 "answer (to a question or survey)", 気分 "mood; how you feel (physically)".
+  - A "More words on" sweep scenario (switched on by keyboard).
+- **I7 Daily new-card limit (2026-10-15):** 5, 10 or 20 new cards a day across the scheduled decks (kana, kanji, vocabulary, More words, gap-fill, polite and casual); 10 by default. Studied cards, practice and the review queue aren't limited.
+  - `lib/new-cards.ts` (pure): today's count, the allowance left, `countNew`, `isNewCard`. Store `np:new-cards` v1 `{day, count}` (local days, like `np:activity`); `np:study` is now v2 with `newPerDay` (v1 data gets 10). Both are in `SCHEMAS` and the backup.
+  - `nextCard(..., newLeft)` in `lib/srs.ts` holds new cards back at 0, on top of the learning limit; due cards still come. `answerScheduled` in `lib/stores.ts` counts a card the first time it is answered (a missed new card isn't counted again); `TypedDrill` and `KanaDrill` answer through it. The drills read the allowance from the clock at each render, so a limit raised in another tab, or a new day, brings new cards back without a reload.
+  - `components/drill/CaughtUp.tsx`, shared by both drills: "Today's new cards are done: due cards still come up, and new ones open tomorrow." under "All caught up"; a deck held before its first card says "This deck starts tomorrow" (no お見事, no practice, the home page linked for the setting); "I know these: open the next group" is hidden while the limit holds cards back.
+  - The Today card: a "New cards a day" picker under the daily goal, and "N of M new cards today, across the drills (; new ones open tomorrow). Reviews aren't limited."
+- **I8 Home page layout shift (2026-10-15):** Lighthouse put the whole shift on the Today card moving down: the vertical title 日本語の道 above it was 84 px tall in the lab's fallback font (its vertical metrics; phones with Hiragino or Noto CJK likely saw less) and 269 px in Shippori Mincho. The title's height is now fixed (`h-[5.6em]`: five characters of 1em plus 0.12em tracking); its width, one line-height, is the same in both fonts. Guards against smaller moves: the Today card's "new cards today" line keeps two lines (`min-h-8`), and the word of the day 5.25 rem (at 360 px it was 84 px in the fallback, 76 with the web font). Lighthouse A/B on `/`, 9 interleaved runs, mobile preset, median [min–max]: CLS 0.139 [0.000–0.139] → 0.030 [0.000–0.030] (the lab's figures; a run without a shift is one where the fonts arrived before the first paint); score 94 → 98; FCP 1506 → 1203 ms and LCP 2530 → 2334 ms (within the runs' spread); bytes unchanged. The remaining 0.03: in the fallback the date wraps じゅうごにち onto its second line, though the lines keep their height (date- and width-dependent). `font-display` stays `swap`.
+- **I9 Smaller search download (2026-10-15):** the search index no longer repeats the words.
+  - The static file is now `/search-items.json` (pages, lessons, grammar topics, kanji): 777,550 → 138,929 bytes (175,083 → 32,900 gzipped). Renamed, so a tab still running the old dialog fails loudly instead of finding no words; the precache follows.
+  - `wordItems` in `lib/search.ts` builds the words' items; the dialog builds them from `/dictionary-data.json` (375,557 bytes, 93,868 gzipped; shared with the word card and `/dictionary`, and precached), after a yield, so the other results show first ("Loading words…"). A first search on a cold page downloads 127 KB gzipped instead of 175; after the word card or the dictionary, 33 KB. `buildEntries` (lib/dictionary.ts) caches its entries per pair of word lists, so the page and the dialog build them once (the reviewer measured about 200 ms at 4× CPU slowdown for the build, now off the first results).
+  - The index and the words load separately: if the words fail, the rest is searched, the status says so, and the next open retries only the dictionary; a failed retry keeps the results already shown.
+  - `tests/search-split.test.ts`: the two routes' JSON, merged as the dialog does, equals the old index item for item; "you" still lists あなた in its top five. `tests/search.test.ts` runs unchanged on the full index.
+- **I10 The owner's answers (2026-10-15):** one round of questions on everything waiting (see Decisions).
+  - Expansion batch 10 (`content/words/expansion/batch-10.ts`): 出来事 and 流行る in kanji (named exceptions in `lib/joyo.ts` and STYLE §5), and the era names 明治, 大正, 昭和 ("; old-fashioned (casual)" too), 平成 and 令和 (JMdict 2839013, not in the candidate list since wordfreq's counts mostly predate 2019). `tests/expansion.test.ts` allows the owner's forms (`OWNER_FORMS`; the candidate list still has their kana) and the one word without a candidate (`OWNER_ADDED`); the earlier `// skipped:` lines say "added in batch 10". `tests/joyo.test.ts` and `tests/expand.test.ts` cover the new exceptions and that nothing else passes through them.
+
+- **Phase 0: progress export and import (owner request, 2026-10-21):** `/data`'s backup became the progress export, `nihongo-path-export-YYYY-MM-DD.json` (version 2).
+  - Recording starts now: `np:history` v1 holds every answer in the drills, quizzes, conjugation trainer, review queue and Type it (what was typed, time to answer, practice/review/retry); `np:lessons-log` v1 when each lesson was first opened and marked done (and whether the placement check marked it); `np:placement` v1 each finished placement check. Existing stores are unchanged; earlier practice exists only as schedules and daily counts.
+  - `lib/export.ts` adds meta, settings (goal, new cards a day, display), lessons, items (prompt and answer text from `/review-data.json` through `lib/review-decks.ts`, now shared with the review queue; the schedule; the notebook entry; full history), daily rows and streaks, placement checks and a summary beside `stores`. Import still reads `stores` alone, so version 1 backups import. CSV summary with a byte order mark.
+  - Import offers Merge (`lib/merge.ts`: newer state per card, histories, lessons, words, notebook, daily counts and placement checks joined; settings kept) or Replace.
+  - `docs/EXPORT_FORMAT.md` documents every field; `BACKLOG.md` lists the localStorage limit (about 60,000 answers). The first attempt, built on a stale checkout, is kept on the local branch `phase0-stale`.
+
+- **JLPT Phase 1: N5 gaps and N4 grammar (2026-10-21 to 2026-10-27):** brief `docs/PLAN-jlpt-phase1.md`; checkpoints 1df6d1d (units 九–十一), 3f7960e (十二), and this unit 十三 commit.
+  - Step 0: JLPT tags on every grammar, particle and verb lesson and every grammar topic (`content/jlpt.ts`: Bunpro primary, JLPT Sensei cross-check, 45 of 190 topics with a `disputed` note); `needsReview` (none left: each reviewer cleared or fixed its unit's flags); the `/grammar` level filter (All, N5, N4, N3) with a label per topic; the export's `jlptLevel`, `lessonId` and `grammarPointId`.
+  - Five units, 74 lessons, 129 grammar topics, each unit written by Opus writers from one spec, reviewed by a fresh agent (Opus for 九–十一a, Sonnet from 十一b on, owner's choice) and fixed:
+    - 九 `n5-essentials` (21): てもいい/てはいけない, ないでください, must and don't-have-to, まえに/あとで/てから, とき, nominaliser の, comparing, ほうがいい, でしょう/だろう, かた, たり, たことがある, ほしい, もう/まだ, だけ/しか, すぎる, つもり, 誰か/誰も, なる/にする, くらい/ごろ.
+    - 十 `n4-conditions` (9): ば, と, なら, the four compared, ても, のに, けど, し, advice.
+    - 十一 `n4-plans` (18): purpose のに, ように, ようにする/なる, ことにする/なる, ことができる, ようと思う/予定, てしまう, ておく, てある, てみる, ていく/てくる, ところ, たばかり, ながら, までに/間, ないで, ことがある, stem + 始める/終わる/続ける/出す.
+    - 十二 `n4-giving-voice` (11): あげる/くれる/もらう and their て forms, requests, てほしい, the passive and suffering passive, the causative and causative-passive, させてください, 尊敬語, 謙譲語.
+    - 十三 `n4-seeming` (15): そう (looks, heard), よう/みたい, らしい, はず, かもしれない, と思う, と言う/という/ということ, か/かどうか, のだ/んです, かな/かしら, やすい/にくい, がる, がする, commands.
+    - Added beyond the brief from the lists: だけ/しか, すぎる, 誰か/誰も, くなる/にする, くらい/ごろ, advice, ことがある, stem compounds, がする. Skipped: ために and ずに (N3 on both lists), a separate ので lesson (`particles/kara-made` teaches it), だろう as its own lesson (in でしょう).
+  - Step 3: engine forms `causativePassive`, `honorific`, `humble` (golden rows); the trainer asks ば, passive, causative, causative-passive, honorific, humble, the plain command, な and なさい, each from its lesson (24 verb forms).
+  - Step 4: placement has 12 bands, two picks per new unit, and names the level reached ("Start with If, even if, because: around JLPT N4", from the level most of the unit's lessons carry).
+  - Checker (`lib/quiz.ts`): a keyboard's kanji for grammar nouns, すぎ, ほしい, helper verbs after て and keigo verbs (致し, 頂き, 仰る), and the ている contraction. Resolver (`lib/words.ts`): contractions (ちゃ, なきゃ, ちゃう, とく), たり, すぎる, stem compounds, そう, やすい/にくい, がる. `registerOf` gives lines ending in かも, かな, かしら, らしい, みたい the casual register.
+  - 205 expansion words moved into the lessons (`MOVED_TO_LESSONS`); 135 new kanji. Test changes: the More words floor and order checks, the search-split ratio (a third), the word-lessons ceiling (40 KB), the vitest timeout (20 s); no new tests beyond the engine's golden rows.
+
+### Decisions
+- 2026-10-27: the owner asked to push JLPT Phase 1 to main. main held GitHub pull request #2's merge commit (e37c33f, tree equal to 1df6d1d), so main got a merge commit (eec9d9b, tree equal to `features` at 3cb01c2) and `features` was fast-forwarded to it. Nothing force-pushed.
+- Owner, 2026-10-22 (JLPT Phase 1): a checkpoint commit per finished unit, pushed to `features` (not one per phase); reviews and fixers on Sonnet, one review per unit, Haiku only for mechanical passes (supersedes Q7 for later phases).
+- JLPT Phase 1 calls I made: keigo cloze cards where the plain polite verb fits are excluded; points Bunpro puts at N3 and JLPT Sensei at N4 are taught and tagged N3 (the filter offers N3); a word taken into the lessons leaves the More words deck.
+- 2026-10-21: the owner asked to push Phase 0 to main. main was fast-forwarded to 36473bb; no merge commit.
+- 2026-10-15: after I1–I10, with the owner's permission given for this round ("push to main only once all ten items are done and green"), `main` was fast-forwarded to `features`; no merge commit, nothing force-pushed. The whole build was checked once more first: 889 tests, typecheck, lint, a clean build and the full accessibility sweep.
+- Owner, 2026-10-15 (I10, one round of questions; 象は鼻が長い stays, credited to Mikami Akira in STYLE §2): add 出来事 and 流行る in kanji; keep けが, くい, 決して and 引っ張る held back; keep 是非 in kana, めがね in hiragana and 殺す left out, and add the era names; keep the menu marks 丁寧 and 読む, 象は鼻が長い and the refused ゆく/いらっしゃれる forms; leave the external items (Waller's lists, the KANJIDIC2 licence, the special marks, the 2242 list, pitch audio, the keyboard checks) listed.
+- I5 (2026-10-14): a quiz with every answer right offers "Mark this lesson as done" but never marks the lesson by itself (the conservative choice the owner named); the learner decides, from the quiz or the footer.
+- Owner, 2026-10-14 (during I3): run the full accessibility sweep once, after all ten follow-up items, not after each. From I4 on, each item gets `npm run a11y -- --route …` on the pages it touches; the full `npm run a11y` runs before main.
+- Owner, 2026-10-14: "when you are fully finished, you shall commit to main, i give permission for that". After H1, `main` was fast-forwarded to `features` (G2, H2, H1 and their reviews on top of the Extras-menu merge); no merge commit, nothing force-pushed. Pushing `main` deploys the live site.
+- Owner, 2026-10-14 (later): 文字 もじ, 反応 はんのう and 天皇 てんのう are right (named exceptions in lib/joyo.ts and STYLE §5). The book citations (Genki chapters, Tae Kim, Cure Dolly, Tofugu, IMABI titles, the haiku editions) are left as they are, unverified; don't ask about them again.
+- Owner, 2026-10-14 (answers to the "Waiting on the owner" questions):
+  - G: download both JMdict common words and the wordfreq Japanese list.
+  - H1 and H2: Lighthouse and Playwright may be added as devDependencies.
+  - E7: a miss on a notebook item that isn't due leaves its schedule alone (as built).
+  - E2: keep the 404 lesson kanji; add N5/N4 later only if Waller's lists become available and their licence checks out.
+- Owner's answers, 2026-10-07 (plan §7):
+  - Q1: four furigana modes, kana-only by default.
+  - Q2: long vowels spelled out (kyou).
+  - Q3: kanji trainer on JLPT N5, then N4, from Jonathan Waller's lists.
+  - Q4: JMdict + KANJIDIC2 + wordfreq; about 2,000 extra words; no Tatoeba.
+  - 2026-10-09: remove all stroke-order animation, tracing and printable stroke sheets. Kanji practice uses Anki-style cards answered through the Japanese keyboard instead. Execute the remaining phases in this order: D2–D3, F1–F4, E1–E9, G, H.
+  - Q5: the inspector resolves inflected forms through the engine.
+  - Q6: no deploys.
+  - Q7: reviewers on Opus 5.5.
+- A1 house choices, recorded in STYLE.md:
+  - 明日 is read あした. This is the only exception to the 常用 table, which lists only あす.
+  - ください, いい and よい are always written in kana.
+  - Questions take ？, also after か.
+  - Dialogue uses a single … for trailing off.
+  - Examples write numbers as kanji with ruby.
+  - Names join their suffix with `-`.
+- 2026-10-08: the owner asked to push to main. main was fast-forwarded to B1 (6a21af1), with no merge commit; `features` stays the working branch.
+- 2026-10-08: the owner asked again to push to main. main was fast-forwarded to B4 (51b591f), bringing B2, B3, C1 and B4; no merge commit.
+- 2026-10-08: the owner asked to push to main again. main was fast-forwarded to B5 (806413d).
+- 2026-10-09: the owner asked to push to main. main was fast-forwarded to D1 (03970ad).
+- Hosting (owner, 2026-10-14): the Vercel project is linked to the GitHub repo, so a push to `main` deploys the live site. Earlier notes that said otherwise were wrong. Push to `main` only when the owner asks.
+- 2026-10-14: the owner asked to push the Extras menu to main. main got a merge commit (2d22c2f, tree equal to `features`), and `features` was fast-forwarded to it, so later pushes to main can fast-forward again.
+- D2 and D3 reached main through GitHub pull request #1 (merge 3fb22eb), merged outside this workflow.
+- 2026-10-14: the owner asked to push to main. A fast-forward was no longer possible because of that pull request's merge commit, so `features` (F2, dcd7f38) was merged into main with a merge commit (e6dbe58), whose tree matches `features`. Nothing was force-pushed.
+- D1 (2026-10-08): the owner approved three downloads: JMdict common words and KANJIDIC2 (jmdict-simplified 3.6.2) and the 常用漢字表 PDF. They stay outside the repo; only derived data is committed. The N5/N4 kanji wait for Waller's lists (owner's choice); D1 covers the lesson kanji.
+- The path is unit tabs, not kind filters (owner request). Lesson `kinds` tags (B1) will feed search and the grammar overview instead.
+  - Stacked particles are written separately (で は).
+- B2 (2026-10-08):
+  - Kana quizzes are typed in romaji, the only exception to "answers in kana or kanji".
+  - Three-scripts shows its kanji in every display mode.
+  - The 箸/橋 pair became 紙/髪, because 箸 and 橋 differ in pitch. Pairs never claim two words sound the same; they "share a kana spelling".
+
+### Numbers
+- After JLPT Phase 1 (2026-10-27): 14 units, 136 lessons (74 new: 20 tagged N5, 50 N4, 4 N3); 190 grammar topics (129 new: 35 N5, 88 N4, 6 N3 across all); 980 tests in 46 files; cloze 1,388 cards; polite ↔ casual 503 per direction; Type it 1,665 lines; placement 12 bands, 24 questions; trainer 24 verb forms; 539 kanji; 205 words moved from the expansion. Per-lesson counts: `phase1-counts.txt` in the session notes.
+- Before Phase 1: 9 units, 62 lessons, 208 kana cards.
+- 1,192 Japanese lines (not counting labels), including quiz answers: 552 example, pair, dialogue and alt sentences, of which 436 have a highlight.
+- 2,592 ruby tokens and 384 distinct kanji, prose included. These are counted differently from the A1 figures (536 lines, 897 tokens, 244 kanji), so the two sets don't compare.
+- Tests: 896 in 46 files. Fonts: 1,582 characters, 363 of 729 `@font-face` rules kept. Accessibility sweep (2026-10-15, after I1–I10): 84 pages × 2 schemes, 11,086 focus stops, 12 interactive states, 11 Lighthouse pages at 100, no findings.
+- Expansion candidates: 5,000 (of 18,515 kept from 19,956 counted entries). Expansion words: 2,059 (2,052 from the first 2,250 candidates, 198 skipped; 7 more in batch 10).
+- App icons: 4 PNGs (192, 512, maskable 512, apple 180).
+- Service worker precache: 18 pages and data files (with /keyboard). Accessibility sweep: 84 pages; Lighthouse on 11.
+- Type it: 373 lines.
+- Placement check: 7 bands, 14 questions.
+- Polite and casual drill: 30 cards per direction; 13 reviewed alternatives.
+- Cloze deck: 247 cards; 189 lines left out (54 same-frame pair lines, 58 kana-lesson lines, 28 mostly highlighted, 21 with several highlights, 28 by hand).
+- Vocabulary deck: 378 cards. More words: 2,059 cards in 42 sets of 50.
+- Conjugation trainer: 93 words (60 verbs), 1,100 or so questions with every lesson done.
+- Decks: 6 kana decks (208 cards) and the kanji deck (404 cards in 41 groups; 49 share a word). Quiz questions in the notebook: 250 possible ids, all unique.
+- Search: 3,244 items (18 pages, 62 lessons, 61 grammar topics, 404 kanji, 2,699 words). `/search-items.json` 139 KB (33 KB gzipped) without the words, which come from `/dictionary-data.json`; the full index was 777 KB (175 KB gzipped).
+- Dictionary: 547 lesson words (75 verbs), 93 extra kanji-example words, 2,059 expansion words, 14 names; 404 kanji. The dictionary page lists 2,699 entries; `/dictionary-data.json` is 375 KB (94 KB gzipped; 360 and 88 before I3's lesson links). Kanji pages with lessons: 279 of 404.
+- Template: all 62 lessons converted.
+- Grammar overview: 61 topics from 37 lessons, 96 examples.
+- Reading view: 5 original texts (23 lines and 3 prices) and 4 haiku. Dictionary: 547 lesson words, 93 extra words.
+- Quiz questions: 250, of which 37 are typed in romaji and 3 ask for a name.
+
+### How it was checked
+- `npm test`, `npm run typecheck`, `npm run lint`, `npm run build`.
+- The は/へ/を fix was run against the corpus snapshot taken before it: no line changed. Every later snapshot change was read line by line; Japanese text is unchanged except for the content fixes above.
+- A2 in the browser: settings, progress and the path filter written in the old raw format load unchanged. A setting change writes a v1 envelope. Data marked v7 (a newer build) is kept as is while the page falls back to defaults.
+- Tabs in the browser at 375 px, light and dark:
+  - no horizontal page scroll, and a visible focus ring drawn inside the tab;
+  - arrows and End move and select, and the strip scrolls to the open tab;
+  - the breadcrumb to /#verbs opens Verbs, and a reload keeps the tab;
+  - console clean.
+- A3 in the browser at 375 px, light and dark: home, path tabs, a lesson with a dialogue and callouts, the kana chart and the drill (wrong-answer state). No horizontal scroll; a fresh tab's console is clean.
+- A4 in the browser:
+  - Server HTML carries the defaults, and the head script sits before `<body>`.
+  - Old v1 settings (furigana + romaji) apply on load, and CSS shows the right variant.
+  - Changing theme, size and typeface applies at once, persists as v2 and survives a reload, including dark over a light OS.
+  - No header overflow or page scroll at any size at 375 px. The panel sits below the header.
+  - A fresh tab's console has no errors or hydration warnings.
+- B1 in the browser at 375 px:
+  - The quiz marks はしる right.
+  - "ikimasu" is marked wrong with the romaji note and the kana answer.
+  - Labels sit under the right lines.
+  - No overflow and no console errors.
+- B1 review: a fresh Opus 5.5 reviewer found no errors, 6 should-fix and 11 polish items, all applied:
+  - the quiz now uses verbs and adjectives that test transfer;
+  - more accepted answers (学生だよ, 暑いよ, 暑いね);
+  - softer, accurate rules ("doesn't end a sentence with だ");
+  - highlights on the changing part;
+  - a varied example and a varied culture note;
+  - the idea limited to speech.
+- Browser: name lines in kana, furigana and kanji modes show no hyphen in the Japanese and tanaka-san / yamada-sensei in the romaji. Console clean.
+- Review: a fresh Opus 5.5 reviewer checked STYLE.md, the changed lines and the golden values. All findings were applied:
+  - 3 errors, including the は and は・が marks, which romanised wrongly (marks are now labels without romaji);
+  - 10 should-fix items;
+  - every polish item. The single … was kept as a stated house choice.
+
+- B2 in the browser, at 375 px in light and dark:
+  - "gakko" gets the long-vowel note, "ipai" the small っ note, and "Oniisan" is accepted.
+  - Kana typed into a romaji question gets the "type it in romaji" note.
+  - The name quiz accepts "Katakana" and かんじ.
+  - In Kana only mode, three-scripts shows its kanji with furigana (ruby shown, reading hidden), and so does the Katakana 2 tip.
+  - No horizontal scroll, and the console is clean.
+- B2 review: four fresh Opus 5.5 reviewers, one per unit, plus a Haiku pass on the romaji typed by hand in prose. They found no wrong reading, kanji or generated romaji. All findings were applied, except the two listed under "B2 findings not applied" below.
+  - Errors fixed:
+    - "no の after an adjective" now says i-adjective (na-adjectives take な);
+    - ス does have a second stroke;
+    - the おう caption now covers いこう/ましょう;
+    - "kyoo-to" read like English "cue";
+    - five beat splits and romaji in prose;
+    - in three-scripts, kanji were invisible in the default mode.
+  - Should-fix items applied, among others:
+    - directional near-miss notes;
+    - nn for ん;
+    - missing accepted answers (肉は食べません, はい、…, 猫が);
+    - how to type ー in romaji;
+    - a minimal pair for Katakana 4;
+    - the ッ rule in the loanword table;
+    - "most foreign names" in katakana;
+    - バイオリン;
+    - ソファー;
+    - っ as a held hiss before s;
+    - を beyond objects;
+    - "o as in go";
+    - core sentence and zero が defined at first use;
+    - 昨日本 (it shows 日本) avoided.
+  - B2 findings not applied:
+    - No ティ or ディ quiz word, because the romaji matcher folds ti into chi, so such a question can't test ティ.
+    - Phone flick-keyboard positions for ー were not added, as they can't be checked here.
+- B3 in the browser at 375 px, light and dark:
+  - wa-vs-ga: が is marked right, を、は is accepted (punctuation ignored), and わが gets the "written は" note. The note was missing at first, which led to the checker fix.
+  - ka-question: 行くの is accepted, and the casual alt line shows.
+  - No horizontal scroll, and the console is clean.
+- B3 review: two fresh Opus 5.5 reviewers, 7 lessons each. Both found no wrong reading, kanji, okurigana, word space or generated romaji. All findings were applied:
+  - Errors fixed:
+    - a hyphen showing in prose;
+    - "relative time words take no particle" (now "no に": 明日は and 明日から are fine);
+    - a blank that 誰と and 誰か also fit;
+    - Genki I has no ch. 14 (あげる is Genki II);
+    - そうですよね is now accepted, with the callout explaining when よ is right.
+  - Should-fix items applied, among others:
+    - は/が rules worded without overgeneralising (question-word *subjects*, は "can" contrast);
+    - the spotlight claim limited to subjects that context already supplies;
+    - broken dialogue logic in de-place-means;
+    - green tea with sugar became coffee;
+    - quiz questions needing forms not yet taught (安くて) or numbers a keyboard converts (七時) were replaced;
+    - many missing accepted answers;
+    - quiz questions that copied the lesson's lines now use fresh words.
+- C1 review: a fresh Opus 5.5 reviewer confirmed every golden value. Its findings were applied and each has a regression test: honorific たい, the forms of できる and くれる, compound heads, written-form keys, stative verbs, the negative variants and colloquial potentials.
+- B4 in the browser at 375 px, light and dark:
+  - numbers-counting: 3本 and にまい are accepted; a wrong answer shows よっつ with its explanation.
+  - potential: 起きれる (ら抜き) is accepted, and 泳げません is marked wrong for a casual prompt.
+  - kosoado: それ is marked wrong for a tower far from both speakers, and the fixed あの人は誰ですか？ is accepted.
+  - tara-conditional: the whole word 高かったら is accepted as well as the ending.
+  - No horizontal scroll, a visible focus ring, and a clean console.
+- B4 review: two fresh Opus 5.5 reviewers (Core grammar, Verbs) and a Haiku pass on the romaji typed in prose. No wrong reading, kanji, word space or generated romaji, and no wrong conjugated form. All findings were applied:
+  - Errors fixed:
+    - Genki I has no ch. 14 (numbers now cite Genki II ch. 14);
+    - the なに/なん ✗ and ✓ looked identical in the kanji modes;
+    - [四時|よじ] was presented as the "other" reading of 4, but よじ is a third form;
+    - 帰る/変える were said to "sound like" each other (they differ in pitch);
+    - "one kana changes" in the potential pair (く → ける adds a kana).
+  - Should-fix items applied, among others:
+    - quizzes that copied the lesson's own lines or other units' lines now use fresh words (twelve questions, three examples and one dialogue line);
+    - missing accepted answers: ではないです, [三名|さんめい], 良かったです, 食べてます, 来たがってる, the whole word in たら blanks;
+    - prompts that allowed a polite answer now say "casual";
+    - kosoado's quiz tests あれ against それ;
+    - "る-verbs drop る and add られる/て", and the て chart labels its る row as う-verbs only;
+    - たがっている has a core example;
+    - よい is "the more formal form", not "the usual written form".
+  - Polish applied: a dialogue for です/だ instead of a culture note that wasn't culture; one column order (Casual, Polite) for the three adjective/noun tables; casual alts in na-adjectives and aru-iru; なぜ; 100 and 1,000 without いち; ななじ "also heard"; the passive look-alike noted under the potential table; a たら quiz on nouns (休みだったら).
+  - Not applied: whether 見なかった or 見てない should be taught first for "I didn't watch it". Both are grammatical, and a native speaker's judgement would settle it.
+- B5 in the browser at 375 px, light and dark:
+  - chuu-juu: 中 typed in kanji is marked wrong with the hiragana answer shown, and じゅう is accepted.
+  - set-phrases: お帰りなさい (the keyboard's kanji) is accepted.
+  - No horizontal scroll, and a clean console.
+- B5 review: two fresh Opus 5.5 reviewers (Suffixes, Culture) and a Haiku pass on the romaji typed in prose. No wrong reading, kanji, word space or generated romaji. All findings were applied:
+  - Errors fixed, all in chuu-juu:
+    - "time spans take じゅう, except 午前中" was false (夏休み中に, 今週中, 授業中 take ちゅう);
+    - the quiz accepted the kanji 中, so it never tested the reading;
+    - the pair changed both the word and the reading.
+  - Should-fix items applied, among others:
+    - many missing accepted answers (僕は…, 屋さん, 彼女ら/彼女たち, すみません openers, 大変申し訳ございません, のquestions, いえ, お先に失礼いたします, 部長の佐藤);
+    - quizzes and lines copied from other units now use fresh situations;
+    - pairs that changed more than one thing (お仕事, soft refusals, uchi/soto) now change one;
+    - 静かさ became 大切さ (静けさ is the usual word), and 彼ら is "common in writing and among friends";
+    - an unnatural ✗ line (じゃあ、だめってことですか？), できてる written as one word, and the 敬語 terms explained.
+  - Polish applied, among others: ご苦労様 next to お疲れ様, さようなら at school, あなた between spouses as old-fashioned, 君 said downwards, 〜店 on signs, おビール.
+- D1 in the checks: 443 tests, typecheck, lint, build. No screen shows D1's data yet, so there was no browser check.
+- D1 review: three fresh Opus 5.5 reviewers (dictionary, kanji data, code) and a Haiku spot-check of joyo.json against the PDF text (200 kanji and the whole 付表: no mismatch). All findings were applied:
+  - Errors fixed:
+    - [良|よ]い broke STYLE §5; it is now よい;
+    - 金, 帰 and 彼 had wrong or missing meanings;
+    - the resolver let a kanji spelling match any kana entry ([三|さん] became the suffix さん), and picked an arbitrary homophone (きた became 北).
+  - Should-fix items applied, among others:
+    - the parser missed 亀 キ and 餅 もち (a lost old-form glyph), and now checks its own totals;
+    - the reading checker's っ, p-sound, 付表 and 来 rules were tightened, with regression tests;
+    - the resolver's counters, names, affixes and fragments were tightened, with regression tests;
+    - 106 kanji got clearer meanings or better examples (on and kun readings shown, no 付表-only examples);
+    - pre-noun words (この, その, あの) got their own part of speech;
+    - glosses, topics and する notes;
+    - licence notices.
+  - Not applied:
+    - the reviewer's claim that 伊 is 常用; the official table has no 伊;
+    - matching "special" readings only in the table's own example words (left for the kanji trainer, which will show them as special).
+- D2 in the checks: 455 tests, typecheck, lint, build (404 kanji pages, joyo.json absent from client chunks).
+- D2 in the browser at 375 px, light and dark: every word of the ます lesson resolves (する, 来ます, 書きます, particles, 〜ます in the table); one Tab stop per line; End, Enter, Escape (from a link inside the card) and an outside tap behave; the header mark isn't inspectable; no horizontal scroll with the card open over a table; the kanji pages for 来 and 上 show their readings and the dashed special うわ.
+- D2 review: a fresh Opus 5.5 reviewer, who also scanned all 3,313 lesson words through the lookup (30 misses, all marks, titles or explanation cells). Applied:
+  - Errors fixed: inspectable marks inside links (nested interactive content, a link name polluted by the toolbar label, the vertical mark setting the card sideways); screen readers couldn't tell which word was chosen (now roving focus on role=button words in a toolbar); a failed fetch was cached forever.
+  - Should-fix applied: Escape works from inside the card and returns focus; a late fetch can't reopen a closed card; outside taps close it; special readings are marked, not dropped; the route ends in .json; the live region is persistent and announces only the word; tests for the extra-word order, special readings and the client import guard.
+  - Polish applied: malformed % in a kanji URL, empty readings, kanji on a missed word, hover only on pointer devices, and the card no longer pushes the layout.
+  - Not applied: a component test for InspectorLine (there's no DOM test setup; the browser check above covers it), Japanese-only table cells each being a Tab stop (one per cell, as the plan asks per line), and stale state when a persistent instance's children change (no current caller does).
+
+- D3 in the checks: 499 tests, typecheck, lint, build (`/dictionary` static, no words in its HTML).
+- D3 in the browser at 375 px, light and dark (the browser pane wasn't drawing frames, so the scroll and screenshot checks ran in the Playwright plugin's browser):
+  - kyo finds 今日, 京都, 東京 and 勉強; book finds 本 first; こーひー finds コーヒー;
+  - ☆ writes a v1 envelope; My words lists the saved words; the CSV starts with EF BB BF and has CRLF rows;
+  - the か row filter gives 117 words; "Show more" and scrolling both grow the list 40 at a time;
+  - Tab reaches the source radios, the row radios (arrow keys move), the stars and the words; Enter opens the word card and Escape returns focus to the word; unstarring in My words moves focus to the next star;
+  - focus rings visible, including on the filled row chip; the header fits at 375 and 360 px; no horizontal scroll; console clean apart from Fast Refresh logs.
+- D3 review: a fresh Opus 5.5 reviewer probed about 90 learner queries. Applied:
+  - Errors fixed: English queries starting with "to", "a" or "the" ranked wrong or found nothing; glosses kept bracket gaps and example tails, and 15 entries (counters, お/ご, くん…) had none.
+  - Should-fix applied: English matches only at word starts ("eat" no longer finds meat, weather, heat); one RegExp per query, not per entry; My words counts only ids that still match an entry; focus kept after unstarring in My words; star labels name the word, reading and part of speech; a failed load is announced; the row chips are a radio group; a real test of the lesson-first tie-break; the byte order mark written as a code point.
+  - Polish applied: accents folded in English; ー and long kana folded; the doubled reading beside the ruby hidden; class order; the eyebrow text.
+  - Not applied:
+    - pruning saved ids that no longer match: a later build could bring the word back, and pruning can't be undone;
+    - guarding CSV fields that start with = + - @: the data is the app's own, and a guard would change the values;
+    - announcing the count only once typing settles: the query is already deferred;
+    - こんにちは and です have no entry (a greeting written as a phrase, and a function word); G's expansion can add them.
+- F1 in the checks: 507 tests, typecheck, lint, build (`/grammar` static); the corpus snapshot is unchanged.
+- F1 in the browser (Playwright) at 375 px, light and dark: no horizontal scroll, the long noun-forms pattern wraps, the group strip scrolls, a group anchor lands on its section and Tab then reaches its first word with a visible ring; console clean.
+- F1 review: a fresh Opus 5.5 reviewer checked every topic against STYLE.md and its lesson. It found no wrong reading, kanji or example. Applied:
+  - Error fixed: word spaces after a particle in seven patterns (が[好|す]き, に[行|い]く, になる, で[一番|いちばん], がある, がいる). The content test only caught spaces between two longer words, so a grammar test now checks the overview's prose for a space after a particle.
+  - Should-fix applied: "in speech" for polite and casual; topic-comment now shows Topic は Subject が; contrast は as the lesson words it; question words without か in casual speech; counters with no particle; と and や join nouns; noun forms with their registers labelled; "every construction" narrowed to the particle, grammar and verb lessons; "because…so" reworded.
+  - Polish applied: new topics for casual questions without か, ませんか invitations and the bare て request; fuller patterns (くて and で, Noun の, への, the ない and volitional rules); an adjective example under modifiers-first; full stops; "Verb stem" throughout; へ "pronounced e"; the corpus comment; English placeholders no longer in the Japanese typeface; tests for highlights, register labels and prose spaces.
+  - Not applied:
+    - までに, quoting と, volitional + と思っている and question word + か (some-) have no topic: each lesson teaches them only in a callout, so there is no lesson line to copy as the example;
+    - the bare kanji in the 文法 heading and home card: marks and nav labels already show 辞書, 練習 and 道 this way;
+    - a nav link: the header is full at 375 px; the home page links it, and F3's search will index the topics;
+    - links from each lesson to its topics: left for F3, which builds the shared index.
+- F2 in the checks: 513 tests, typecheck, lint, build (`/read` static). The snapshot diff is 48 added lines, read line by line; no existing line changed.
+- F2 in the browser (Playwright) at 375 px, light and dark: furigana hidden in the default kana mode and shown when the box is ticked; the toggle sticks under the header; Meaning opens with romaji and English; chat bubbles sit left and right with the name above the friend's; no horizontal scroll; console clean.
+- F2 review: a fresh Opus 5.5 reviewer found no errors in readings, kanji, word spaces or registers, and checked the haiku texts, readings, attributions and that the translations are original. Applied:
+  - Should-fix: digits read aloud through one ruby group (10ji → juuji, 400en → yonhyakuen); the sign now reads 本日休業 and 10時から営業します; 紅茶 is "black tea"; 御馬 is "the honourable horse"; the haiku aren't inspectable (their words and most kanji have no entries); screen readers hear who sends each chat message; the import guard catches relative and dynamic imports and the route through the corpus; tests for digits and the registers of signs and news.
+  - Polish: アイス on the menu; story English ("It rained on Sunday", "It made me a little happy") and the second 私は dropped; glosses for 店長 and 初雪; reading-view CSS made more specific than E2's future furigana rules; the toggle's offset corrected for text size; the toggle hidden without `:has()`; each Meaning names its line for screen readers; the haiku figures named.
+  - Not applied: the more precise edition citations, since neither the reviewer nor I can check the books (below).
+
+- F3 in the checks: 534 tests, typecheck, lint, build (`/search-index.json` static; the dialog is its own chunk; no 常用 data in client chunks). The corpus snapshot is unchanged.
+- F3 in the browser (Playwright's Chromium, headless, on the static build) at 360, 375 and 420 px, light and dark: no horizontal scroll, header within its width; / and Ctrl+K open the dialog with focus in the box; arrows move the highlighted option and `aria-activedescendant`; Enter and a click open a kanji page and a dictionary word; Escape closes; / typed into the dictionary's box stays text; the header's search button has a visible ring; a word link to the dictionary fills its box, also after typing something else there; console clean. Screenshots were sent to the owner.
+- F3 review: a fresh Opus 5.5 reviewer checked the Next APIs against the bundled docs, the lazy loading, the client chunks and the ARIA pattern. Applied:
+  - Error fixed: duplicate React keys for words with two entries (本 noun and counter).
+  - Should-fix applied: への read as e no; titles indexed in romaji ("te form"); bare kun stems (た, い) dropped as keys; Safari's IME Enter (keyCode 229) in the dialog and the quiz; the shortcut moved out of `lib/search.ts` so every page doesn't load `lib/dictionary.ts`; a stronger import guard (multi-line imports, `lib/romaji*.ts`); the same-word dictionary link and the filters that could hide it.
+  - Polish applied: Japanese split at its punctuation (これ・それ); the scoring comment; kanji readings a quarter step below ("you"); an unused ref; a failed index fetched once per open, not twice; Ctrl+Shift+K left to Firefox and Ctrl/⌘K kept inside the open dialog; an outline in forced-colours mode; a drag out of the box no longer closes the dialog; the `foldEnglish` change dropped (it changed nothing visible); `escapeRegExp` private again; the hu fold.
+  - Not applied:
+    - building the word results from `/dictionary-data.json` to halve the index: 60 KB gzipped, loaded only on first open, is fine for now;
+    - "te-form" with a hyphen (the space form works);
+    - after a failed load, the status line keeps "couldn't load" until the retry finishes.
+  - In the browser, Ctrl+K pressed within a few milliseconds of Escape lands before the dialog has closed, so it is ignored; a person can't press that fast.
+
+- F4 in the checks: 624 tests, typecheck, lint, build (`/today-words.json` static); snapshot unchanged.
+- F4 in the browser (Playwright's Chromium, headless) at 375 px, light and dark, in Kana only, Furigana (with romaji, size L) and Kanji (gothic) modes: no horizontal scroll; the date breaks only between words in Kana only mode; the card is the same height in the server HTML and after load (563 px in the default mode); a seeded history shows "Streak: 1 day" and 3/5; answering a quiz question adds one; the goal picker moves with the arrow keys and shows its ring; console clean. A screenshot was sent to the owner.
+- F4 review: a fresh Opus 5.5 reviewer checked every date reading (era, years 1–40, months, days 1–31, weekdays) and the romaji, and found them right (7年 ななねん and 19日 じゅうくにち are the standard choices). Applied:
+  - Error fixed: the date's keep-all didn't reach the text (an unlayered `:lang(ja)` rule won); it now uses an important utility on the Japanese span.
+  - Should-fix applied: the placeholder was shorter than the card (now the server renders the card itself, numbers hidden); re-checking a quiz answer no longer counts; streaks no longer stop at 400 days; a golden table for the readings.
+  - Polish applied: 元 written by the app, not taken from Intl; no Japanese line for an unknown era; the heading present in the server HTML; Word of the day as a heading; the word's space reserved; due counts refreshed each minute and on tab return; a raised goal after today's is met starts tomorrow; impossible dates rejected; a note on new words changing the word of the day; tests for goal changes, days before 1970 and the unknown era.
+  - Not applied: a mocked `Intl` returning "1" for the first year; the code writes 元 itself either way.
+
+- E1 in the checks: 647 tests, typecheck, lint, build; snapshot unchanged.
+- E1 in the browser (Playwright's Chromium) at 375 px, light and dark: a v1 kana store (the あ row learned) loads as v2 with 5/46 learned, 1 due and 2 rows open; a miss typed in kana shows the romaji note, writes the card to box 1 and adds it to the notebook; the kana chart shows the learned dots; the Today card says "1 mistake waiting"; no horizontal scroll; console clean.
+- E1 review: a fresh Opus 5.5 reviewer. Applied:
+  - Error fixed: stored keys such as `__proto__` could write onto `Object.prototype` (now built from entries, own properties only, unknown decks dropped).
+  - Should-fix applied: copying the shown answer no longer clears a notebook item (first quiz try only, and a 10-minute spacing); one lapse no longer relocks later rows; unlocking in one pass (it was quadratic); the registry without a type cast, with `card(id)`, `askItem` and nothing assumed to exist; removed cards and rewritten prompts not counted.
+  - Polish applied: the drill's label and answer from the deck; no write when nothing changed; the migration's deck rule marked as frozen; `|` rejected in deck ids; frozen empty states; `dueCards`; wrapping; the duplicate import guard dropped; tests for every gap listed.
+  - Not applied, recorded under Next: per-deck lazy modules (E2), `isGroupOpen` (E4), a quiz pseudo-deck (E7). There's no DOM test setup, so the quiz logging rule is checked in the browser, not in a unit test.
+
+- E2 in the checks: 664 tests, typecheck, lint, build (`/kanji/drill` static; no card content in client chunks).
+- E2 in the browser (Playwright's Chromium) at 375 px, light and dark: the first card asks まいにち; typing the reading in kana gives the note and the answer side; Enter after a miss moves on; 行く is accepted; a reload of a returning learner's drill shows the right card with no hydration warning; with 日 and 本 learned in "new kanji" mode, 日本 has no reading and other words do, already before the page's scripts run; Display shows the four modes; no horizontal scroll; console clean. Screenshots were sent to the owner.
+- E2 review: a fresh Opus 5.5 reviewer, who dumped all 404 cards and grepped the client chunks. Applied:
+  - Errors fixed: 15 prompts showed the answer's kanji in the meaning; a hydration mismatch for every returning learner (the drill now renders after mounting).
+  - Should-fix applied: 本 asked the counter meaning; the date's kanji (令和, 火) missing from the rules; kanji notebook items not counted; fewer repeated words and the card's kanji named on the answer side; 町/街/測る meanings; digit and variant-spelling notes; the head script tied to the schema version and to readable cards; `FuriganaRules` reads the store itself and skips unchanged writes; screen-reader labels with the reading; the answer side's comment.
+  - Polish applied: comment examples; full-width romaji; the dictionary's doubled reading in "new" mode; prompt size on phones; when the next card is due; a way back from practice; "the next group"; an always-mounted status line; `lang` only on Japanese input; the Today card's comments and a kanji link that doesn't shift the card; smaller card data.
+  - Not applied: the head script and kanji list ship in every page's HTML and RSC payload (about 3 KB); the rules (≈410) exist outside "new" mode too. Both are small; H1 can trim them.
+
+- E3 in the checks: 683 tests, typecheck, lint, build (`/conjugation` static; the engine and quiz checker are in its chunk only).
+- E3 in the browser (Playwright's Chromium) at 375 px, light and dark: nothing open without progress, with the "every form" escape; with only the ます lesson done, 20 questions open; a romaji answer gets its note; Enter after a miss moves on, and the focused Next button is described by the answer; misses land in the notebook; no horizontal scroll; console clean.
+- E3 review: a fresh Opus 5.5 reviewer, who checked every form→lesson link against the lessons (all right). Applied:
+  - Errors fixed: a wrong answer crashed the trainer for ある, できる and 分かる (refused forms are skipped, and `checkAnswer` guards an empty list); a learner who skipped ahead got nothing (a word opens with any lesson that uses it); wrong first lessons (すく from a kana lesson, 願う from お願い, おく, 結構); nonsense or misleading forms (降る, 晴れる, すく, 開く, 知る); unnamed adjective plain forms.
+  - Should-fix applied: 出来る and 良かった accepted; a polite answer to a casual prompt named; the answer announced; the live region and mount logic as in the drills; misses come back; the て labels no longer give the answer; the shared word-lesson module.
+  - Polish applied: plurals; `lang` on the typed text; the quiz checker's romaji note kept; a way back from every form; meanings with Japanese get `lang="ja"`; the な-adjective casual form asked.
+  - Not applied: rebuilding the trainer on the shared typed drill (it isn't scheduled, so the drill's deck model doesn't fit); naming the lessons' own ✗ traps (きれくない, 高いでした); E7 resolving conjugation ids needs the trainer words on the review page (under Next).
+
+- E4 in the checks: 699 tests, typecheck, lint, build (`/vocabulary` static; the home page loads neither the deck nor the quiz checker).
+- E4 in the browser (Playwright's Chromium) at 375 px, light and dark: no words before any lesson is done; with the ます lesson done, the first card asks "study" and a miss shows 勉強 with its furigana in Kana only mode; Enter moves on; the kanji drill on the shared component behaves as before (first card, the kana note, 行く accepted, reload); no horizontal scroll; console clean.
+- E4 review: a fresh Opus 5.5 reviewer, who dumped all cards and probed the checker. Applied:
+  - Errors fixed: the 何 note (now one card with both readings); the "lessons open" count (now "N lessons done"); new cards in dictionary order (now path order); no limit on new cards.
+  - Should-fix applied: the empty state no longer hides studied cards; near-synonyms; prompts cut too far (好き, びっくり); spellings a learner types (digits, 子ども, set phrases, よい, 空く); the katakana note on kanji words; pre-noun words as cards; あ, え and the fillers dropped; the right-answer line shows the kanji.
+  - Polish applied: the announcement text; the kanji drill's "New kanji open"; the Today card's wording and arrows; a test naming the dropped words.
+  - Not applied: あす for 明日 (the house reading is あした); smaller card data (86 KB page); "Japanese for …" on romaji-like prompts (sushi, Tokyo).
+
+- E5 in the checks: 711 tests, typecheck, lint, build (`/cloze` static; the home page loads neither the deck nor the quiz checker). The card count and the reasons are pinned in an inline snapshot.
+- E5 in the browser (Playwright's Chromium) at 375 px and text size L, in Kana only (light), Kanji (dark) and Furigana modes: twelve cards each, answered wrong and moved on; no card or page overflows; "5 lessons with lines done"; console clean.
+- E5 review: a fresh Opus 5.5 reviewer read all 236 cards of the draft. Applied:
+  - Errors fixed: register labels missing on lines whose casual side reads as neutral, and on predicate gaps outside both-register lines (now on every gap holding the final predicate); lines overflowing at 375 px outside Kana only mode (keep-all is now limited to it).
+  - Should-fix applied: every listed exclusion, or an alternative where the lesson backs it (へ/に, とか, ので, ほんと); engine variants for answers of several words; digits on the counting lines; the stem hint; same-frame pairs left out instead of all pairs; the card count pinned, and hand exclusions must name a line that would otherwise be a card.
+  - Polish applied: "N lessons with lines done"; the Today card links the deck; "blank" for screen readers; the share computed the same way on both sides; line comments beside each exclusion.
+  - I reviewed the 43 pair lines and dialogue alt lines the new pair rule added: six more exclusions (を/が also fit, the あなた line, two more 中 lines, a bare ます ending) and 3匹 accepted.
+  - Not applied: the English of `particles/yo-ne` "It's good!" (lesson content; the card stays).
+
+- E6 in the checks: 724 tests, typecheck, lint, build (`/register` static; the home page loads only the deck-id constants).
+- E6 in the browser (Playwright's Chromium) at 375 px, light and dark: no lines before a lesson is done; with Polite and casual done, the first card asks to make 毎朝コーヒーを飲みます casual; a wrong answer gets "Expected 毎朝; yours has ぬ" and the answer side; switching direction with the arrow keys keeps focus on the switch and shows the other deck; no horizontal scroll; console clean.
+- E6 review: a fresh Opus 5.5 reviewer, who checked all 30 pairs and ran 32 typed answers. Applied:
+  - Errors fixed: casual questions keeping を, and noun lines with だ よ, rejected (reviewed alternatives); the engine lacking で は なかった です.
+  - Should-fix applied: feedback follows the accepted line the answer gets furthest along; the note names what was typed, a missing word or the extra text, without the line's punctuation; the unchanged line is named; switching direction no longer moves focus into the box; tests pin every alt pair, unique ids, the invitation card, and the 、, name and mixed-script cases.
+  - Polish applied: the か guard matches only か; `plainOf` instead of a copy; the English rendered with `Rich`; the keep-words class literal; arrows hidden from screen readers; the Today card links the drill.
+  - Not applied: remembering the direction between visits; ね/よね swaps (needs a native speaker's call); combining variants on lines with two predicates (no such line yet).
+
+- E7 in the checks: 743 tests, typecheck, lint, build (`/review`, `/review-data.json` and `/review-ids.json` static; the home page loads only the counting code and the deck-id constants).
+- E7 in the browser (Playwright's Chromium) at 375 px, light and dark: seeded with a due kana card, a more overdue kanji card, a conjugation miss and a quiz miss whose question no longer exists, the badge read "Review 2 due and 1 mistake"; the queue asked the kanji card, then the kana card (romaji input), then the conjugation item from the notebook, and left out the stale quiz item; the missed kanji card went to box 1 and the right kana card to box 3, each in its own deck; "Review done" at the end; an empty store shows "Nothing to review" without fetching the data; no horizontal scroll; console clean.
+- E7 review: a fresh Opus 5.5 reviewer, who also checked the bundles. Applied:
+  - Error fixed: the home badge counted ids the review page can never show (now the id index; the count and the queue agree, tested with stale ids).
+  - Should-fix applied: notebook items missed a moment ago aren't asked; a reload can't clear an item (spaced right answers); quiz items show their explanation and link their lesson; screen readers hear the quiz prompt without markup; "name" questions get their own placeholder; `applyReview` as a tested pure function; tests for the askers and the data; no type cast; no data fetch when nothing is waiting.
+  - Polish applied: the lesson lists the page doesn't need left out of the data; the right-answer line shows the answer with furigana; the kanji card says which kanji it is for; the cloze drill reads the deck's answer; the badge reads naturally ("Review 2 mistakes"); stale comments; the mount gate and a store subscription dropped; `isJapanese` shared; focus moves to "Review done"; the search page names' kanji in the furigana rules; test tidy-ups.
+  - Not applied: a miss on a notebook item that isn't due doesn't reset its box (the owner may prefer otherwise; recorded below); spreading cards that share a prompt (冷 蔵 庫) apart in the queue.
+
+- E8 in the checks: 752 tests, typecheck, lint, build (`/placement` static; only the 14 questions reach the client).
+- E8 in the browser (Playwright's Chromium) at 375 px, light and dark: "yomu" isn't counted and asks for a Japanese keyboard; 読む and 学生だ are right and move on; two misses in Word order give "Start with Word order" with focus on the heading; the miss shows the answer, "You typed" and the explanation, with focus on Next; "Mark 11 lessons finished" (2 Start here lessons and 9 kana lessons) writes them and focuses Undo, and Undo empties the store again; no horizontal scroll; console clean.
+- E8 review: a fresh Opus 5.5 reviewer, who dumped the bands and probed the checker. Applied:
+  - Errors fixed: romaji answers counted as misses (now not counted, with a note); the result's "units before it" with no unit; the intro's "after the kana" (Start here comes first); "Start with Start here".
+  - Should-fix applied: the kana lessons offered too (the home card follows the first unfinished lesson, and the result says so); Undo, and only unfinished lessons counted; slipped questions' lessons linked; focus to the result and to Undo; the input described by its prompt and "of up to 14"; the miss shown with `Feedback` and no live region inserted with its content; questions picked by hand and pinned instead of by position; weak or give-away probes replaced (topic-comment's "make it the topic", the whole-sentence dropping-words question, ni-target and mo-also, the side topics in Suffixes, a すみません question that rejected すみませーん, tai-form, a second ます question).
+  - Polish applied: right answers move on; "You typed" and the explanation on a miss; "Take it again"; a link to the first lesson of the start unit; the home link only while few lessons are done; tests for the kana split, a short band and the lesson titles.
+  - Not applied: whether 実力 or レベルチェック suits the page's mark better (a native speaker's call); `progressStore.set` instead of the hook (the result needs the progress to count unfinished lessons).
+
+- E9 in the checks: 768 tests, typecheck, lint, build (`/type` static, 89 KB with its lines, like `/cloze`). Every line is exact against its own target in both scripts, and its kana typed in kanji mode gives only kana-for-kanji slips (tested).
+- E9 in the browser (Playwright's Chromium) at 375 px, light and dark: Start focuses the box; an exact line counts once, and switching scripts back and forth then typing it again doesn't count it again (focus stays on the switch); Next and Skip focus the box; a wrong kana gives "It differs from here" with what was typed; the kanji line has no word spaces; no horizontal scroll; console clean. A screenshot was sent to the owner.
+- E9 review: a fresh Opus 5.5 reviewer, who ran every line through the comparer in both scripts. Applied:
+  - Errors fixed: the goal could be farmed by switching scripts and checking again (now once per line); "another kanji read X" was claimed for any kanji (now worded without the claim, taken as a whole run of any length, and only when the typing lines up after it).
+  - Should-fix applied: pasting turned off; focus no longer pulled out of the switch; Skip never repeats the line and focuses the box; an always-mounted status; the box described by the line; notes for the keyboard's kanji for kana words, digits, kanji typed in kana mode and わ for は; more punctuation look-alikes and half-width katakana; tests over every line and for each case listed.
+  - Polish applied: slips merged across a word; "Extra at the end" and "You typed"; `Feedback` for the result; duplicate lines dropped; the line kept as an object, so another tab can't swap it.
+  - Not applied: naming okurigana in kana-for-kanji notes (たべ → 食べ: the note says た → 食, then the rest matches); an sr-only reading for the kanji line (its ruby is read already).
+
+- H3 in the checks: 786 tests, typecheck, lint, build (`/data` and `/sw.js` static). The worker's tests run its source against an in-memory Cache Storage whose writes can fail: install, network-first with a failed save, cache-first, untouched requests, posted build files, pruning on activate and the retired worker.
+- H3 in the browser (Playwright's Chromium) at 375 px, light and dark: the worker controls the page after a reload; with the static server stopped, the kana drill loads from the caches and hydrates (its answer boxes render), the home page shows the Today card, and a lesson never opened shows the offline notice (Playwright's own offline switch doesn't reach service workers, so the server was stopped instead); a backup downloads as nihongo-path-2026-10-14.json, and after clearing storage, importing it lists "will be restored" for each store and Restore brings back the exact stored values; a file that isn't a backup is named as such; no horizontal scroll; console clean.
+- H3 review: a fresh Opus 5.5 reviewer. Applied:
+  - Errors fixed: offline pages had none of their build files (install now saves the files each page names, the page posts the ones it loaded first, and build files survive deploys); a failed cache write served the old page while online, and awaiting the write stopped streaming (responses now return at once and are saved afterwards).
+  - Should-fix applied: a kill switch; router payloads and `?q=` no longer grow the cache; other tabs drop their copies on a restore; a failed restore puts the earlier stores back; unreadable, huge and superseded files handled; the download link appended and its address kept until the next export, with "Download started"; blocked storage named.
+  - Polish applied: `/grammar` and `/read` (756 KB of HTML) dropped from the precache and `/data` and `/placement` added, with a test against `out/`; 206 and opaque responses not kept; the file named by the local date; a bad export date not shown; the error as a note, not "Not quite"; repeated messages announced again; "save a backup first" and "close other tabs"; a newer build's store in this browser kept; tests for each.
+  - Not applied: a content hash as the worker's version (each build's pages change anyway, and build files now outlive builds, so a reinstall per deploy costs only the page cache); whether Vercel redirects any precached path (to check with `curl -I` on the live site before merging; static-export paths like `/kana/drill` are served from `kana/drill.html` without a redirect by default).
+
+- G1 in the checks: 806 tests, typecheck, lint, build (`/credits` static). `/credits` in the browser at 375 px, light and dark: no horizontal scroll, the footer credit line on the page, console clean.
+- G1 review: a fresh Opus 5.5 reviewer, who traced every counted entry to its rank or reason. Applied:
+  - Errors fixed: 付表 readings (JMdict's gikun tag: 今日 きょう, 大人, 下手) were discarded, so こんにち and みょうにち took their place and どう, なぜ, おいしい were lost; words outside the table were dropped instead of written in kana (うそ, けんか); 々 was rejected; nouns that are also suffixes or counters were dropped (市 し, 県, 番); every specialist field was dropped (food, computing, anatomy); same-reading lesson words blocked different words (箸 by the kana lesson's はし).
+  - Should-fix applied: shared tokens weighted (grammar and affix readings, verb stems over nouns, the lessons' reading over others); kana grammar strings no longer promote content words (かも, ちゃう); okurigana with a sound change checked as a whole (真っ赤); unsuitable words matched by reading too (ばか); proper nouns flagged; 5,000 candidates; STYLE's grammar words left out; the crediting moved into tested pure functions; hiragana preferred for native kana words (めがね); the する flag; two senses of gloss; argument checks and a path independent of the working directory; the licence note; the refresh script; tests for each case and golden inclusion and exclusion sets.
+  - Not applied: a reviewed must-include seed of N5/N4 words (no list without Waller's; the writer can pull basic words forward); a licence field in the other JSON files (the footer credit is on every page, and `/dictionary-data.json` has one); lib/joyo.ts's gaps for 決して (けっ before a kana) and 引っ張る, which leave those words in kana with `kana: "reading"` for the writer to list.
+
+- G2 in the checks: 823 tests (every batch passes the checker on its own), typecheck, lint, build. In the browser (Playwright's Chromium) at 375 px, light and dark: "emperor" finds 天皇 in the dictionary with the Expansion label, search finds 新幹線 by "shinkansen", no horizontal scroll, console clean.
+- G2 review: a fresh Opus 5.5 reviewer per batch (nine), each applying its own findings: wrong or misleading meanings fixed (博士 "professor", 市内 "downtown", 油 "oil, fat", 披露 "to show off", のり, ロック, 乳), missing main senses added (まずい "awkward", 吹く "to play", 渡す, 下ろす "to withdraw"), American spellings, topics and pos. Calls I made on open questions: 天皇 kept (the owner confirmed てんのう), 原発 kept, 面 めん and テロ kept, 独自 left a noun, ついてる dropped.
+
+- H2 in the checks: 827 tests, typecheck, lint, build. `npm run a11y`: no findings over 84 pages × 2 schemes (10,926 focus stops forward and back, axe-core clean), 7 interactive states × 2, the large-text pass, and Lighthouse accessibility 100 on all ten pages; with every focus outline removed, the lesson page alone gives 70+ findings. The kana drill page checked by eye at 375 px in dark (underlined links).
+- H2 review of the first draft (a fresh Opus 5.5 reviewer) found that three checks couldn't fail: any Tailwind shadow counted as a ring, the walk stopped at the first repeated word (9 of 37 stops on a lesson), and `main`'s clipping hid overflow. All its errors and should-fix items were applied (the rewrite above, crash handling, status checks, the pinned version, blocked service workers, the stale-build check, contrast and the header check), and its polish. Not applied: a pixel diff of each ring (the style diff plus the clip check found every case the reviewer listed). - H2 second review (a fresh Opus 5.5 reviewer on the rewrite, with axe-core probes): all applied.
+  - Errors fixed: Shift+Tab left focused elements under the sticky header (now `scroll-padding-top` on `html`, more on the reading view with its sticky toggle; the sweep walks back with Shift+Tab and checks every sticky or fixed element, not only the header); arrow keys in the dictionary's row chips left a ring under the fade (FocusIntoView now measures the label that draws the ring; a sweep scenario walks the radios with ArrowRight).
+  - Should-fix applied: the global focus ring moved into the base layer without its 4 px radius (it overrode every `focus-visible:` utility, so the path tabs' inset ring never showed); the walk reports a loop or trap and more than 400 stops; the dictionary list no longer grows while keyboard focus walks it (Tab could never reach the footer; "Show more" stays); scenarios fail when they don't reach their state; crashes are findings, setup failures exit 2 with the findings so far; stray arguments refused; `chrome-launcher` and `axe-core` declared; axe-core's WCAG 2 A/AA rules on every page in both schemes.
+  - Polish applied: colours read through a canvas (oklab), the padding box and the strip fades (custom properties `--fade-start`, `--fade-end`, now 0.625 rem so no ring sits in them) in the clip check, transitions kept off until every read is done, config files in the stale check, FocusIntoView skips vertical-only scrollers and taps, serve-out answers 400 to a bad address and survives a read error. The word card now also closes when Tab leaves its line (the new sticky check found it covering the next words).
+  - Not applied: pinning `engines.node` (it would change the Node version Vercel builds with, a hosting setting); a popover staying open on Shift+Tab to the header buttons before its toggle (it sits below them). Not verified: WebKit and real touch devices.
+
+- H1 in the checks: 831 tests, typecheck, lint, build (the trim runs inside `npm run build`), and the full accessibility sweep on the trimmed build (no findings). Lighthouse A/B, 9 interleaved runs each, the same build without (A) and with (B) the trim, served with Brotli, median [min–max]:
+
+  | Page | Score | FCP ms | LCP ms |
+  |---|---|---|---|
+  | / | 86 → 90 | 2254 [1353–6003] → 1504 [1202–5790] | 2818 → 2391 |
+  | lesson (polite-and-casual) | 87 → 91 | 2253 → 1955 | 3263 [1999–5420] → 2621 [1848–3456] |
+  | /kana/drill | 92 → 94 | 2253 → 1952 | 2939 → 2646 |
+  | /read | 97 → 95 | 1354 → 1204 | 2211 → 1917 |
+  | /dictionary | 85 → 88 | 1953 → 1055 | 2599 → 2174 |
+
+  Every page paints first 150–900 ms sooner and its largest content 290–640 ms sooner; scores move within the runs' spread (/read's −2 included). Each page transfers 30 KB less; font bytes and requests are unchanged (the same slices: 15 requests and 231 KB on the kana drill, 73 and 921 KB on `/read`). TBT isn't affected by CSS and varied by ±150 ms on this shared machine. The H1 review found my first, 5-run home-page row (no gain) didn't reproduce, hence 9 runs. CLS: 0.14 on home and 0.10 on the lesson, the fonts swapping in (this lab browser has no Japanese system font, so the swap moves text more than on a phone).
+- H1 review: a fresh Opus 5.5 reviewer. Applied: the trimmed CSS kept its old name under immutable caching (now renamed by content hash, with a check); the home-page conclusion re-measured; escapes read and a build check that the scan saw the content; full ranges kept on kept rules; Brotli in the local server; the deletion rule as a tested function; the service worker keeping stylesheet fonts. Not verified here: that Vercel runs `npm run build` (the package.json script, which runs the trim) and deploys its `out/`. After the push, a deployed page's stylesheet should have about 180 `@font-face` rules, not 365.
+
+
+- I1 in the checks: 838 tests, typecheck, lint, build, `npm run a11y` (no findings). In Playwright's Chromium on the static build, `Page.getInstallabilityErrors` returns none and the manifest has no errors; the worker registers; console clean. With Dark chosen on a light system, the page's first theme-color tag is #1b1b1e, also after a client-side navigation, and Light on a dark system gives #ffffff.
+- I1 review: a fresh Opus reviewer found no errors. Applied: the ring at the header's proportions (it was thinner); the maskable mark at full size (it fits the safe zone, now tested); the theme colour following the Display setting (it followed only the system); `appleWebApp` and `applicationName`; the manifest's `id`; one `THEME_COLORS` for the manifest and the layout, tested against `--paper`; the built manifest compared with the source; a doctype and fixed scale in the icon script; `dir` and `categories`. Not applied: a stronger ring tint for small icons (the header's colours, a design call), cache-first icons in the worker (no need). Accepted: a dark system sees a white launch screen (a manifest has one background colour).
+- I2 in the checks: 845 tests, typecheck, lint, build, `npm run a11y`: its two findings (the kana table's scroller had no keyboard access) were fixed by letting the table wrap, and `--route /keyboard` then had none. In the browser at 375 and 1280 px, light and dark: /keyboard has no horizontal scroll; "taberu" in a lesson quiz shows the help link under the answer; the Practice menu lists the page; romaji in the placement check isn't counted and links the page; console clean. Search finds it by keyboard, キーボード, kiiboodo and IME. A screenshot was sent to the owner.
+- I2 review: a fresh Opus reviewer. Applied: errors (the Mac steps ignored Live Conversion, on by default, and said Enter keeps kana; "n before a consonant" gave こにゃ for konya, now nn before y with konnya; the page's comment named a CLAUDE.md entry that didn't exist); should-fix (the iPhone and Gboard space key only cycles while a word is open; phones without Gboard; "most phones and computers"; Windows's display-language checkbox; Type it's intro and result link; kana is enough except on the kanji cards; the kana drill needs English letters; the placement help says the check starts again); polish (sh/ch need no y, tch, loanword sounds, punctuation and ・, ー on phones, the 🌐 key and Caps Lock on the Mac, one no-Japanese rule in the placement check (digits-only answers aren't "English letters"), clearer link text, "On this page", the table labelled by its heading, IME in the search detail, tests for the menu entry and precache, /keyboard precached). Not applied: a sentence on flick input (the page recommends the Romaji/QWERTY layouts).
+- I3 in the checks: 853 tests (golden kanji lessons for 食, 円, 中, 客, 田; every lesson word in every lesson sentence lists that lesson in its card; 本 noun and counter apart), typecheck, lint, build, `npm run a11y` (no findings). The client import guards now also refuse `lib/word-lessons` and `content/units`; no lesson title is in a client chunk. In the browser at 375 and 1280 px, light and dark: 食's page lists 17 lessons; "taberu" in the dictionary opens 食べる's card with four lesson links and the count of the rest, and Tab reaches them; no horizontal scroll; console clean. A screenshot was sent to the owner.
+- I3 review: a fresh Opus reviewer. Applied: errors (kanji pages counted only entries and forms, so 23 kanji used through counters, affixes or names (中, 田, 円…) said "not yet"; the card merged 本 the noun and the counter and left out lessons where a word appears with an affix or as a counter); should-fix (tests that compared the function with itself replaced by goldens and a full coverage test; the size test in bytes; the client guards; the current lesson left out of the card); polish (read-only memo, "Used in N more lessons", list roles and a label, `LangText`, "No lesson sentence uses this kanji yet", "Lesson" before the number for screen readers).
+- I4 in the checks: 858 tests, typecheck, lint, build, `npm run a11y -- --route` the two quiz lessons `--states` (no findings, with the new "quiz retry" state). In the browser at 375 and 1280 px, light and dark, on the ます lesson: two first-try misses give "Try the 2 you missed again"; it puts focus in the first second-try box; one more miss offers a third try with "the one you missed"; "Third try: all right"; the notebook holds the two first-try misses only; the answers above retried questions are hidden; no horizontal scroll; console clean. A screenshot was sent to the owner.
+- I4 review: a fresh Opus reviewer found no errors. Applied: the answer stayed on screen above the retry box (now hidden there); the offer wasn't announced at the end of the first round; a miss fixed in the same box counted as right (now only a round's first check); "the one you missed"; retry boxes described by their round; the score in the round-end status; the sweep's repeated routes deduplicated, a `--css` value starting with `--` refused, and the scenario checks the announcement; tests for re-checks and an unfinished round.
+- I5 in the checks: 858 tests, typecheck, lint, build, `npm run a11y -- --route` the two quiz lessons `--states` (no findings, with the new "quiz all right" state). In the browser at 375 and 1280 px, light and dark, on the ます lesson: one miss, then right on the second try, puts focus on "Mark this lesson as done"; Enter marks it, the seal is 45×45, focus moves to the next lesson's link (described by "Lesson done."), the status says "Lesson marked as done.", the footer turns to "Mark as not done"; /vocabulary then says "1 lesson done" and /cloze "1 lesson with lines done" (the reviewer checked /register too); no horizontal scroll; console clean. Screenshots were sent to the owner.
+- I5 review: a fresh Opus reviewer (the first attempt stopped at a usage limit). Applied: the error (the seal squashed into an oval beside two lines: `Hanko` now never shrinks); should-fix (the status said "you can mark the lesson" when it was already done; marking wasn't confirmed to screen readers; the last lesson's focus fallback was a nameless div, now the "Lesson done" line; the last answer's feedback was cut off by the focus move and a duplicate status, now the button is described by the panel's message); polish (a tint panel, not another green "Right" box; the seal decorative there; the stamp no longer replays after an un-mark). Not applied: extending the sweep scenario to the focus move after the click (checked in the browser run above).
+- I6 in the checks: 873 tests (only expansion words; rank order with the moved words; 自分 first; 開始/スタート and ショップ/店 accepted with a note; 食う named for 食べる but not counted; practice on studied cards only; the review's fetch decision and a notebook item asked; the packed JSON round trip; the store), typecheck, lint, build, `npm run a11y -- --route /vocabulary --route /review --states` (no findings, with the new "More words on" state). In the browser at 375 and 1280 px, light and dark: no fetch until the switch is on; Space turns it on, the first card asks "oneself, myself, yourself"; a miss shows 自分 with its reading; the store writes v1; the review fetches `/vocab-more.json` for a due card; switched off with a card due, the home page shows no review and `/review` says "Nothing to review" without fetching; a fresh visitor's review fetches nothing; no horizontal scroll; console clean. A screenshot was sent to the owner.
+- I6 review: a fresh Opus reviewer (a second, duplicate run was stopped). Applied: errors (a failed `/vocab-more.json` fetch broke the whole review; "Practise anyway" asked any of 2,052 unseen words); should-fix (lesson words typed for a More words card got no note, now named; five pairs shared a prompt (変更/変化, 企画/計画, 回答/返事, 気分/気持ち), meanings made distinct; the deck opened on 者 and other suffix-inflated words, now moved down; the switch didn't stop reviews, now it does on the page and the badge; every home visit fetched the larger id index, now only when something waits; tests that could pass empty, a real size ceiling, the review's fetch decision); polish (the size comments, "Study the More words deck too", "Try again", the arrival announced, the switch hidden until mounted). Not applied: suru-noun prompts such as "use (to use)" for 使用 (the lesson deck's format; the note names the verb).
+- I7 in the checks: 880 tests (the day boundary by real timestamps at 23:59 and 00:00, the limit lowered and raised mid-day, `nextCard` at 0 and 1 with due cards, the learning limit combined, a missed new card counted once, the store migration and validation), typecheck, lint, build, `npm run a11y -- --route / /kana /vocabulary /kanji/drill --states` (no findings). In the browser at 375 and 1280 px, light and dark: the picker saves `newPerDay` by keyboard; with today's count at the limit, the kana, vocabulary and kanji drills say the deck starts tomorrow, with no unlock button; raising the limit in another tab asks a card at once; yesterday's count doesn't hold anything back; the Today card says "10 of 20 new cards today"; no horizontal scroll; console clean. A screenshot was sent to the owner.
+- I7 review: a fresh Opus reviewer confirmed every introducing path goes through `answerScheduled` (the review only schedules due cards). Applied: errors ("I know these" opened rows forever under the limit and asked nothing; a learner held before their first card got "お見事, All caught up"); should-fix (the message named the new limit after it was lowered; a raised limit or a new day left an open drill stuck; tests of the deck behaviour, not only the arithmetic; the Today card says when new cards open tomorrow); polish ("N of M new cards today", hooks moved up in the kana drill, a comment in `applyReview` that it must stay due-only). Not applied: "5 new" labels on the picker (its legend says "New cards a day"); an announcement when the setting changes (the goal picker has none either); a minute timer for midnight on an idle drill page (the next render, any key or tap, picks up the new day).
+- I8 in the checks: the A/B above; tests, typecheck, lint, build, `npm run a11y -- --route / --states` (no findings). In Playwright with every web font blocked and then loaded, at 412 px: the title is 268.8 px tall and the Today card starts at 430 px and is 803 px tall in both; before, the card started at 318 px with the fallback. The home page looks as before at 375 and 1280 px, light and dark; no horizontal scroll; console clean.
+- I8 review: a fresh Opus reviewer measured the title at 320–1280 px, at text size L and with the gothic setting (the title stays mincho), and found no errors. Applied: no fixed width (my 1.12em was the advance, not the column's line-height, and moved the intro 3–5 px); the word of the day reserves 5.25 rem (8 px moved at 360 px); the account of the remaining 0.03 and of the lab's fallback font corrected; the "new cards today" line's two lines kept as a guard, said so. Not done: fallback metrics with `size-adjust` for the date's last word (more than it's worth); a font-blocked layout check in the sweep (noted under Next).
+- I9 in the checks: 884 tests, typecheck, lint, build, `npm run a11y -- --route / --route /dictionary --states` (no findings). In the browser at 375 and 1280 px, light and dark: "you" lists あなた third (after the two ましょう topics, as before), taberu finds 食べる, shinkansen 新幹線, キーボード the keyboard page, Enter opens the dictionary; with the dictionary blocked (service worker off), pages, lessons, grammar and kanji are found and the status says the words couldn't load; reopening fetches only `/dictionary-data.json` and the words appear; console clean.
+- I9 review: a fresh Opus reviewer checked that the built files merge byte for byte into the old index, and found no errors. Applied: the words' build (about 200 ms at 4× CPU) no longer holds up the first results, and is shared with the dictionary page; a failed dictionary refetched the index on every open, and a failed retry threw away working results; search waited for the larger file; the equality test now uses the routes' own JSON; the route renamed; "Close and reopen to try again"; a throwing build keeps the partial search. Not looked into: the dialog code appearing in two built chunks (not new).
+- I10 in the checks: the questions asked in one round (four questions); tests (golden readings for 出来事 できごと, 流行 はや and 流行 りゅうこう, and 出来 でき and 流行 ばや refused; `chooseForm` gives the kanji forms; batch 10 passes the expansion checker), typecheck, lint, build, `npm run a11y -- --route /dictionary --route /vocabulary` (no findings). `npm run expand-refresh` on JMdict 3.6.2 checks 2,059 expansion words: 令和 resolves, and its 17 findings, all "part of speech now …", are G2's reviewed corrections, the same before this change (noted under Next).
+- I10 review: a fresh Opus reviewer. Applied: the error (令和 has a JMdict id, 2839013, confirmed in the file; without it the refresh script flagged it and it had no More words card); STYLE's account of 来 (き is 来る's stem, not a listed reading), and notes that 流行る's はや is a 熟字訓 reading and that できる stays in kana; the 象は鼻が長い and C1 items closed as the owner's choice; the proper-noun rule now names the era names (G2 summary and the writer spec); tests for the exceptions; 昭和's "old-fashioned (casual)" sense; the generator's comment. Not changed: the era cards in More words give their reading in the prompt, like "sushi" in E4 (they come late, by frequency).
+
+- Phase 0 in the checks: 896 tests, typecheck, lint, build. An export of 5,000 items with 50,000 answers built in about 0.4 s on the desktop (11 MB of JSON).
+- Phase 0 in the browser at 375 px, light and dark: quiz and kana answers recorded with answer and time; lesson open and done times; the export lists them with prompt and answer text, the daily row and settings; the CSV starts EF BB BF; after clearing storage, Replace restored every store byte for byte; Merge of the same file changed nothing; another app's JSON is refused; no horizontal scroll.
+
+### Waiting on the owner
+- JLPT Phase 1:
+  - No native speaker has read the 74 new lessons; the reviewers were AI. Most worth a native check: the keigo lessons, the conditionals compared, the suffering passive, and quiz answer lists that accept contractions in polite answers (なきゃいけません, 起きたらよかったです).
+  - 45 disputed JLPT levels (Bunpro vs JLPT Sensei), listed in `phase1-disputes.txt` in the session notes and on each topic.
+  - Keigo has no cloze cards (the plain polite verb fits every gap); it is drilled by its quizzes and the trainer's honorific and humble forms.
+  - On Windows, `npm run build`'s font trim deletes every font (BACKLOG.md); Vercel builds on Linux.
+  - Not done: the full accessibility sweep (`npm run a11y`) on the new pages, and an export downloaded in the browser (the export's JLPT fields were checked with a script).
+- I2 keyboard steps not checked on real devices (written from general knowledge; the page says to search settings where names differ):
+  - iOS 17–18: Settings → General → Keyboard → Keyboards → Add New Keyboard → Japanese → Romaji/Kana; whether kanji appear as you type by default; whether x/l small kana work on the Romaji layout; the ー key.
+  - Gboard: the gear in its toolbar; Languages → Add keyboard → 日本語 → QWERTY or 12 keys; the globe key; x/l small kana.
+  - Windows 11: Time & language → Language & region; the "Set as my Windows display language" box; Alt + ` switching A/あ on UK and US layouts; Space, Enter and F7 in the new Microsoft IME.
+  - macOS Sonoma/Sequoia: Keyboard → Text Input → Edit → + → Japanese – Romaji; Live Conversion on by default; あ in the menu bar; Control + Space, the 🌐 key, the Caps Lock option; Control + J/K.
+  - Every system: xtu/ltu/xya and thi/dhi accepted; . , ? / giving 。、？・.
+- Menu marks: 丁寧 for Polite and casual names only the polite side (言い換え would cover both directions), and 読む (Reading) is the only verb among nouns (読み物 would match). The owner kept them (2026-10-15); a native speaker's view would still help.
+- Held back (owner, 2026-10-15: not yet): けが (怪我: 怪 isn't 常用, so kana is right), くい (悔い), 決して and 引っ張る (the checker's っ rules). 出来事 and 流行る were added (I10).
+- E2: unverified: the order in which real Japanese keyboards (iOS, Gboard, macOS, MS-IME) offer digits and variant spellings (5月, 子ども), which the checker names but rejects.
+- C1 forms kept refused by the engine (owner, 2026-10-15); what would settle them:
+  - the て and た forms of ゆく (written ゆって? いって?); a dictionary such as 明鏡 or 大辞林 would settle it;
+  - the potentials いらっしゃれる and おっしゃれる (文化庁「敬語の指針」, 2007).
+- Pitch accent: blocked on audio from a native speaker. No speech synthesis.
+- JLPT N5/N4 lists: Jonathan Waller's site (tanos.co.uk) was unreachable on 2026-10-07 and 2026-10-08. Its licence (reportedly CC BY) is to be confirmed before the download. D1 shipped the lesson kanji; the N5/N4 kanji and E2's trainer wait for this.
+- D1 to confirm:
+  - The kanji reviewer remembers these "special" marks differently from the parsed table: 何 なん, 上 うわ and 七 なの are marked special; 今 キン, 京 ケイ and 音 イン aren't. The parser reads the PDF's indentation, so it is probably right; a look at those pages of joyokanjihyo_20101130.pdf would settle it.
+  - KANJIDIC2's licence has extra conditions in its section 8 (believed to concern index codes D1 doesn't use). Reading the EDRDG licence page would settle it; I haven't fetched it.
+  - Your suggestion of the "2242 Kanji Frequency List" (ResearchGate) is noted for E2/G; its licence would need checking first.

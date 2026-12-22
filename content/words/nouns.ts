@@ -616,4 +616,16 @@ export const NOUNS: Word[] = [
   noun("[冗談|じょうだん]", "joke", "language"),
   noun("[目|め]", "eye", "body"),
   noun("[悲|かな]しみ", "sadness, grief", "feelings"),
+  // Tendencies, states and compound verbs (unit 十八)
+  noun("[運動不足|うんどうぶそく]", "lack of exercise", "body"),
+  noun("[寝不足|ねぶそく]", "lack of sleep", "body"),
+  noun("[緊張|きんちょう]", "tension, nervousness (する: to be nervous)", "feelings"),
+  noun("[生|なま]", "raw; live (performance); draft (beer)", "food"),
+  noun("スープ", "soup", "food"),
+  noun("マラソン", "marathon", "hobbies"),
+  noun("セーター", "jumper, sweater", "shopping"),
+  noun("[計算|けいさん]", "calculation, sums (する: to calculate)", "school-work"),
+  noun("[互|たが]い", "each other (お互いに: to each other)", "people"),
+  noun("おもちゃ", "toy", "hobbies"),
+  noun("[都合|つごう]", "convenience, circumstances (つごうがわるい: it doesn't suit)", "everyday"),
 ];

@@ -235,7 +235,7 @@ export const BATCH_08: Word[] = [
   x("1211150", "[巻|ま]き[込|こ]む", "verb", "to involve, to drag into", "everyday", "godan"),
   // moved to the lessons (n4-conditions/to-natural): 1529390 [眠|ねむ]る
   // moved to the lessons (n4-giving-voice): 1403040 [騒|さわ]ぐ
-  x("1217070", "おもちゃ", "noun", "toy", "hobbies"),
+  // moved to the lessons (n3-states/stem-au): 1217070 おもちゃ
   x("1594180", "[仕組|しく]み", "noun", "mechanism, structure, system", "everyday"),
   x("1361330", "[振|ふ]る", "verb", "to wave, to shake; to turn down (a person)", "everyday", "godan"),
   x("1091130", "ニコニコ", "adverb", "smiling happily (する: to smile)", "feelings"),

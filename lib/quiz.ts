@@ -40,6 +40,10 @@ export const KANA_WORDS: [string, string][] = [
   ["何て", "なんて"],
   ["勿論", "もちろん"],
   ["幾ら", "いくら"],
+  // かける and つける (n3-states: [飲|の]みかけ, つけた まま): a keyboard offers 掛ける, 付ける (after を only: 片付ける keeps its kanji) and 点ける.
+  ["掛け", "かけ"],
+  ["を付け", "をつけ"],
+  ["点け", "つけ"],
   // Set phrases (culture/set-phrases), written in kana by the lessons.
   ["行ってきます", "いってきます"],
   ["行ってらっしゃい", "いってらっしゃい"],
@@ -81,6 +85,8 @@ const FORMAL_NOUNS: Record<string, string> = {
   とき: "時", こと: "事", ところ: "所", ほう: "方", もの: "物", ごろ: "頃", ため: "為", わけ: "訳", はず: "筈", とおり: "通り", うち: "内", たび: "度", とたん: "途端",
   // ほど and くらい (to the extent, about): a keyboard offers 程 and 位.
   ほど: "程", くらい: "位",
+  // まま (left as it is): a keyboard offers 儘.
+  まま: "儘",
 };
 
 /** Helper verbs after a て form, by the kana their forms start with: [食|た]べて みる may be typed 食べて見る. */

@@ -228,4 +228,12 @@ export const VERBS: Word[] = [
   verb("[諦|あきら]める", "ichidan", "to give up", "feelings"),
   verb("[楽|たの]しむ", "godan", "to enjoy, to have a good time", "feelings"),
   verb("[治|なお]る", "godan", "to get better, to recover (from illness)", "body"),
+  // Tendencies, states and compound verbs (unit 十八)
+  verb("[飽|あ]きる", "ichidan", "to get bored, to get tired of", "feelings"),
+  verb("[足|た]りる", "ichidan", "to be enough", "everyday"),
+  verb("[別|わか]れる", "ichidan", "to part, to say goodbye; to split up", "people"),
+  verb("[数|かぞ]える", "ichidan", "to count", "numbers"),
+  verb("[編|あ]む", "godan", "to knit", "hobbies"),
+  verb("[間違|まちが]える", "ichidan", "to make a mistake, to get wrong", "school-work"),
+  verb("[支|ささ]える", "ichidan", "to support, to hold up", "people"),
 ];

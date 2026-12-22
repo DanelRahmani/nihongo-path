@@ -154,4 +154,9 @@ export const DESCRIBING: Word[] = [
   iAdj("[悲|かな]しい", "sad", "feelings"),
   iAdj("[羨|うらや]ましい", "envious, jealous", "feelings"),
   w("adverb", "あまりに", "too (much), excessively", "language"),
+  // Tendencies, states and compound verbs (unit 十八)
+  iAdj("[黒|くろ]い", "black; dark", "everyday"),
+  iAdj("[白|しろ]い", "white", "everyday"),
+  w("adverb", "やっと", "at last, finally", "time"),
+  naAdj("[無理|むり]", "impossible, unreasonable (無理をする: to overdo it)", "everyday"),
 ];

@@ -23,6 +23,8 @@ const UNITS: { base: string; reading: string }[] = [
   { base: "日本", reading: "にっぽん" },
   { base: "大阪", reading: "おおさか" },
   { base: "渋谷", reading: "しぶや" },
+  // The suffix 気味 after a word, voiced by rendaku: 風邪気味, 疲れ気味 (after okurigana, where the check can't see the join).
+  { base: "気味", reading: "ぎみ" },
 ];
 
 /** Stems a kanji takes only through conjugation, alone in its ruby: 来る → 来ます (き), 来ない (こ). */

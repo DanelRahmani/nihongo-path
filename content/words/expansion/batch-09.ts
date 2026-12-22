@@ -144,7 +144,7 @@ export const BATCH_09: Word[] = [
   // skipped: 1552310 はやる (reading check; added in batch 10 at the owner's choice)
   x("1496240", "[付近|ふきん]", "noun", "neighbourhood, vicinity", "places"),
   x("1535850", "[戻|もど]す", "verb", "to put back, to return (something)", "everyday", "godan"),
-  x("1606590", "[別|わか]れる", "verb", "to part, to separate; to split up", "people", "ichidan"),
+  // moved to the lessons (n3-states/mama): 1606590 [別|わか]れる
   x("1553310", "[了解|りょうかい]", "noun", "understood, OK (する: to understand, to agree)", "language"),
   x("1041370", "キャスト", "noun", "cast (of a film or play)", "hobbies"),
   // moved to the lessons (n3-degree/amari): 1051970 コンサート

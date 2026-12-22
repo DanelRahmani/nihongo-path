@@ -9,7 +9,7 @@ const BANDS = placementBands();
 describe("the bands", () => {
   it("are the units after the kana, in path order, two lesson-quiz questions each, typed in Japanese", () => {
     expect(BANDS.map((b) => b.unit)).toEqual(UNITS.map((u) => u.slug).filter((s) => s !== "hiragana" && s !== "katakana"));
-    expect(BANDS).toHaveLength(16);
+    expect(BANDS).toHaveLength(17);
     for (const b of BANDS) {
       expect(b.questions, b.unit).toHaveLength(PER_BAND);
       expect(new Set(b.questions.map((q) => q.prompt)).size, b.unit).toBe(PER_BAND);
@@ -56,6 +56,8 @@ describe("the bands", () => {
         "n3-relations/n-datte: Casual, with んだって (use [引|ひ]っ[越|こ]す): “Apparently Mori-san is moving next month”: [森|もり]さん、[来月|らいげつ]＿。",
         "n3-degree/sae: Polite, with さえ…ば (use ある): “As long as there's rice, I'm fine”: ご[飯|はん]＿、[大丈夫|だいじょうぶ]です。",
         "n3-degree/ba-hodo: With ば〜ほど (use [聞|き]く): “The more I listen to this song, the more I like it”: この[歌|うた]は＿、[好|す]きになる。",
+        "n3-states/gachi-gimi: Polite, with がち (use [休|やす]む): “He's been missing a lot of school lately”: [彼|かれ]は[最近|さいきん]、[学校|がっこう]を＿。",
+        "n3-states/mama: With まま (use [着|き]る): “I was tired and fell asleep with my coat on”: [疲|つか]れて、[上着|うわぎ]を＿[寝|ね]てしまった。",
       ]
     `);
   });

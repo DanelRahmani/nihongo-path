@@ -144,6 +144,81 @@ function stemVerbForms(stem: Jp): [Jp, string][] {
   return out;
 }
 
+/**
+ * More verbs that follow a stem (unit 十八): [食|た]べかける, [使|つか]い[切|き]る, [食|た]べ[切|き]れない, [書|か]き[上|あ]げる,
+ * [書|か]き[直|なお]す, [助|たす]け[合|あ]う. Matched by their endings when a word is looked up (resolveKey) instead of indexed for
+ * every verb as above, which would add tens of thousands of keys. [切|き]れる is [切|き]る's potential, listed on its own
+ * because [切|き]れない (can't finish) is a pattern of its own.
+ */
+const STEM_HELPERS: [Jp, VerbClass, string][] = [
+  ["かける", "ichidan", "kakeru"],
+  ["[切|き]る", "godan", "kiru"],
+  ["[切|き]れる", "ichidan", "kireru"],
+  ["[上|あ]げる", "ichidan", "ageru"],
+  ["[直|なお]す", "godan", "naosu"],
+  ["[合|あ]う", "godan", "au"],
+];
+
+type Ending = { written: string; reading: string; form: string };
+
+function stemHelperEndings(): Ending[] {
+  const out: [Jp, string][] = [];
+  for (const [verb, cls, label] of STEM_HELPERS) {
+    for (const { form: vf } of VERB_FORMS) {
+      if (vf === "honorific" || vf === "humble") continue;
+      // [切|き]れる is listed as a verb of its own, so [食|た]べ[切|き]れない is named by its pattern.
+      if (label === "kiru" && vf === "potential") continue;
+      const v = conjugateVerb(verb, cls, vf);
+      if (!v.ok) continue;
+      const jp = firstWord(v.jp);
+      // かけ on its own is the noun-like "half done": [食|た]べかけ の パン.
+      out.push([jp, label === "kakeru" && vf === "stem" ? "kake" : `${label}+${vf}`]);
+      if (vf === "te") out.push(...teContractions(jp, `${label}+te`), ...helperContractions(jp));
+      if (vf === "potential") {
+        for (const { form: pf } of VERB_FORMS) {
+          const p = conjugateVerb(v.jp, "ichidan", pf);
+          if (p.ok) out.push([firstWord(p.jp), `${label}+potential+${pf}`]);
+        }
+      }
+    }
+  }
+  return endings(out);
+}
+
+/** っぽい (-ish, easily …) in its い-adjective forms, after a noun, an adjective's stem or a verb's stem. */
+function ppoiEndings(): Ending[] {
+  const out: [Jp, string][] = [["っぽさ", "sa"]];
+  for (const af of ADJECTIVE_FORMS) {
+    const a = conjugateAdjective("っぽい", "i", af);
+    if (a.ok) out.push([firstWord(a.jp), af]);
+  }
+  return endings(out);
+}
+
+const endings = (forms: [Jp, string][]): Ending[] =>
+  forms.map(([jp, form]) => {
+    const [written, reading] = split(keyOf(jp));
+    return { written, reading, form };
+  });
+
+let helperEndings: { stem: Ending[]; ppoi: Ending[] } | undefined;
+const getHelperEndings = () => (helperEndings ??= { stem: stemHelperEndings(), ppoi: ppoiEndings() });
+
+/** The key of the word in front of an ending, or null when the word doesn't end in it. */
+function beforeEnding(written: string, reading: string, e: { written: string; reading: string }): string | null {
+  if (written.length <= e.written.length || !written.endsWith(e.written) || !reading.endsWith(e.reading)) return null;
+  return `${written.slice(0, -e.written.length)}|${reading.slice(0, -e.reading.length)}`;
+}
+
+const isStemForm = (form?: string) => form === "stem" || Boolean(form?.endsWith("+stem"));
+
+/** The verb whose ます stem a key is ([休|やす]み is one too, though the noun is what it finds first). */
+function stemHit(key: string, ix: WordIndex): Hit | undefined {
+  const [written, reading] = split(key);
+  const hits = ix.hits.get(key) ?? (written === reading ? ix.byReading.get(toHiragana(reading)) : undefined) ?? [];
+  return hits.find((h) => isStemForm(h.form));
+}
+
 /** やすい (easy to) and にくい (hard to) after a verb stem, each an い-adjective: [読|よ]みやすかった, [見|み]にくくない. */
 function stemAdjectiveForms(stem: Jp): [Jp, string][] {
   const out: [Jp, string][] = [];
@@ -324,8 +399,8 @@ export const KANA_CHOICES: Record<string, Jp> = {
   とき: "[時|とき]",
 };
 
-/** Suffixes that follow a verb's ます stem: [読|よ]み[方|かた] (how to read). */
-const STEM_SUFFIXES = new Set(["方|かた"]);
+/** Suffixes that follow a verb's ます stem: [読|よ]み[方|かた] (how to read), [忘|わす]れがち (tend to), [疲|つか]れ[気味|ぎみ] (a bit). */
+const STEM_SUFFIXES = new Set(["方|かた", "がち|がち", "気味|ぎみ"]);
 
 /** Titles that follow a name like a suffix: [山田|やまだ]-[先生|せんせい]. */
 const TITLES = new Set(["先生", "先輩", "部長", "社長"]);
@@ -385,13 +460,30 @@ function resolveKey(key: string, ix: WordIndex, depth: number, opts: ResolveOpti
     if (alt) return alt;
   }
   if (depth >= 2) return null;
+  // A verb stem with another verb after it: [食|た]べかけ, [使|つか]い[切|き]った, [書|か]き[直|なお]して.
+  for (const e of getHelperEndings().stem) {
+    const core = beforeEnding(written, reading, e);
+    const hit = core && stemHit(core, ix);
+    if (hit) return { how: "form", word: hit.word, form: e.form };
+  }
+  // っぽい after a verb stem, an adjective's stem or a noun: [忘|わす]れっぽい, [安|やす]っぽく, [子供|こども]っぽくない.
+  const ppoi = ix.suffixes.find((s) => s.jp === "っぽい");
+  for (const e of ppoi ? getHelperEndings().ppoi : []) {
+    const core = beforeEnding(written, reading, e);
+    if (!core) continue;
+    const [cw, cr] = split(core);
+    const adjective = ix.hits.get(`${cw}い|${cr}い`)?.find((h) => !h.form && h.word.pos === "i-adj");
+    const noun = ix.hits.get(core)?.find((h) => !h.form && (h.word.pos === "noun" || h.word.pos === "na-adj"));
+    const word = (stemHit(core, ix) ?? adjective ?? noun)?.word;
+    if (word) return { how: "affix", word, affix: ppoi! };
+  }
   // An entry with a suffix: [会議|かいぎ][中|ちゅう], お[客|きゃく][様|さま], [何名|なんめい][様|さま].
   for (const s of ix.suffixes) {
     const [sw, sr] = split(keyOf(s.jp));
     if (written.length > sw.length && written.endsWith(sw) && reading.endsWith(sr)) {
       const core = resolveKey(`${written.slice(0, -sw.length)}|${reading.slice(0, -sr.length)}`, ix, depth + 1, opts);
       if (core?.how === "entry" || core?.how === "affix") return { how: "affix", word: core.word, affix: s };
-      if (core?.how === "form" && core.form === "stem" && STEM_SUFFIXES.has(keyOf(s.jp))) return { how: "affix", word: core.word, affix: s };
+      if (core?.how === "form" && isStemForm(core.form) && STEM_SUFFIXES.has(keyOf(s.jp))) return { how: "affix", word: core.word, affix: s };
       if (core?.how === "counter") return core;
     }
   }

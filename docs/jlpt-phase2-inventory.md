@@ -246,7 +246,8 @@ Sources: bunpro.jp/grammar_points (N3 section, 220 points) and jlptsensei.com/jl
 
 - Bunpro N2, Sensei N3 (deferred to Phase 3, where they are N2 anyway): ぶりに, か何か, ことは〜が, も〜ば〜も, に反して, にしたがって, には (purpose), を中心に, を込めて, を通じて/を通して, 際に, それとも, たって, てからでないと, てしょうがない, つもりで, 上に, は別として, ようがない, 途中で. Exception: ことになっている (a Phase 1 carry-over) is taught in n3-attitude, tagged N2 with the dispute.
 - Bunpro N4/N5: ばよかった, ないと, といい (taught); ように (taught; its "tell someone to" use is n3-reasons/you-ni-iu); だけ, だけでなく, じゃない, こと, など, なるべく, ごとに, とみえる (taught, vocabulary, or in the plan).
-- Sensei only, not on Bunpro: 直す (n3-states/stem-naosu); ことにしている (carry-over, with ことになっている); the rest are adverbs and set phrases (ふと, 一度に, 結局, 結果, 例えば, 確かに, さらに, せいぜい, しばらく, すなわち, わざと, ついに, もしも, に慣れる, のでしょうか, 数量+は, て済む, てはいけないから, ている場合じゃない, ても始まらない, てもしょうがない, 通す, つもりだった, ば〜のに, ばかりで, よりも): vocabulary, or Phase 3.
+- 直す (n3-states/stem-naosu) is on Bunpro in kana, なおす, at N4 (Sensei N3): tagged N4.
+- Sensei only, not on Bunpro: ことにしている (carry-over, with ことになっている); the rest are adverbs and set phrases (ふと, 一度に, 結局, 結果, 例えば, 確かに, さらに, せいぜい, しばらく, すなわち, わざと, ついに, もしも, に慣れる, のでしょうか, 数量+は, て済む, てはいけないから, ている場合じゃない, ても始まらない, てもしょうがない, 通す, つもりだった, ば〜のに, ばかりで, よりも): vocabulary, or Phase 3.
 
 ## Unit plan (62 lessons, approved by the owner 2026-10-28)
 
@@ -317,7 +318,7 @@ Levels: B = Bunpro, S = JLPT Sensei. "-" = not on that list at N3.
 | mama | まま | N3 | - |
 | stem-kakeru | かける / かけ | N3 | N3 |
 | stem-kiru | 切る / 切れない / 上げる | N3 | N3 |
-| stem-naosu | 直す | - | N3 |
+| stem-naosu | 直す | N4 | N3 |
 | stem-au | 合う | N3 | N3 |
 
 ### 十九 n3-attitude: Attitude, inference and intention (14)

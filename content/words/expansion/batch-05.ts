@@ -137,7 +137,7 @@ export const BATCH_05: Word[] = [
   x("1240180", "ごく", "adverb", "very, extremely (slightly formal)", "language"),
   x("1416340", "[奪|うば]う", "verb", "to take away (by force), to steal", "everyday", "godan"),
   x("1083030", "デジタル", "noun", "digital", "hobbies"),
-  x("1215330", "[間違|まちが]える", "verb", "to make a mistake in, to get wrong", "school-work", "ichidan"),
+  // moved to the lessons (n3-states/stem-naosu): 1215330 [間違|まちが]える
   // moved to the lessons (n4-plans/ta-bakari): 1318950 [辞|や]める
   x("1076000", "タイミング", "noun", "timing", "everyday"),
   x("1081430", "デート", "noun", "date (する: to go on a date)", "people"),
@@ -148,7 +148,7 @@ export const BATCH_05: Word[] = [
   x("1212960", "[歓迎|かんげい]", "noun", "welcome (する: to welcome)", "everyday"),
   x("1222110", "[気軽|きがる]", "na-adj", "casual, light-hearted; feel free (to)", "feelings"),
   x("1247470", "[訓練|くんれん]", "noun", "training, drill (する: to train)", "school-work"),
-  x("1252140", "[計算|けいさん]", "noun", "calculation (する: to calculate)", "school-work"),
+  // moved to the lessons (n3-states/stem-naosu): 1252140 [計算|けいさん]
   x("1253410", "[劇場|げきじょう]", "noun", "theatre", "hobbies"),
   x("1294220", "[最低|さいてい]", "noun", "the worst; the minimum", "everyday"),
   // moved to the lessons (n3-reasons/you-ni-iu): 1312820 [資料|しりょう]

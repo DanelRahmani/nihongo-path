@@ -55,7 +55,7 @@ export const BATCH_01: Word[] = [
   // moved to the lessons (n4-conditions/advice): 1012620 もっと
   // moved to the lessons (n3-reasons/ni-yotte): 1254690 [結果|けっか]
   x("1306200", "[使用|しよう]", "noun", "use (する: to use)", "everyday"),
-  x("1378450", "[生|なま]", "noun", "raw; live (performance); draft (beer)", "food"),
+  // moved to the lessons (n3-states/mama): 1378450 [生|なま]
   // moved to the lessons (n5-essentials/hou-ga-ii): 1217730 [顔|かお]
   // moved to the lessons (n5-essentials/toki): 1502390 [物|もの]
   // skipped: 1955970 [感|かん] (suffix (feeling of, sense of))
@@ -108,7 +108,7 @@ export const BATCH_01: Word[] = [
   x("1263650", "[現在|げんざい]", "noun", "the present, now, as of now", "time"),
   x("1406150", "[存在|そんざい]", "noun", "existence, presence (する: to exist)", "everyday"),
   x("1526920", "[漫画|まんが]", "noun", "manga, comic", "hobbies"),
-  x("1530970", "[無理|むり]", "na-adj", "impossible, unreasonable; overdoing it", "everyday"),
+  // moved to the lessons (n3-states/gachi-gimi): 1530970 [無理|むり]
   x("1549660", "[利用|りよう]", "noun", "use, utilisation (する: to use)", "everyday"),
   // moved to the lessons (n4-plans/made-ni-aida): 1338180 [出|だ]す
   x("1577120", "なぜ", "adverb", "why", "language"),

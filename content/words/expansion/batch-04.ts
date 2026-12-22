@@ -218,7 +218,7 @@ export const BATCH_04: Word[] = [
   x("1581400", "[他人|たにん]", "noun", "other people; stranger", "people"),
   // moved to the lessons (n3-relations/to-iu-yori): 1212250 [感|かん]じ
   // moved to the lessons (n5-essentials/comparing): 1252560 [軽|かる]い
-  x("1012800", "やっと", "adverb", "at last, finally; barely", "time"),
+  // moved to the lessons (n3-states/stem-kiru): 1012800 やっと
   x("1047880", "ケース", "noun", "case (container); case (instance)", "everyday"),
   x("1070320", "ステージ", "noun", "stage", "hobbies"),
   x("1103270", "パンツ", "noun", "pants, trousers; underpants", "shopping"),

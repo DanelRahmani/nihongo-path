@@ -96,10 +96,20 @@ const FORM_LABELS: Record<string, string> = {
   owaru: "stem + おわる (finish …ing)",
   tsuzukeru: "stem + つづける (keep on …ing)",
   dasu: "stem + だす (suddenly start)",
+  kakeru: "stem + かける (start and not finish; nearly …)",
+  kake: "stem + かけ (half …, part-way through)",
+  kiru: "stem + きる (all the way, completely)",
+  kireru: "stem + きれる (manage all of it; きれない: more than you can)",
+  ageru: "stem + あげる (complete, get finished)",
+  naosu: "stem + なおす (do over again)",
+  au: "stem + あう (do to each other)",
   yasui: "stem + やすい (easy to …)",
   nikui: "stem + にくい (hard to …)",
   garu: "がる (someone else shows a feeling)",
 };
+
+/** Forms read as stem + another verb ([見|み] + [上|あ]げる). */
+const COMPOUND = /^(hajimeru|owaru|tsuzukeru|dasu|kakeru|kake|kiru|kireru|ageru|naosu|au)(\+|$)/;
 
 type Indexes = { lesson: ReturnType<typeof buildIndex>; all: ReturnType<typeof buildIndex> };
 const indexes = new WeakMap<DictionaryData, Indexes>();
@@ -150,7 +160,13 @@ export function lookupWord(jp: Jp, data: DictionaryData): WordLookup | null {
   const ix = indexFor(data);
   const key = withoutPunctuation(jp);
   const isWord = (r: ReturnType<typeof resolveWord>) => r && (r.how === "entry" || r.how === "form" || r.how === "affix" || r.how === "counter");
-  const lesson = resolveWord(key, ix.lesson, { fragments: true });
+  let lesson = resolveWord(key, ix.lesson, { fragments: true });
+  // A compound that is a word of its own in the other lists wins over the stem reading: [取|と]り[上|あ]げる is
+  // "to take up", not "to take" + "finish".
+  if (lesson?.how === "form" && COMPOUND.test(lesson.form ?? "")) {
+    const own = resolveWord(key, ix.all, { fragments: true });
+    if (own && (own.how === "entry" || (own.how === "form" && !COMPOUND.test(own.form ?? "")))) lesson = own;
+  }
   const all = isWord(lesson) ? null : resolveWord(key, ix.all, { fragments: true });
   const resolved = isWord(lesson) ? lesson : isWord(all) ? all : (lesson ?? all);
   if (!resolved) return null;

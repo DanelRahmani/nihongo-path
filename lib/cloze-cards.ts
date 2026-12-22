@@ -44,7 +44,9 @@ function registerOf(jp: Jp, ix: ReturnType<typeof buildIndex>): ClozeCard["regis
   if (["かも", "かな", "かしら", "らしい", "みたい"].includes(words.at(-1) ?? "")) return "casual";
   const r = resolveWord(words.at(-1) ?? "", ix);
   const predicate = r && "word" in r && ["verb", "i-adj", "na-adj"].includes(r.word.pos) && !(r.how === "form" && r.form === "sa");
-  return predicate ? "casual" : undefined;
+  // っぽい makes an い-adjective of a noun too: [子供|こども]っぽい.
+  const ppoi = r?.how === "affix" && r.affix.jp === "っぽい";
+  return predicate || ppoi ? "casual" : undefined;
 }
 
 const unbraced = (jp: Jp) => jp.replace(/[{}]/g, "");

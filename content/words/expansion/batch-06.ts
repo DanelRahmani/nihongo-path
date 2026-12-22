@@ -211,7 +211,7 @@ export const BATCH_06: Word[] = [
   x("1358600", "[食品|しょくひん]", "noun", "food products, groceries", "food"),
   x("1390600", "[戦略|せんりゃく]", "noun", "strategy", "school-work"),
   x("1409540", "[体重|たいじゅう]", "noun", "body weight", "body"),
-  x("1444980", "[都合|つごう]", "noun", "circumstances, convenience", "everyday"),
+  // moved to the lessons (n3-states/stem-naosu): 1444980 [都合|つごう]
   // skipped: 1445650 [奴隷|どれい] (sensitive term (slave); rare at this level)
   x("1449210", "[当日|とうじつ]", "noun", "the day itself, that very day", "time"),
   x("1466950", "どうしても", "adverb", "by all means, no matter what; (with a negative) just can't", "everyday"),

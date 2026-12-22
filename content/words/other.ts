@@ -153,4 +153,8 @@ export const OTHER: Word[] = [
   // Degree, limits and emphasis (unit 十七)
   w("pre-noun", "[小|ちい]さな", "small, little", "everyday"),
   w("pre-noun", "あんな", "that kind of, like that", "language"),
+  // Tendencies, states and compound verbs (unit 十八)
+  w("suffix", "っぽい", "-ish, -like; (after a verb stem) easily …s: [子供|こども]っぽい, [忘|わす]れっぽい", "language"),
+  w("suffix", "がち", "tend to, often (usually unwelcome): [忘|わす]れがち", "language"),
+  w("suffix", "[気味|ぎみ]", "a bit, a touch of: [風邪|かぜ][気味|ぎみ]", "language"),
 ];

@@ -61,6 +61,5 @@ export const EXTRA_WORDS: Word[] = [
   noun("[谷|たに]", "valley", "nature"),
   verb("[生|う]まれる", "ichidan", "to be born", "people"),
   noun("[女|おんな]の[人|ひと]", "woman", "people"),
-  iAdj("[白|しろ]い", "white", "everyday"),
   noun("[空|そら]", "sky", "nature"),
 ];

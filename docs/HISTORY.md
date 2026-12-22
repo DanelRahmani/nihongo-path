@@ -416,6 +416,19 @@ Content rules: `content/STYLE.md`. Before changing the reading engine (`lib/roma
   - Checker (`lib/quiz.ts`): a keyboard's kanji for grammar nouns, すぎ, ほしい, helper verbs after て and keigo verbs (致し, 頂き, 仰る), and the ている contraction. Resolver (`lib/words.ts`): contractions (ちゃ, なきゃ, ちゃう, とく), たり, すぎる, stem compounds, そう, やすい/にくい, がる. `registerOf` gives lines ending in かも, かな, かしら, らしい, みたい the casual register.
   - 205 expansion words moved into the lessons (`MOVED_TO_LESSONS`); 135 new kanji. Test changes: the More words floor and order checks, the search-split ratio (a third), the word-lessons ceiling (40 KB), the vitest timeout (20 s); no new tests beyond the engine's golden rows.
 
+- **JLPT Phase 2, unit 十七 `n3-degree` (2026-12-22):** 12 lessons, 24 topics; checkpoint 56c28dd. (Units 十四–十六: under Next above.)
+  - Written by Opus in October. The first review's findings file was lost with its session, so a fresh Sonnet reviewer read the unit again (8 errors, 18 should-fix, 9 polish); the orchestrating session applied them.
+  - Four examples for each of the six adverbs, for いくら and for number + ほど; たとえ + い-adjective shown; the では and ばっかり forms accepted; a "Fix it" line that was good Japanese (歩きしかない) replaced; まったく no longer said to need a negative.
+  - One cloze rule: a word that says the same (全然, 絶対に, ほとんど, しかないです) is accepted; another pattern that fits the English (が for さえ〜ば, ほうが for 早いほど) excludes the card. It's in the writer spec.
+  - Not applied: treating every ほど/より card alike (思ったより and 前より do fit their English, 去年より doesn't), 聴く as a typed spelling, 眠れなくなるほど and 歩けなくなるくらい (the resolver lacks く + なる from a potential's negative).
+  - Checked: 1,021 tests, typecheck, lint, build, check-words (23 known findings), stroke counts of all kanji against KANJIDIC2, two lessons at 375 px. Next.js went to 16.5.3 on the same day (f1d6599; `npm audit` 0).
+- **JLPT Phase 2, unit 十八 `n3-states` (2026-12-22):** 7 lessons, 13 topics: っぽい, がち/気味, まま, and stem + かける, 切る/切れない/上げる, 直す, 合う.
+  - Written by one Opus writer; one Sonnet review (1 error, 11 should-fix, 7 polish), all applied by the orchestrating session.
+  - `lib/words.ts` resolves the new stem compounds, っぽい, がち and 気味 by their endings at lookup, so the index doesn't grow; `lib/lookup.ts` names them, and a compound with its own entry (取り上げる) keeps it. House spellings and keyboard folds: STYLE §5.
+  - 直す is N4: Bunpro lists it in kana (なおす, N4), JLPT Sensei at N3. The plan had it as missing from Bunpro. まま is N3 (Sensei N4).
+  - Little or no cloze practice for verb stem + っぽい, ないまま and most of 切れない (another pattern fits the gap); their quizzes cover them.
+  - Checked: 1,028 tests, typecheck, lint, build, check-words (the 23 known findings), three lessons at 375 px. 2,080 cloze cards.
+
 ### Decisions
 - 2026-10-27: the owner asked to push JLPT Phase 1 to main. main held GitHub pull request #2's merge commit (e37c33f, tree equal to 1df6d1d), so main got a merge commit (eec9d9b, tree equal to `features` at 3cb01c2) and `features` was fast-forwarded to it. Nothing force-pushed.
 - Owner, 2026-10-22 (JLPT Phase 1): a checkpoint commit per finished unit, pushed to `features` (not one per phase); reviews and fixers on Sonnet, one review per unit, Haiku only for mechanical passes (supersedes Q7 for later phases).

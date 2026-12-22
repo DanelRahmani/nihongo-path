@@ -2,7 +2,7 @@
 
 A brief for a fresh session. Read this file, then `CLAUDE.md` (Progress: Next, the JLPT Phase 1 entry under Built, Decisions, Waiting on the owner), `AGENTS.md`, `content/STYLE.md` (all of it; §6 before touching `lib/romaji.ts` or `lib/markup.ts`), `docs/PLAN-jlpt-phase1.md` (the owner's rules, which still apply) and `docs/jlpt-writer-spec.md` (the spec every lesson writer follows). Stop at the end of the phase and report; Phase 3 (N2) starts only when the owner says so.
 
-**Status (2026-12-22):** units 十四–十七 are done (41 lessons). Next: 十八 `n3-states` (7 lessons), then 十九 `n3-attitude` (14), as planned in `docs/jlpt-phase2-inventory.md`. For a native speaker, from 十七: あまり暑くて beside あまりに暑くて; もし…ても where the card wants たとえ; 全然 where the card wants なかなか; こちらこそ followed by 本当に助かりました.
+**Status (2026-12-22):** units 十四–十八 are done (48 lessons). Next: 十九 `n3-attitude` (14 lessons), the last one, as planned in `docs/jlpt-phase2-inventory.md`. For a native speaker, from 十七: あまり暑くて beside あまりに暑くて; もし…ても where the card wants たとえ; 全然 where the card wants なかなか; こちらこそ followed by 本当に助かりました. From 十八: 日を決め直そう; 分からないところを聞き合おう (or 質問し合おう, 教え合おう); 食べかけパン as the ✗.
 
 ## The owner's goal and rules
 
@@ -62,5 +62,5 @@ In the order the owner approves, each unit as above, ending in its checkpoint co
 - Checks: `npm test`, `npm run typecheck`, `npm run lint`, `npm run build` (on Windows its font trim deletes every font: a known bug in BACKLOG.md; use `npx next build` for a local preview).
 - The full accessibility sweep `npm run a11y` once (Phase 1 skipped it): it needs a build with fonts, so run it where the font trim works, or fix that bug first with the owner's yes.
 - Browser at 375 px, light and dark: a lesson from each new unit, `/grammar` filtered to N3, the trainer for any new form, the placement check reaching an N3 band, the cloze and polite ↔ casual drills showing a new line. No horizontal scroll, a clean console.
-- **Commit** the last unit and the wiring as `JLPT Phase 2: N3 grammar`, push `features`, and update CLAUDE.md (a Built entry, Numbers, How it was checked, Decisions, Waiting on the owner) in that commit.
+- **Commit** the last unit and the wiring as `JLPT Phase 2: N3 grammar`, push `features`, and update `docs/HISTORY.md` (a Built entry, Numbers, How it was checked, Decisions) and CLAUDE.md (Next, Waiting on the owner) in that commit.
 - **Report to the owner**: what was added, counts per unit and per drill, every `needsReview` left, disputed levels, points added beyond the starting shape or skipped (each with its reason), anything put in `BACKLOG.md`. Then stop: don't start Phase 3, and don't push `main`.

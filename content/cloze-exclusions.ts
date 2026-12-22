@@ -679,6 +679,136 @@ export const CLOZE_EXCLUSIONS: Record<string, string> = {
   "n3-degree/ba-hodo#1t5huqy": "ほう が also fits (人が多いほうが楽しい).",
   // [人|ひと] が [多|おお]い ＿＿ [楽|たの]しい よ。 (ほど)
   "n3-degree/ba-hodo#f24acm": "ほう が also fits (人が多いほうが楽しい).",
+  // [兄|あに] は もう [大人|おとな] な のに、 よく [子供|こども]＿＿ こと を [言|い]います。 (っぽい)
+  "n3-states/ppoi#zvu8w": "みたい(な) also fits: like a child.",
+  // [兄|あに] は もう [大人|おとな] な のに、 よく [子供|こども]＿＿ こと を [言|い]う。 (っぽい)
+  "n3-states/ppoi#1jr8hm1": "みたい(な) also fits: like a child.",
+  // かわいい けど、 ちょっと [子供|こども]＿＿ かな。 (っぽい)
+  "n3-states/ppoi#11d0tjh": "みたい(な) also fits: like a child.",
+  // [娘|むすめ] は [最近|さいきん]、 [大人|おとな]＿＿ なりました。 (っぽく)
+  "n3-states/ppoi#qk5qpb": "らしく(て) also fits: grown-up.",
+  // [娘|むすめ] は [最近|さいきん]、 [大人|おとな]＿＿ なった。 (っぽく)
+  "n3-states/ppoi#wocix3": "らしく(て) also fits: grown-up.",
+  // うん、 [大人|おとな]＿＿、 いい と [思|おも]う。 (っぽくて)
+  "n3-states/ppoi#19r7yix": "らしく(て) also fits: grown-up.",
+  // この かばん、 [安|やす]＿＿ [見|み]えない？ (っぽく)
+  "n3-states/ppoi#1mnurj1": "く also fits: look cheap.",
+  // この かばん、 [安|やす]＿＿ [見|み]えません か？ (っぽく)
+  "n3-states/ppoi#mq3w8k": "く also fits: look cheap.",
+  // [年|とし] を [取|と]る と、 [忘|わす]れ＿＿ なる。 (っぽく)
+  "n3-states/ppoi#1yd2iba": "やすい also fits: do it easily.",
+  // [年|とし] を [取|と]る と、 [忘|わす]れ＿＿ なります。 (っぽく)
+  "n3-states/ppoi#1j2xfmw": "やすい also fits: do it easily.",
+  // [最近|さいきん] [忘|わす]れ＿＿ から、 すぐ メモ する よう に して います。 (っぽい)
+  "n3-states/ppoi#1wqj34b": "やすい also fits: do it easily.",
+  // [最近|さいきん] [忘|わす]れ＿＿ から、 すぐ メモ する よう に して いる。 (っぽい)
+  "n3-states/ppoi#l2viw7": "やすい also fits: do it easily.",
+  // [父|ちち] は [怒|おこ]り＿＿ けど、 [本当|ほんとう] は [優|やさ]しい [人|ひと] です。 (っぽい)
+  "n3-states/ppoi#l62gtm": "やすい also fits: do it easily.",
+  // [父|ちち] は [怒|おこ]り＿＿ けど、 [本当|ほんとう] は [優|やさ]しい [人|ひと] だ よ。 (っぽい)
+  "n3-states/ppoi#1swdkh2": "やすい also fits: do it easily.",
+  // [弟|おとうと] は [飽|あ]き＿＿、 [何|なに] を [始|はじ]めて も すぐ やめて しまう。 (っぽくて)
+  "n3-states/ppoi#1ruupdd": "やすい also fits: do it easily.",
+  // [弟|おとうと] は [飽|あ]き＿＿、 [何|なに] を [始|はじ]めて も すぐ やめて しまいます。 (っぽくて)
+  "n3-states/ppoi#ymf8q0": "やすい also fits: do it easily.",
+  // [冬|ふゆ] は [運動不足|うんどうぶそく] に なり＿＿ です。 (がち)
+  "n3-states/gachi-gimi#lh1wg3": "やすい です also fits: easily, tend to.",
+  // [一人|ひとり] で [住|す]んで いる と、 [野菜|やさい] が [足|た]りなく なり＿＿ です。 (がち)
+  "n3-states/gachi-gimi#vv41mv": "やすい です also fits: easily, tend to.",
+  // [雪|ゆき] の [日|ひ] は、 バス が [遅|おく]れ＿＿ です。 (がち)
+  "n3-states/gachi-gimi#1f7nfa9": "やすい です also fits: easily, tend to.",
+  // [忙|いそが]しい と、 [無理|むり] を し＿＿ です から ね。 [今日|きょう] は [早|はや]く [帰|かえ]って ください。 (がち)
+  "n3-states/gachi-gimi#71maxs": "やすい です also fits: easily, tend to.",
+  // [今日|きょう] は ちょっと [風邪|かぜ]＿＿ です。 ([気味|ぎみ])
+  "n3-states/gachi-gimi#1xfoouc": "っぽい です also fits: feel like a cold.",
+  // [最近|さいきん]、 [少|すこ]し [太|ふと]り＿＿ です。 ([気味|ぎみ])
+  "n3-states/gachi-gimi#7k411k": "すぎ also fits: a little overweight.",
+  // [最近|さいきん]、 [少|すこ]し [太|ふと]り＿＿ だ。 ([気味|ぎみ])
+  "n3-states/gachi-gimi#1i06dvo": "すぎ also fits: a little overweight.",
+  // [友達|ともだち] に [本|ほん] を [借|か]りた ＿＿、 まだ [返|かえ]して いない。 (まま)
+  "n3-states/mama#12uj95c": "けど also fits: borrowed it, but haven't given it back.",
+  // [友達|ともだち] に [本|ほん] を [借|か]りた ＿＿、 まだ [返|かえ]して いません。 (まま)
+  "n3-states/mama#y97sxm": "けど also fits: borrowed it, but haven't given it back.",
+  // [彼|かれ] は [何|なに] も [言|い]わない ＿＿、 [部屋|へや] を [出|で]た。 (まま)
+  "n3-states/mama#19dy0cs": "で also fits: ないで, without doing.",
+  // [彼|かれ] は [何|なに] も [言|い]わない ＿＿、 [部屋|へや] を [出|で]ました。 (まま)
+  "n3-states/mama#1d246vr": "で also fits: ないで, without doing.",
+  // お[互|たが]い に [名前|なまえ] も [聞|き]かない ＿＿、 [別|わか]れました。 (まま)
+  "n3-states/mama#h4jgmh": "で also fits: ないで, without doing.",
+  // お[互|たが]い に [名前|なまえ] も [聞|き]かない ＿＿、 [別|わか]れた。 (まま)
+  "n3-states/mama#1rxzxda": "で also fits: ないで, without doing.",
+  // [答|こた]え が [分|わ]からない ＿＿、 [試験|しけん] が [終|お]わって しまいました。 (まま)
+  "n3-states/mama#13w6dri": "うちに also fits: while still not.",
+  // [答|こた]え が [分|わ]からない ＿＿、 [試験|しけん] が [終|お]わって しまった。 (まま)
+  "n3-states/mama#33ptj8": "うちに also fits: while still not.",
+  // [宿題|しゅくだい] が [終|お]わらない ＿＿、 [朝|あさ] に なった。 (まま)
+  "n3-states/mama#1owxt1x": "うちに also fits: while still not.",
+  // [宿題|しゅくだい] が [終|お]わらない ＿＿、 [朝|あさ] に なりました。 (まま)
+  "n3-states/mama#bn01ot": "うちに also fits: while still not.",
+  // テレビ を ＿＿ [晩|ばん]ご[飯|はん] を [食|た]べた。 (つけた まま)
+  "n3-states/mama#r7io4x": "つけて also fits: with the TV on.",
+  // [彼女|かのじょ] は [何|なに]か [言|い]い＿＿、 やめた。 (かけて)
+  "n3-states/stem-kakeru#115kpmj": "そうに なる also fits: nearly do.",
+  // [彼女|かのじょ] は [何|なに]か [言|い]い＿＿、 やめました。 (かけて)
+  "n3-states/stem-kakeru#5d1tx8": "そうに なる also fits: nearly do.",
+  // [大事|だいじ] な [約束|やくそく] を [忘|わす]れ＿＿ いました。 (かけて)
+  "n3-states/stem-kakeru#3h6cyz": "そうに なる also fits: nearly do.",
+  // [大事|だいじ] な [約束|やくそく] を [忘|わす]れ＿＿ いた。 (かけて)
+  "n3-states/stem-kakeru#umoyz4": "そうに なる also fits: nearly do.",
+  // [眠|ねむ]り＿＿ とき、 [電話|でんわ] が [鳴|な]った。 (かけた)
+  "n3-states/stem-kakeru#jiwnt4": "そうに なる also fits: nearly do.",
+  // [眠|ねむ]り＿＿ とき、 [電話|でんわ] が [鳴|な]りました。 (かけた)
+  "n3-states/stem-kakeru#aiu3f0": "そうに なる also fits: nearly do.",
+  // [子供|こども] の とき、 [川|かわ] で [死|し]に＿＿ こと が あります。 (かけた)
+  "n3-states/stem-kakeru#1nv6dr6": "そうに なる also fits: nearly do.",
+  // [子供|こども] の とき、 [川|かわ] で [死|し]に＿＿ こと が ある。 (かけた)
+  "n3-states/stem-kakeru#zh6lnw": "そうに なる also fits: nearly do.",
+  // [長|なが]い [小説|しょうせつ] を [二日|ふつか] で [読|よ]み＿＿。 ([切|き]った)
+  "n3-states/stem-kiru#298sek": "終わる also fits: finish doing.",
+  // [長|なが]い [小説|しょうせつ] を [二日|ふつか] で [読|よ]み＿＿。 ([切|き]りました)
+  "n3-states/stem-kiru#ns1nmc": "終わる also fits: finish doing.",
+  // [三日|みっか] かかって、 レポート を [書|か]き＿＿。 ([上|あ]げました)
+  "n3-states/stem-kiru#a54tdv": "終わる also fits: finish doing.",
+  // [三日|みっか] かかって、 レポート を [書|か]き＿＿。 ([上|あ]げた)
+  "n3-states/stem-kiru#o4r26q": "終わる also fits: finish doing.",
+  // [祖母|そぼ] は この セーター を [一週間|いっしゅうかん] で [編|あ]み＿＿。 ([上|あ]げた)
+  "n3-states/stem-kiru#ddnxyr": "終わる also fits: finish doing.",
+  // [祖母|そぼ] は この セーター を [一週間|いっしゅうかん] で [編|あ]み＿＿。 ([上|あ]げました)
+  "n3-states/stem-kiru#1aug4fy": "終わる also fits: finish doing.",
+  // [兄|あに] は [一晩|ひとばん] で この [絵|え] を [描|か]き＿＿。 ([上|あ]げた)
+  "n3-states/stem-kiru#1v4x3t4": "終わる also fits: finish doing.",
+  // [兄|あに] は [一晩|ひとばん] で この [絵|え] を [描|か]き＿＿。 ([上|あ]げました)
+  "n3-states/stem-kiru#u4bxo1": "終わる also fits: finish doing.",
+  // こんな に たくさん、 [一人|ひとり] で は [食|た]べ＿＿ よ。 ([切|き]れない)
+  "n3-states/stem-kiru#1fbou7k": "the plain potential also fits: can't.",
+  // こんな に たくさん、 [一人|ひとり] で は [食|た]べ＿＿ よ。 ([切|き]れません)
+  "n3-states/stem-kiru#um3hw4": "the plain potential also fits: can't.",
+  // [山|やま] の [上|うえ] で は、 [星|ほし] が [数|かぞ]え＿＿ ほど [見|み]えました。 ([切|き]れない)
+  "n3-states/stem-kiru#tz80ir": "the plain potential also fits: can't.",
+  // [山|やま] の [上|うえ] で は、 [星|ほし] が [数|かぞ]え＿＿ ほど [見|み]えた。 ([切|き]れない)
+  "n3-states/stem-kiru#i31apk": "the plain potential also fits: can't.",
+  // [漢字|かんじ] は [多|おお]くて、 [一年|いちねん] で は [覚|おぼ]え＿＿ と [思|おも]います。 ([切|き]れない)
+  "n3-states/stem-kiru#1tdlwli": "the plain potential also fits: can't.",
+  // [漢字|かんじ] は [多|おお]くて、 [一年|いちねん] で は [覚|おぼ]え＿＿ と [思|おも]う。 ([切|き]れない)
+  "n3-states/stem-kiru#1usirz": "the plain potential also fits: can't.",
+  // おなか が すいて いた から。 でも、 [食|た]べ＿＿ かも。 ([切|き]れない)
+  "n3-states/stem-kiru#1ia0b04": "the plain potential also fits: can't.",
+  // [答|こた]え が [違|ちが]います。 もう [一度|いちど] [計算|けいさん] し＿＿ ください。 ([直|なお]して)
+  "n3-states/stem-naosu#1htvmrk": "the plain て form also fits: もう一度 already says again.",
+  // [答|こた]え が [違|ちが]う よ。 もう [一度|いちど] [計算|けいさん] し＿＿。 ([直|なお]して)
+  "n3-states/stem-naosu#1wcvsdx": "the plain て form also fits: もう一度 already says again.",
+  // もう [一度|いちど] [考|かんが]え＿＿ もらえません か？ ([直|なお]して)
+  "n3-states/stem-naosu#17iocfa": "the plain て form also fits: もう一度 already says again.",
+  // もう [一度|いちど] [考|かんが]え＿＿ もらえない？ ([直|なお]して)
+  "n3-states/stem-naosu#k4y2rr": "the plain て form also fits: もう一度 already says again.",
+  // [隣|となり] に [座|すわ]った [人|ひと] と、 お[互|たが]い に [名前|なまえ] を [教|おし]え＿＿。 ([合|あ]った)
+  "n3-states/stem-au#e18waf": "the plain past also fits: お互いに already says each other.",
+  // [隣|となり] に [座|すわ]った [人|ひと] と、 お[互|たが]い に [名前|なまえ] を [教|おし]え＿＿。 ([合|あ]いました)
+  "n3-states/stem-au#ep5wtt": "the plain past also fits: お互いに already says each other.",
+  // [失敗|しっぱい] して も、 [最初|さいしょ] から やり＿＿ いい よ。 ([直|なお]せば)
+  "n3-states/stem-naosu#caf87z": "てもいい also fits: you may start over (やり直してもいい).",
+  // [失敗|しっぱい] して も、 [最初|さいしょ] から やり＿＿ いい です よ。 ([直|なお]せば)
+  "n3-states/stem-naosu#11qpvgt": "てもいい also fits: you may start over (やり直してもいい).",
 };
 
 /**
@@ -1628,4 +1758,42 @@ export const CLOZE_ALSO: Record<string, string[]> = {
   "n3-degree/hodo#tt2yhj": ["くらい","ぐらい"],
   // [来月|らいげつ]、 [一週間|いっしゅうかん] ＿＿ [休|やす]む。 (ほど)
   "n3-degree/hodo#1hity4j": ["くらい","ぐらい"],
+  // [昨日|きのう] は [電気|でんき] を つけた ＿＿ [寝|ね]て しまいました。 (まま)
+  "n3-states/mama#x44w9u": ["まま で"],
+  // [昨日|きのう] は [電気|でんき] を つけた ＿＿ [寝|ね]て しまった。 (まま)
+  "n3-states/mama#1mfgiv4": ["まま で"],
+  // [時間|じかん] が なくて、 [立|た]った ＿＿ [昼|ひる]ご[飯|はん] を [食|た]べた。 (まま)
+  "n3-states/mama#158a09q": ["まま で"],
+  // [時間|じかん] が なくて、 [立|た]った ＿＿ [昼|ひる]ご[飯|はん] を [食|た]べました。 (まま)
+  "n3-states/mama#8vf0d5": ["まま で"],
+  // [祖母|そぼ] は テレビ の [前|まえ] で、 [座|すわ]った ＿＿ [眠|ねむ]って います。 (まま)
+  "n3-states/mama#4bvvcu": ["まま で"],
+  // [祖母|そぼ] は テレビ の [前|まえ] で、 [座|すわ]った ＿＿ [眠|ねむ]って いる。 (まま)
+  "n3-states/mama#1f24uk8": ["まま で"],
+  // この [魚|さかな] は [生|なま] の ＿＿ [食|た]べられます。 (まま)
+  "n3-states/mama#1dkfrmv": ["まま で"],
+  // この [魚|さかな] は [生|なま] の ＿＿ [食|た]べられる よ。 (まま)
+  "n3-states/mama#76l2pv": ["まま で"],
+  // あ、 [窓|まど] を [開|あ]けた ＿＿ [出|で]て きちゃった！ (まま)
+  "n3-states/mama#1o2vpjo": ["まま で"],
+  // [片付|かたづ]けなくて いい です よ。 ＿＿ で [大丈夫|だいじょうぶ] です。 (その まま)
+  "n3-states/mama#urp2v2": ["この まま"],
+  // [片付|かたづ]けなくて いい よ。 ＿＿ で [大丈夫|だいじょうぶ]。 (その まま)
+  "n3-states/mama#qw372s": ["この まま"],
+  // うん。 ＿＿ だ と、 [部屋|へや] が ぬれちゃう よ。 (その まま)
+  "n3-states/mama#1piihvd": ["この まま"],
+  // よく [分|わ]からなかった ので、 [説明|せつめい] を [読|よ]み＿＿。 ([直|なお]しました)
+  "n3-states/stem-naosu#j7gt": ["[返|かえ]しました"],
+  // よく [分|わ]からなかった から、 [説明|せつめい] を [読|よ]み＿＿。 ([直|なお]した)
+  "n3-states/stem-naosu#1y3mc6h": ["[返|かえ]した"],
+  // [電話|でんわ] に [出|で]られなかった ので、 すぐ かけ＿＿。 ([直|なお]した)
+  "n3-states/stem-naosu#qhxz1": ["[返|かえ]した"],
+  // [電話|でんわ] に [出|で]られなかった ので、 すぐ かけ＿＿。 ([直|なお]しました)
+  "n3-states/stem-naosu#h38dww": ["[返|かえ]しました"],
+  // [引|ひ]っ[越|こ]し の [後|あと]、 みんな [疲|つか]れ＿＿ いました。 ([切|き]って)
+  "n3-states/stem-kiru#psdg9a": ["[果|は]てて"],
+  // [引|ひ]っ[越|こ]し の [後|あと]、 みんな [疲|つか]れ＿＿ いた。 ([切|き]って)
+  "n3-states/stem-kiru#najrx9": ["[果|は]てて"],
+  // [二人|ふたり] は [手紙|てがみ] を ＿＿。 ([送|おく]りました)
+  "n3-states/stem-au#8bkewl": ["[出|だ]しました"],
 };

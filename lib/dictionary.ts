@@ -79,9 +79,9 @@ const ROW_KANA: Record<KanaRow, string> = {
 };
 for (const row of KANA_ROWS) for (const c of ROW_KANA[row]) ROW_OF[c] = row;
 
-/** The kana row a reading starts in, in hiragana or katakana: ごはん and コーヒー are both in the か row. */
+/** The kana row a reading starts in, in hiragana or katakana: ごはん and コーヒー are both in the か row (っぽい in は). */
 export function kanaRow(reading: string): KanaRow | null {
-  return ROW_OF[toHiragana(reading.trim().charAt(0))] ?? null;
+  return ROW_OF[toHiragana(reading.trim().replace(/^っ/, "").charAt(0))] ?? null;
 }
 
 /**

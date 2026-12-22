@@ -26,6 +26,7 @@ export const PICKS: Record<string, string[]> = {
   "n3-time": ["uchi-ni#1", "ippou-da#2"],
   "n3-relations": ["ni-taishite#2", "n-datte#0"],
   "n3-degree": ["sae#2", "ba-hodo#0"],
+  "n3-states": ["gachi-gimi#0", "mama#0"],
 };
 
 /** The JLPT level most of a unit's lessons carry, or undefined when none is tagged. */

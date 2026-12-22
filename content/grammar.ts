@@ -2926,6 +2926,155 @@ export const GRAMMAR: GrammarGroup[] = [
       },
     ],
   },
+  {
+    slug: "n3-states",
+    title: "Tendencies, states and compound verbs",
+    topics: [
+      {
+        slug: "ppoi",
+        pattern: "Noun + っぽい · Colour, い-adjective (without い) + っぽい",
+        meaning: "-ish, -like: has that feel or look, often as a criticism.",
+        lesson: "n3-states/ppoi",
+        jlpt: jlpt("N3"),
+        examples: [
+          { jp: "[白|しろ]{っぽい} [車|くるま] が [家|いえ] の [前|まえ] に [止|と]まって いる。", en: "There's a whitish car parked in front of the house.", register: "Casual" },
+          { jp: "[今朝|けさ] から [熱|ねつ]{っぽい} ので、 [今日|きょう] は [早|はや]く [帰|かえ]ります。", en: "I've felt feverish since this morning, so I'm going home early today.", register: "Polite" },
+        ],
+      },
+      {
+        slug: "ppoi-stem",
+        pattern: "Verb stem + っぽい",
+        meaning: "Does it too easily: someone's nature ([忘|わす]れっぽい, forgetful).",
+        lesson: "n3-states/ppoi",
+        jlpt: jlpt("N3"),
+        examples: [
+          { jp: "[年|とし] を [取|と]る と、 [忘|わす]れ{っぽく} なる。", en: "You get forgetful as you get older.", register: "Casual" },
+          { jp: "[父|ちち] は [怒|おこ]り{っぽい} けど、 [本当|ほんとう] は [優|やさ]しい [人|ひと] です。", en: "My dad has a short temper, but underneath he's a kind man.", register: "Polite" },
+        ],
+      },
+      {
+        slug: "gachi",
+        pattern: "Verb stem + がち · Noun + がち",
+        meaning: "Tend to, often: usually something unwelcome.",
+        lesson: "n3-states/gachi-gimi",
+        jlpt: jlpt("N3"),
+        examples: [
+          { jp: "[雪|ゆき] の [日|ひ] は、 バス が [遅|おく]れ{がち} です。", en: "On snowy days the buses tend to run late.", register: "Polite" },
+          { jp: "[子供|こども] の とき、 [私|わたし] は [病気|びょうき]{がち} だった。", en: "I was often ill as a child.", register: "Casual" },
+        ],
+      },
+      {
+        slug: "gimi",
+        pattern: "Verb stem + [気味|ぎみ] · Noun + [気味|ぎみ]",
+        meaning: "A touch of, slightly: how it is at the moment.",
+        lesson: "n3-states/gachi-gimi",
+        jlpt: jlpt("N3"),
+        examples: [
+          { jp: "[今日|きょう] は ちょっと [風邪|かぜ]{[気味|ぎみ]} です。", en: "I've got a bit of a cold today.", register: "Polite" },
+          { jp: "[最近|さいきん] [疲|つか]れ{[気味|ぎみ]} だ から、 [週末|しゅうまつ] は ゆっくり [休|やす]みたい。", en: "I've been a bit run-down lately, so I want to take it easy this weekend.", register: "Casual" },
+        ],
+      },
+      {
+        slug: "mama",
+        pattern: "Verb た form + まま · Verb ない form + まま",
+        meaning: "With a state left unchanged while something else happens; still not done.",
+        lesson: "n3-states/mama",
+        jlpt: jlpt("N3", "JLPT Sensei lists まま at N4."),
+        examples: [
+          { jp: "[昨日|きのう] は [電気|でんき] を つけた {まま} [寝|ね]て しまいました。", en: "I fell asleep with the light on last night.", register: "Polite" },
+          { jp: "[彼|かれ] は [何|なに] も [言|い]わない {まま}、 [部屋|へや] を [出|で]た。", en: "He left the room, still without having said a word.", register: "Casual" },
+        ],
+      },
+      {
+        slug: "mama-noun",
+        pattern: "Noun + のまま · い-adjective + まま · な-adjective + なまま · そのまま · このまま",
+        meaning: "Just as it is, unchanged.",
+        lesson: "n3-states/mama",
+        jlpt: jlpt("N3", "JLPT Sensei lists まま at N4."),
+        examples: [
+          { jp: "この [町|まち] は [昔|むかし] の {まま} です。", en: "This town is just as it was in the old days.", register: "Polite" },
+          { jp: "[野菜|やさい] の [値段|ねだん] は [高|たか]い {まま} だ。", en: "The price of vegetables is as high as ever.", register: "Casual" },
+        ],
+      },
+      {
+        slug: "kake",
+        pattern: "Verb stem + かけ (かけの + noun)",
+        meaning: "Half done: begun and left part-way.",
+        lesson: "n3-states/stem-kakeru",
+        jlpt: jlpt("N3"),
+        examples: [
+          { jp: "[机|つくえ] の [上|うえ] に [飲|の]み{かけ} の コーヒー が あります。", en: "There's a half-drunk coffee on the desk.", register: "Polite" },
+          { jp: "[書|か]き{かけ} の メール を [消|け]して しまった。", en: "I've gone and deleted an email I was half-way through writing.", register: "Casual" },
+        ],
+      },
+      {
+        slug: "kakeru",
+        pattern: "Verb stem + かける",
+        meaning: "Start to and stop, or very nearly happen.",
+        lesson: "n3-states/stem-kakeru",
+        jlpt: jlpt("N3"),
+        examples: [
+          { jp: "[彼女|かのじょ] は [何|なに]か [言|い]い{かけて}、 やめた。", en: "She was on the point of saying something, then stopped.", register: "Casual" },
+          { jp: "[大事|だいじ] な [約束|やくそく] を [忘|わす]れ{かけて} いました。", en: "I'd very nearly forgotten something important I'd promised to do.", register: "Polite" },
+        ],
+      },
+      {
+        slug: "kiru",
+        pattern: "Verb stem + [切|き]る",
+        meaning: "Right to the end; completely.",
+        lesson: "n3-states/stem-kiru",
+        jlpt: jlpt("N3"),
+        examples: [
+          { jp: "[長|なが]い [小説|しょうせつ] を [二日|ふつか] で [読|よ]み{[切|き]った}。", en: "I read a long novel from cover to cover in two days.", register: "Casual" },
+          { jp: "[初|はじ]めて の マラソン で、 [最後|さいご] まで [走|はし]り{[切|き]りました}。", en: "It was my first marathon, and I ran every last step of it.", register: "Polite" },
+        ],
+      },
+      {
+        slug: "kirenai",
+        pattern: "Verb stem + [切|き]れない",
+        meaning: "Can't do all of it: too much or too many.",
+        lesson: "n3-states/stem-kiru",
+        jlpt: jlpt("N3"),
+        examples: [
+          { jp: "こんな に たくさん、 [一人|ひとり] で は [食|た]べ{[切|き]れない} よ。", en: "There's far too much here for me to finish on my own.", register: "Casual" },
+          { jp: "[夏休|なつやす]み が [待|ま]ち{[切|き]れません}。", en: "I can hardly wait for the summer holidays.", register: "Polite" },
+        ],
+      },
+      {
+        slug: "ageru-finish",
+        pattern: "Verb stem + [上|あ]げる",
+        meaning: "Finish a piece of work, with something to show for it.",
+        lesson: "n3-states/stem-kiru",
+        jlpt: jlpt("N3"),
+        examples: [
+          { jp: "[三日|みっか] かかって、 レポート を [書|か]き{[上|あ]げました}。", en: "It took me three days, but I got the report written.", register: "Polite" },
+          { jp: "[祖母|そぼ] は この セーター を [一週間|いっしゅうかん] で [編|あ]み{[上|あ]げた}。", en: "Grandma knitted this jumper, start to finish, in a week.", register: "Casual" },
+        ],
+      },
+      {
+        slug: "naosu",
+        pattern: "Verb stem + [直|なお]す",
+        meaning: "Do over again, because the first time wasn't right.",
+        lesson: "n3-states/stem-naosu",
+        jlpt: jlpt("N4", "JLPT Sensei lists 直す at N3."),
+        examples: [
+          { jp: "[字|じ] を [間違|まちが]えた ので、 [書|か]き{[直|なお]しました}。", en: "I got a character wrong, so I wrote it out again.", register: "Polite" },
+          { jp: "[写真|しゃしん] が [暗|くら]かった から、 [撮|と]り{[直|なお]した}。", en: "The photo came out dark, so I took it again.", register: "Casual" },
+        ],
+      },
+      {
+        slug: "au",
+        pattern: "Verb stem + [合|あ]う · Person + と + verb stem + [合|あ]う",
+        meaning: "Each other: it goes both ways.",
+        lesson: "n3-states/stem-au",
+        jlpt: jlpt("N3"),
+        examples: [
+          { jp: "[困|こま]った とき は、 [助|たす]け{[合|あ]いましょう}。", en: "When one of us is in trouble, let's help each other out.", register: "Polite" },
+          { jp: "[姉|あね] と [私|わたし] は、 [毎日|まいにち] [写真|しゃしん] を [送|おく]り{[合|あ]って} いる。", en: "My sister and I send each other photos every day.", register: "Casual" },
+        ],
+      },
+    ],
+  },
 ];
 
 export const GRAMMAR_TOPICS: GrammarTopic[] = GRAMMAR.flatMap((g) => g.topics);

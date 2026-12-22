@@ -111,7 +111,7 @@ export const BATCH_07: Word[] = [
   x("1535700", "[目立|めだ]つ", "verb", "to stand out, to be noticeable", "everyday", "godan"),
   x("1208840", "かつ", "conjunction", "and also, moreover (written)", "language"),
   x("1378650", "[生|しょう]じる", "verb", "to arise, to occur; to produce (formal)", "everyday", "ichidan"),
-  x("1287420", "[黒|くろ]い", "i-adj", "black; dark", "everyday"),
+  // moved to the lessons (n3-states/ppoi): 1287420 [黒|くろ]い
   x("1220900", "[機器|きき]", "noun", "device, equipment", "home"),
   x("1046950", "グリーン", "noun", "green", "everyday"),
   x("1050850", "コミック", "noun", "comic book, comics", "hobbies"),
@@ -119,7 +119,7 @@ export const BATCH_07: Word[] = [
   x("1085920", "トラブル", "noun", "trouble, problem", "everyday"),
   x("1200930", "[改正|かいせい]", "noun", "revision, amendment (する: to revise)", "everyday"),
   x("1219060", "[基礎|きそ]", "noun", "basis, foundation", "school-work"),
-  x("1241880", "[緊張|きんちょう]", "noun", "tension, nervousness (する: to be nervous, to tense up)", "feelings"),
+  // moved to the lessons (n3-states/gachi-gimi): 1241880 [緊張|きんちょう]
   x("1250310", "[形式|けいしき]", "noun", "form, format; formality", "everyday"),
   // skipped: 1252050 [計|けい] (prefix-like single kanji (plan; meter, total))
   x("1253130", "[芸能|げいのう]", "noun", "entertainment, show business", "hobbies"),
@@ -197,7 +197,7 @@ export const BATCH_07: Word[] = [
   x("1532410", "[明確|めいかく]", "na-adj", "clear, definite", "everyday"),
   x("1549340", "[嵐|あらし]", "noun", "storm", "nature"),
   // skipped: 2083370 [英|えい] (prefix-like single kanji (Britain, English); not a free word)
-  x("1404740", "[足|た]りる", "verb", "to be enough, to suffice", "everyday", "ichidan"),
+  // moved to the lessons (n3-states/gachi-gimi): 1404740 [足|た]りる
   x("1535300", "[目印|めじるし]", "noun", "landmark, marker", "travel"),
   x("1302070", "まいる", "verb", "to go, to come (humble); to give up, to be beaten", "everyday", "godan"),
   x("1129240", "ママ", "noun", "mum, mummy (child's word)", "people"),

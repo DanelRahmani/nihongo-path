@@ -17,6 +17,7 @@
 時間 | じかん | (label: no romaji)
 関係 | かんけい | (label: no romaji)
 程度 | ていど | (label: no romaji)
+様子 | ようす | (label: no romaji)
 
 ## kinds
 基本 | きほん | (label: no romaji)
@@ -5753,6 +5754,314 @@
 どんなに急いでも | どんなに いそいで も | donnani isoide mo
 いくら待っても | いくら まって も | ikura matte mo
 たとえ高くても、買います。 | たとえ たかくて も、 かいます。 | tatoe takakute mo, kaimasu.
+
+## n3-states/ppoi
+っぽい | っぽい | (label: no romaji)
+子供っぽい | こどもっぽい | kodomoppoi
+白っぽい | しろっぽい | shiroppoi
+忘れっぽい | わすれっぽい | wasureppoi
+兄はもう大人なのに、よく子供っぽいことを言います。 | あに は もう おとな な のに、 よく こどもっぽい こと を いいます。 | ani wa mou otona na noni, yoku kodomoppoi koto o iimasu.
+兄はもう大人なのに、よく子供っぽいことを言う。 | あに は もう おとな な のに、 よく こどもっぽい こと を いう。 | ani wa mou otona na noni, yoku kodomoppoi koto o iu.
+娘は最近、大人っぽくなりました。 | むすめ は さいきん、 おとなっぽく なりました。 | musume wa saikin, otonappoku narimashita.
+娘は最近、大人っぽくなった。 | むすめ は さいきん、 おとなっぽく なった。 | musume wa saikin, otonappoku natta.
+白っぽい車が家の前に止まっている。 | しろっぽい くるま が いえ の まえ に とまって いる。 | shiroppoi kuruma ga ie no mae ni tomatte iru.
+白っぽい車が家の前に止まっています。 | しろっぽい くるま が いえ の まえ に とまって います。 | shiroppoi kuruma ga ie no mae ni tomatte imasu.
+このかばん、安っぽく見えない？ | この かばん、 やすっぽく みえない？ | kono kaban, yasuppoku mienai?
+このかばん、安っぽく見えませんか？ | この かばん、 やすっぽく みえません か？ | kono kaban, yasuppoku miemasen ka?
+今朝から熱っぽいので、今日は早く帰ります。 | けさ から ねつっぽい ので、 きょう は はやく かえります。 | kesa kara netsuppoi node, kyou wa hayaku kaerimasu.
+今朝から熱っぽいから、今日は早く帰る。 | けさ から ねつっぽい から、 きょう は はやく かえる。 | kesa kara netsuppoi kara, kyou wa hayaku kaeru.
+年を取ると、忘れっぽくなる。 | とし を とる と、 わすれっぽく なる。 | toshi o toru to, wasureppoku naru.
+年を取ると、忘れっぽくなります。 | とし を とる と、 わすれっぽく なります。 | toshi o toru to, wasureppoku narimasu.
+最近忘れっぽいから、すぐメモするようにしています。 | さいきん わすれっぽい から、 すぐ メモ する よう に して います。 | saikin wasureppoi kara, sugu memo suru you ni shite imasu.
+最近忘れっぽいから、すぐメモするようにしている。 | さいきん わすれっぽい から、 すぐ メモ する よう に して いる。 | saikin wasureppoi kara, sugu memo suru you ni shite iru.
+父は怒りっぽいけど、本当は優しい人です。 | ちち は おこりっぽい けど、 ほんとう は やさしい ひと です。 | chichi wa okorippoi kedo, hontou wa yasashii hito desu.
+父は怒りっぽいけど、本当は優しい人だよ。 | ちち は おこりっぽい けど、 ほんとう は やさしい ひと だ よ。 | chichi wa okorippoi kedo, hontou wa yasashii hito da yo.
+弟は飽きっぽくて、何を始めてもすぐやめてしまう。 | おとうと は あきっぽくて、 なに を はじめて も すぐ やめて しまう。 | otouto wa akippokute, nani o hajimete mo sugu yamete shimau.
+弟は飽きっぽくて、何を始めてもすぐやめてしまいます。 | おとうと は あきっぽくて、 なに を はじめて も すぐ やめて しまいます。 | otouto wa akippokute, nani o hajimete mo sugu yamete shimaimasu.
+っぽい | っぽい | ppoi
+子供っぽい | こどもっぽい | kodomoppoi
+らしい | らしい | rashii
+子供らしい | こどもらしい | kodomorashii
+みたい | みたい | mitai
+子供みたい | こども みたい | kodomo mitai
+子供っぽい絵ですね。 | こどもっぽい え です ね。 | kodomoppoi e desu ne.
+子供らしい絵ですね。 | こどもらしい え です ね。 | kodomorashii e desu ne.
+この服、どう？ | この ふく、 どう？ | kono fuku, dou?
+かわいいけど、ちょっと子供っぽいかな。 | かわいい けど、 ちょっと こどもっぽい かな。 | kawaii kedo, chotto kodomoppoi kana.
+じゃあ、この黒いのは？ | じゃあ、 この くろい の は？ | jaa, kono kuroi no wa?
+うん、大人っぽくて、いいと思う。 | うん、 おとなっぽくて、 いい と おもう。 | un, otonappokute, ii to omou.
+水っぽい | みずっぽい | mizuppoi
+怒りっぽく | おこりっぽく | okorippoku
+青っぽい | あおっぽい | aoppoi
+子供らしい | こどもらしい | kodomorashii
+彼は飽きっぽいです。 | かれ は あきっぽい です。 | kare wa akippoi desu.
+彼は飽きっぽい人です。 | かれ は あきっぽい ひと です。 | kare wa akippoi hito desu.
+
+## n3-states/gachi-gimi
+がち・気味 | がち・ぎみ | (label: no romaji)
+忘れがち | わすれがち | wasuregachi
+疲れ気味 | つかれぎみ | tsukaregimi
+病気がち | びょうきがち | byoukigachi
+寝不足気味 | ねぶそくぎみ | nebusokugimi
+忘れがちです | わすれがち です | wasuregachi desu
+疲れ気味です | つかれぎみ です | tsukaregimi desu
+忘れがちなこと | わすれがち な こと | wasuregachi na koto
+疲れ気味の人 | つかれぎみ の ひと | tsukaregimi no hito
+冬は運動不足になりがちです。 | ふゆ は うんどうぶそく に なりがち です。 | fuyu wa undoubusoku ni narigachi desu.
+冬は運動不足になりがちだ。 | ふゆ は うんどうぶそく に なりがち だ。 | fuyu wa undoubusoku ni narigachi da.
+一人で住んでいると、野菜が足りなくなりがちだ。 | ひとり で すんで いる と、 やさい が たりなく なりがち だ。 | hitori de sunde iru to, yasai ga tarinaku narigachi da.
+一人で住んでいると、野菜が足りなくなりがちです。 | ひとり で すんで いる と、 やさい が たりなく なりがち です。 | hitori de sunde iru to, yasai ga tarinaku narigachi desu.
+雪の日は、バスが遅れがちです。 | ゆき の ひ は、 バス が おくれがち です。 | yuki no hi wa, basu ga okuregachi desu.
+雪の日は、バスが遅れがちだよ。 | ゆき の ひ は、 バス が おくれがち だ よ。 | yuki no hi wa, basu ga okuregachi da yo.
+子供のとき、私は病気がちだった。 | こども の とき、 わたし は びょうきがち だった。 | kodomo no toki, watashi wa byoukigachi datta.
+子供のとき、私は病気がちでした。 | こども の とき、 わたし は びょうきがち でした。 | kodomo no toki, watashi wa byoukigachi deshita.
+これは初心者がしがちなミスです。 | これ は しょしんしゃ が しがち な ミス です。 | kore wa shoshinsha ga shigachi na misu desu.
+これは初心者がしがちなミスだ。 | これ は しょしんしゃ が しがち な ミス だ。 | kore wa shoshinsha ga shigachi na misu da.
+今日はちょっと風邪気味です。 | きょう は ちょっと かぜぎみ です。 | kyou wa chotto kazegimi desu.
+今日はちょっと風邪気味だ。 | きょう は ちょっと かぜぎみ だ。 | kyou wa chotto kazegimi da.
+最近疲れ気味だから、週末はゆっくり休みたい。 | さいきん つかれぎみ だ から、 しゅうまつ は ゆっくり やすみたい。 | saikin tsukaregimi da kara, shuumatsu wa yukkuri yasumitai.
+最近疲れ気味なので、週末はゆっくり休みたいです。 | さいきん つかれぎみ な ので、 しゅうまつ は ゆっくり やすみたい です。 | saikin tsukaregimi na node, shuumatsu wa yukkuri yasumitai desu.
+最近、少し太り気味です。 | さいきん、 すこし ふとりぎみ です。 | saikin, sukoshi futorigimi desu.
+最近、少し太り気味だ。 | さいきん、 すこし ふとりぎみ だ。 | saikin, sukoshi futorigimi da.
+仕事は予定より少し遅れ気味です。 | しごと は よてい より すこし おくれぎみ です。 | shigoto wa yotei yori sukoshi okuregimi desu.
+仕事は予定より少し遅れ気味だ。 | しごと は よてい より すこし おくれぎみ だ。 | shigoto wa yotei yori sukoshi okuregimi da.
+みんなの前で話したとき、ちょっと緊張気味だった。 | みんな の まえ で はなした とき、 ちょっと きんちょうぎみ だった。 | minna no mae de hanashita toki, chotto kinchougimi datta.
+みんなの前で話したとき、ちょっと緊張気味でした。 | みんな の まえ で はなした とき、 ちょっと きんちょうぎみ でした。 | minna no mae de hanashita toki, chotto kinchougimi deshita.
+がち | がち | gachi
+忘れがちなこと | わすれがち な こと | wasuregachi na koto
+気味 | ぎみ | gimi
+疲れ気味 | つかれぎみ | tsukaregimi
+っぽい | っぽい | ppoi
+忘れっぽい人 | わすれっぽい ひと | wasureppoi hito
+このバスは遅れがちです。 | この バス は おくれがち です。 | kono basu wa okuregachi desu.
+このバスは遅れ気味です。 | この バス は おくれぎみ です。 | kono basu wa okuregimi desu.
+佐藤さん、眠そうですね。 | さとうさん、 ねむそう です ね。 | satou-san, nemusou desu ne.
+ええ、今週は寝不足気味なんです。 | ええ、 こんしゅう は ねぶそくぎみ なん です。 | ee, konshuu wa nebusokugimi nan desu.
+忙しいと、無理をしがちですからね。今日は早く帰ってください。 | いそがしい と、 むり を しがち です から ね。 きょう は はやく かえって ください。 | isogashii to, muri o shigachi desu kara ne. kyou wa hayaku kaette kudasai.
+休みがちです | やすみがち です | yasumigachi desu
+休みがちになっています | やすみがち に なって います | yasumigachi ni natte imasu
+上がり気味です | あがりぎみ です | agarigimi desu
+上がり気味になっています | あがりぎみ に なって います | agarigimi ni natte imasu
+遅れ気味 | おくれぎみ | okuregimi
+間違えがちな | まちがえがち な | machigaegachi na
+間違えがちの | まちがえがち の | machigaegachi no
+夏は冷たい物を飲みすぎがちです。 | なつ は つめたい もの を のみすぎがち です。 | natsu wa tsumetai mono o nomisugigachi desu.
+
+## n3-states/mama
+まま | まま | (label: no romaji)
+電気をつけたまま | でんき を つけた まま | denki o tsuketa mama
+何も言わないまま | なに も いわない まま | nani mo iwanai mama
+昔のまま | むかし の まま | mukashi no mama
+高いまま | たかい まま | takai mama
+元気なまま | げんき な まま | genki na mama
+この,その | この, その | kono, sono
+そのまま | その まま | sono mama
+昨日は電気をつけたまま寝てしまいました。 | きのう は でんき を つけた まま ねて しまいました。 | kinou wa denki o tsuketa mama nete shimaimashita.
+昨日は電気をつけたまま寝てしまった。 | きのう は でんき を つけた まま ねて しまった。 | kinou wa denki o tsuketa mama nete shimatta.
+時間がなくて、立ったまま昼ご飯を食べた。 | じかん が なくて、 たった まま ひるごはん を たべた。 | jikan ga nakute, tatta mama hirugohan o tabeta.
+時間がなくて、立ったまま昼ご飯を食べました。 | じかん が なくて、 たった まま ひるごはん を たべました。 | jikan ga nakute, tatta mama hirugohan o tabemashita.
+祖母はテレビの前で、座ったまま眠っています。 | そぼ は テレビ の まえ で、 すわった まま ねむって います。 | sobo wa terebi no mae de, suwatta mama nemutte imasu.
+祖母はテレビの前で、座ったまま眠っている。 | そぼ は テレビ の まえ で、 すわった まま ねむって いる。 | sobo wa terebi no mae de, suwatta mama nemutte iru.
+友達に本を借りたまま、まだ返していない。 | ともだち に ほん を かりた まま、 まだ かえして いない。 | tomodachi ni hon o karita mama, mada kaeshite inai.
+友達に本を借りたまま、まだ返していません。 | ともだち に ほん を かりた まま、 まだ かえして いません。 | tomodachi ni hon o karita mama, mada kaeshite imasen.
+彼は何も言わないまま、部屋を出た。 | かれ は なに も いわない まま、 へや を でた。 | kare wa nani mo iwanai mama, heya o deta.
+彼は何も言わないまま、部屋を出ました。 | かれ は なに も いわない まま、 へや を でました。 | kare wa nani mo iwanai mama, heya o demashita.
+答えが分からないまま、試験が終わってしまいました。 | こたえ が わからない まま、 しけん が おわって しまいました。 | kotae ga wakaranai mama, shiken ga owatte shimaimashita.
+答えが分からないまま、試験が終わってしまった。 | こたえ が わからない まま、 しけん が おわって しまった。 | kotae ga wakaranai mama, shiken ga owatte shimatta.
+お互いに名前も聞かないまま、別れました。 | おたがい に なまえ も きかない まま、 わかれました。 | otagai ni namae mo kikanai mama, wakaremashita.
+お互いに名前も聞かないまま、別れた。 | おたがい に なまえ も きかない まま、 わかれた。 | otagai ni namae mo kikanai mama, wakareta.
+宿題が終わらないまま、朝になった。 | しゅくだい が おわらない まま、 あさ に なった。 | shukudai ga owaranai mama, asa ni natta.
+宿題が終わらないまま、朝になりました。 | しゅくだい が おわらない まま、 あさ に なりました。 | shukudai ga owaranai mama, asa ni narimashita.
+この町は昔のままです。 | この まち は むかし の まま です。 | kono machi wa mukashi no mama desu.
+この町は昔のままだ。 | この まち は むかし の まま だ。 | kono machi wa mukashi no mama da.
+この魚は生のまま食べられます。 | この さかな は なま の まま たべられます。 | kono sakana wa nama no mama taberaremasu.
+この魚は生のまま食べられるよ。 | この さかな は なま の まま たべられる よ。 | kono sakana wa nama no mama taberareru yo.
+片付けなくていいですよ。そのままで大丈夫です。 | かたづけなくて いい です よ。 その まま で だいじょうぶ です。 | katazukenakute ii desu yo. sono mama de daijoubu desu.
+片付けなくていいよ。そのままで大丈夫。 | かたづけなくて いい よ。 その まま で だいじょうぶ。 | katazukenakute ii yo. sono mama de daijoubu.
+このまま行くと、右に駅があります。 | この まま いく と、 みぎ に えき が あります。 | kono mama iku to, migi ni eki ga arimasu.
+このまま行くと、右に駅があるよ。 | この まま いく と、 みぎ に えき が ある よ。 | kono mama iku to, migi ni eki ga aru yo.
+野菜の値段は高いままだ。 | やさい の ねだん は たかい まま だ。 | yasai no nedan wa takai mama da.
+野菜の値段は高いままです。 | やさい の ねだん は たかい まま です。 | yasai no nedan wa takai mama desu.
+祖母は今も元気なままです。 | そぼ は いま も げんき な まま です。 | sobo wa ima mo genki na mama desu.
+祖母は今も元気なままだ。 | そぼ は いま も げんき な まま だ。 | sobo wa ima mo genki na mama da.
+テレビを見ながら晩ご飯を食べた。 | テレビ を み ながら ばんごはん を たべた。 | terebi o mi nagara bangohan o tabeta.
+テレビをつけたまま晩ご飯を食べた。 | テレビ を つけた まま ばんごはん を たべた。 | terebi o tsuketa mama bangohan o tabeta.
+何も聞かないで帰った。 | なに も きかないで かえった。 | nani mo kikanaide kaetta.
+何も聞かないまま帰った。 | なに も きかない まま かえった。 | nani mo kikanai mama kaetta.
+あ、窓を開けたまま出てきちゃった！ | あ、 まど を あけた まま でて きちゃった！ | a, mado o aketa mama dete kichatta!
+え、もうすぐ雨が降るよ。 | え、 もう すぐ あめ が ふる よ。 | e, mou sugu ame ga furu yo.
+帰ったほうがいいかな。 | かえった ほう が いい かな。 | kaetta hou ga ii kana.
+うん。そのままだと、部屋がぬれちゃうよ。 | うん。 その まま だ と、 へや が ぬれちゃう よ。 | un. sono mama da to, heya ga nurechau yo.
+着たまま | きた まま | kita mama
+着たままで | きた まま で | kita mama de
+会わないまま | あわない まま | awanai mama
+会わないままで | あわない まま で | awanai mama de
+会えないまま | あえない まま | aenai mama
+会えないままで | あえない まま で | aenai mama de
+去年のままです | きょねん の まま です | kyonen no mama desu
+そのまま | その まま | sono mama
+そのままで | その まま で | sono mama de
+父はドアを開けたまま出かけた。 | ちち は ドア を あけた まま でかけた。 | chichi wa doa o aketa mama dekaketa.
+父はドアを開けたままで出かけた。 | ちち は ドア を あけた まま で でかけた。 | chichi wa doa o aketa mama de dekaketa.
+
+## n3-states/stem-kakeru
+〜かける | 〜かける | (label: no romaji)
+食べかけのパン | たべかけ の パン | tabekake no pan
+まだ読みかけだ | まだ よみかけ だ | mada yomikake da
+言いかける | いいかける | iikakeru
+机の上に飲みかけのコーヒーがあります。 | つくえ の うえ に のみかけ の コーヒー が あります。 | tsukue no ue ni nomikake no koohii ga arimasu.
+机の上に飲みかけのコーヒーがある。 | つくえ の うえ に のみかけ の コーヒー が ある。 | tsukue no ue ni nomikake no koohii ga aru.
+この小説はまだ読みかけです。 | この しょうせつ は まだ よみかけ です。 | kono shousetsu wa mada yomikake desu.
+この小説はまだ読みかけだ。 | この しょうせつ は まだ よみかけ だ。 | kono shousetsu wa mada yomikake da.
+冷蔵庫に食べかけのケーキが入っているよ。 | れいぞうこ に たべかけ の ケーキ が はいって いる よ。 | reizouko ni tabekake no keeki ga haitte iru yo.
+冷蔵庫に食べかけのケーキが入っていますよ。 | れいぞうこ に たべかけ の ケーキ が はいって います よ。 | reizouko ni tabekake no keeki ga haitte imasu yo.
+書きかけのメールを消してしまった。 | かきかけ の メール を けして しまった。 | kakikake no meeru o keshite shimatta.
+書きかけのメールを消してしまいました。 | かきかけ の メール を けして しまいました。 | kakikake no meeru o keshite shimaimashita.
+仕事がやりかけなので、まだ帰れません。 | しごと が やりかけ な ので、 まだ かえれません。 | shigoto ga yarikake na node, mada kaeremasen.
+仕事がやりかけだから、まだ帰れない。 | しごと が やりかけ だ から、 まだ かえれない。 | shigoto ga yarikake da kara, mada kaerenai.
+彼女は何か言いかけて、やめた。 | かのじょ は なにか いいかけて、 やめた。 | kanojo wa nanika iikakete, yameta.
+彼女は何か言いかけて、やめました。 | かのじょ は なにか いいかけて、 やめました。 | kanojo wa nanika iikakete, yamemashita.
+大事な約束を忘れかけていました。 | だいじ な やくそく を わすれかけて いました。 | daiji na yakusoku o wasurekakete imashita.
+大事な約束を忘れかけていた。 | だいじ な やくそく を わすれかけて いた。 | daiji na yakusoku o wasurekakete ita.
+眠りかけたとき、電話が鳴った。 | ねむりかけた とき、 でんわ が なった。 | nemurikaketa toki, denwa ga natta.
+眠りかけたとき、電話が鳴りました。 | ねむりかけた とき、 でんわ が なりました。 | nemurikaketa toki, denwa ga narimashita.
+子供のとき、川で死にかけたことがあります。 | こども の とき、 かわ で しにかけた こと が あります。 | kodomo no toki, kawa de shinikaketa koto ga arimasu.
+子供のとき、川で死にかけたことがある。 | こども の とき、 かわ で しにかけた こと が ある。 | kodomo no toki, kawa de shinikaketa koto ga aru.
+雨がやみかけているから、もう少し待とう。 | あめ が やみかけて いる から、 もう すこし まとう。 | ame ga yamikakete iru kara, mou sukoshi matou.
+雨がやみかけているから、もう少し待ちましょう。 | あめ が やみかけて いる から、 もう すこし まちましょう。 | ame ga yamikakete iru kara, mou sukoshi machimashou.
+これは読み終わった雑誌です。 | これ は よみおわった ざっし です。 | kore wa yomiowatta zasshi desu.
+これは読みかけの雑誌です。 | これ は よみかけ の ざっし です。 | kore wa yomikake no zasshi desu.
+この飲みかけのジュース、誰の？ | この のみかけ の ジュース、 だれ の？ | kono nomikake no juusu, dare no?
+あ、それ、私の。捨てないで。 | あ、 それ、 わたし の。 すてないで。 | a, sore, watashi no. sutenaide.
+じゃあ、この作りかけのお弁当は？ | じゃあ、 この つくりかけ の おべんとう は？ | jaa, kono tsukurikake no obentou wa?
+それも私。途中で電話が来たんだ。 | それ も わたし。 とちゅう で でんわ が きた ん だ。 | sore mo watashi. tochuu de denwa ga kita n da.
+編みかけの | あみかけ の | amikake no
+立ちかけて | たちかけて | tachikakete
+やりかけです | やりかけ です | yarikake desu
+消えかけて | きえかけて | kiekakete
+やりかけの仕事をそこに置かないでください。 | やりかけ の しごと を そこ に おかないで ください。 | yarikake no shigoto o soko ni okanaide kudasai.
+
+## n3-states/stem-kiru
+〜切る・〜上げる | 〜きる・〜あげる | (label: no romaji)
+切る | きる | kiru
+使い切る | つかいきる | tsukaikiru
+切れない | きれない | kirenai
+食べ切れない | たべきれない | tabekirenai
+上げる | あげる | ageru
+書き上げる | かきあげる | kakiageru
+長い小説を二日で読み切った。 | ながい しょうせつ を ふつか で よみきった。 | nagai shousetsu o futsuka de yomikitta.
+長い小説を二日で読み切りました。 | ながい しょうせつ を ふつか で よみきりました。 | nagai shousetsu o futsuka de yomikirimashita.
+初めてのマラソンで、最後まで走り切りました。 | はじめて の マラソン で、 さいご まで はしりきりました。 | hajimete no marason de, saigo made hashirikirimashita.
+初めてのマラソンで、最後まで走り切った。 | はじめて の マラソン で、 さいご まで はしりきった。 | hajimete no marason de, saigo made hashirikitta.
+アルバイトのお金をもう使い切ってしまった。 | アルバイト の おかね を もう つかいきって しまった。 | arubaito no okane o mou tsukaikitte shimatta.
+アルバイトのお金をもう使い切ってしまいました。 | アルバイト の おかね を もう つかいきって しまいました。 | arubaito no okane o mou tsukaikitte shimaimashita.
+引っ越しの後、みんな疲れ切っていました。 | ひっこし の あと、 みんな つかれきって いました。 | hikkoshi no ato, minna tsukarekitte imashita.
+引っ越しの後、みんな疲れ切っていた。 | ひっこし の あと、 みんな つかれきって いた。 | hikkoshi no ato, minna tsukarekitte ita.
+こんなにたくさん、一人では食べ切れないよ。 | こんな に たくさん、 ひとり で は たべきれない よ。 | konna ni takusan, hitori de wa tabekirenai yo.
+こんなにたくさん、一人では食べ切れませんよ。 | こんな に たくさん、 ひとり で は たべきれません よ。 | konna ni takusan, hitori de wa tabekiremasen yo.
+山の上では、星が数え切れないほど見えました。 | やま の うえ で は、 ほし が かぞえきれない ほど みえました。 | yama no ue de wa, hoshi ga kazoekirenai hodo miemashita.
+山の上では、星が数え切れないほど見えた。 | やま の うえ で は、 ほし が かぞえきれない ほど みえた。 | yama no ue de wa, hoshi ga kazoekirenai hodo mieta.
+夏休みが待ち切れません。 | なつやすみ が まちきれません。 | natsuyasumi ga machikiremasen.
+夏休みが待ち切れない。 | なつやすみ が まちきれない。 | natsuyasumi ga machikirenai.
+漢字は多くて、一年では覚え切れないと思います。 | かんじ は おおくて、 いちねん で は おぼえきれない と おもいます。 | kanji wa ookute, ichinen de wa oboekirenai to omoimasu.
+漢字は多くて、一年では覚え切れないと思う。 | かんじ は おおくて、 いちねん で は おぼえきれない と おもう。 | kanji wa ookute, ichinen de wa oboekirenai to omou.
+三日かかって、レポートを書き上げました。 | みっか かかって、 レポート を かきあげました。 | mikka kakatte, repooto o kakiagemashita.
+三日かかって、レポートを書き上げた。 | みっか かかって、 レポート を かきあげた。 | mikka kakatte, repooto o kakiageta.
+祖母はこのセーターを一週間で編み上げた。 | そぼ は この セーター を いっしゅうかん で あみあげた。 | sobo wa kono seetaa o isshuukan de amiageta.
+祖母はこのセーターを一週間で編み上げました。 | そぼ は この セーター を いっしゅうかん で あみあげました。 | sobo wa kono seetaa o isshuukan de amiagemashita.
+社長はこの会社を一人で作り上げました。 | しゃちょう は この かいしゃ を ひとり で つくりあげました。 | shachou wa kono kaisha o hitori de tsukuriagemashita.
+社長はこの会社を一人で作り上げた。 | しゃちょう は この かいしゃ を ひとり で つくりあげた。 | shachou wa kono kaisha o hitori de tsukuriageta.
+兄は一晩でこの絵を描き上げた。 | あに は ひとばん で この え を かきあげた。 | ani wa hitoban de kono e o kakiageta.
+兄は一晩でこの絵を描き上げました。 | あに は ひとばん で この え を かきあげました。 | ani wa hitoban de kono e o kakiagemashita.
+この肉は食べられません。 | この にく は たべられません。 | kono niku wa taberaremasen.
+この肉は食べ切れません。 | この にく は たべきれません。 | kono niku wa tabekiremasen.
+やっとレポートを書き終わった。 | やっと レポート を かきおわった。 | yatto repooto o kakiowatta.
+やっとレポートを書き上げた。 | やっと レポート を かきあげた。 | yatto repooto o kakiageta.
+え、一人でこんなに注文したの？ | え、 ひとり で こんな に ちゅうもん した の？ | e, hitori de konna ni chuumon shita no?
+おなかがすいていたから。でも、食べ切れないかも。 | おなか が すいて いた から。 でも、 たべきれない かも。 | onaka ga suite ita kara. demo, tabekirenai kamo.
+手伝うよ。二人で食べ切ろう。 | てつだう よ。 ふたり で たべきろう。 | tetsudau yo. futari de tabekirou.
+飲み切りました | のみきりました | nomikirimashita
+持ち切れない | もちきれない | mochikirenai
+作り上げた | つくりあげた | tsukuriageta
+信じ切って | しんじきって | shinjikitte
+多すぎて、今日は読み切れません。 | おおすぎて、 きょう は よみきれません。 | oosugite, kyou wa yomikiremasen.
+多すぎて、今日は読み切れないです。 | おおすぎて、 きょう は よみきれない です。 | oosugite, kyou wa yomikirenai desu.
+
+## n3-states/stem-naosu
+〜直す | 〜なおす | (label: no romaji)
+書き直す | かきなおす | kakinaosu
+計算し直す | けいさん しなおす | keisan shinaosu
+やり直す | やりなおす | yarinaosu
+電話をかける | でんわ を かける | denwa o kakeru
+かけ直す | かけなおす | kakenaosu
+字を間違えたので、書き直しました。 | じ を まちがえた ので、 かきなおしました。 | ji o machigaeta node, kakinaoshimashita.
+字を間違えたから、書き直した。 | じ を まちがえた から、 かきなおした。 | ji o machigaeta kara, kakinaoshita.
+答えが違います。もう一度計算し直してください。 | こたえ が ちがいます。 もう いちど けいさん しなおして ください。 | kotae ga chigaimasu. mou ichido keisan shinaoshite kudasai.
+答えが違うよ。もう一度計算し直して。 | こたえ が ちがう よ。 もう いちど けいさん しなおして。 | kotae ga chigau yo. mou ichido keisan shinaoshite.
+写真が暗かったから、撮り直した。 | しゃしん が くらかった から、 とりなおした。 | shashin ga kurakatta kara, torinaoshita.
+写真が暗かったから、撮り直しました。 | しゃしん が くらかった から、 とりなおしました。 | shashin ga kurakatta kara, torinaoshimashita.
+味が変だったので、スープを作り直しました。 | あじ が へん だった ので、 スープ を つくりなおしました。 | aji ga hen datta node, suupu o tsukurinaoshimashita.
+味が変だったから、スープを作り直した。 | あじ が へん だった から、 スープ を つくりなおした。 | aji ga hen datta kara, suupu o tsukurinaoshita.
+失敗しても、最初からやり直せばいいよ。 | しっぱい して も、 さいしょ から やりなおせば いい よ。 | shippai shite mo, saisho kara yarinaoseba ii yo.
+失敗しても、最初からやり直せばいいですよ。 | しっぱい して も、 さいしょ から やりなおせば いい です よ。 | shippai shite mo, saisho kara yarinaoseba ii desu yo.
+もう一度考え直してもらえませんか？ | もう いちど かんがえなおして もらえません か？ | mou ichido kangaenaoshite moraemasen ka?
+もう一度考え直してもらえない？ | もう いちど かんがえなおして もらえない？ | mou ichido kangaenaoshite moraenai?
+よく分からなかったので、説明を読み直しました。 | よく わからなかった ので、 せつめい を よみなおしました。 | yoku wakaranakatta node, setsumei o yominaoshimashita.
+よく分からなかったから、説明を読み直した。 | よく わからなかった から、 せつめい を よみなおした。 | yoku wakaranakatta kara, setsumei o yominaoshita.
+電話に出られなかったので、すぐかけ直した。 | でんわ に でられなかった ので、 すぐ かけなおした。 | denwa ni derarenakatta node, sugu kakenaoshita.
+電話に出られなかったので、すぐかけ直しました。 | でんわ に でられなかった ので、 すぐ かけなおしました。 | denwa ni derarenakatta node, sugu kakenaoshimashita.
+みんなの都合が悪いから、日を決め直そう。 | みんな の つごう が わるい から、 ひ を きめなおそう。 | minna no tsugou ga warui kara, hi o kimenaosou.
+みんなの都合が悪いから、日を決め直しましょう。 | みんな の つごう が わるい から、 ひ を きめなおしましょう。 | minna no tsugou ga warui kara, hi o kimenaoshimashou.
+名前をもう一度書いてください。 | なまえ を もう いちど かいて ください。 | namae o mou ichido kaite kudasai.
+名前を書き直してください。 | なまえ を かきなおして ください。 | namae o kakinaoshite kudasai.
+すみません、田中は今会議中です。 | すみません、 たなか は いま かいぎちゅう です。 | sumimasen, tanaka wa ima kaigichuu desu.
+そうですか。また後でかけ直します。 | そう です か。 また あと で かけなおします。 | sou desu ka. mata ato de kakenaoshimasu.
+お願いします。 | おねがい します。 | onegai shimasu.
+洗い直した | あらいなおした | arainaoshita
+もう一度洗い直した | もう いちど あらいなおした | mou ichido arainaoshita
+聞き直します | ききなおします | kikinaoshimasu
+もう一度聞き直します | もう いちど ききなおします | mou ichido kikinaoshimasu
+送り直して | おくりなおして | okurinaoshite
+もう一度送り直して | もう いちど おくりなおして | mou ichido okurinaoshite
+やり直せる | やりなおせる | yarinaoseru
+やり直すことができる | やりなおす こと が できる | yarinaosu koto ga dekiru
+このメールを書き直してください。 | この メール を かきなおして ください。 | kono meeru o kakinaoshite kudasai.
+
+## n3-states/stem-au
+〜合う | 〜あう | (label: no romaji)
+助け合う | たすけあう | tasukeau
+友達と助け合う | ともだち と たすけあう | tomodachi to tasukeau
+意見を言い合う | いけん を いいあう | iken o iiau
+困ったときは、助け合いましょう。 | こまった とき は、 たすけあいましょう。 | komatta toki wa, tasukeaimashou.
+困ったときは、助け合おう。 | こまった とき は、 たすけあおう。 | komatta toki wa, tasukeaou.
+姉と私は、毎日写真を送り合っている。 | あね と わたし は、 まいにち しゃしん を おくりあって いる。 | ane to watashi wa, mainichi shashin o okuriatte iru.
+姉と私は、毎日写真を送り合っています。 | あね と わたし は、 まいにち しゃしん を おくりあって います。 | ane to watashi wa, mainichi shashin o okuriatte imasu.
+クラスのみんなで意見を言い合いました。 | クラス の みんな で いけん を いいあいました。 | kurasu no minna de iken o iiaimashita.
+クラスのみんなで意見を言い合った。 | クラス の みんな で いけん を いいあった。 | kurasu no minna de iken o iiatta.
+大変なときこそ、家族で支え合うことが大切です。 | たいへん な とき こそ、 かぞく で ささえあう こと が たいせつ です。 | taihen na toki koso, kazoku de sasaeau koto ga taisetsu desu.
+大変なときこそ、家族で支え合うことが大切だ。 | たいへん な とき こそ、 かぞく で ささえあう こと が たいせつ だ。 | taihen na toki koso, kazoku de sasaeau koto ga taisetsu da.
+友達とノートを貸し合って、試験の準備をした。 | ともだち と ノート を かしあって、 しけん の じゅんび を した。 | tomodachi to nooto o kashiatte, shiken no junbi o shita.
+友達とノートを貸し合って、試験の準備をしました。 | ともだち と ノート を かしあって、 しけん の じゅんび を しました。 | tomodachi to nooto o kashiatte, shiken no junbi o shimashita.
+二人でお金を出し合って、母のプレゼントを買いました。 | ふたり で おかね を だしあって、 はは の プレゼント を かいました。 | futari de okane o dashiatte, haha no purezento o kaimashita.
+二人でお金を出し合って、母のプレゼントを買った。 | ふたり で おかね を だしあって、 はは の プレゼント を かった。 | futari de okane o dashiatte, haha no purezento o katta.
+子供たちがおもちゃを取り合っている。 | こどもたち が おもちゃ を とりあって いる。 | kodomotachi ga omocha o toriatte iru.
+子供たちがおもちゃを取り合っています。 | こどもたち が おもちゃ を とりあって います。 | kodomotachi ga omocha o toriatte imasu.
+朝の電車で、人が押し合っていました。 | あさ の でんしゃ で、 ひと が おしあって いました。 | asa no densha de, hito ga oshiatte imashita.
+朝の電車で、人が押し合っていた。 | あさ の でんしゃ で、 ひと が おしあって いた。 | asa no densha de, hito ga oshiatte ita.
+隣に座った人と、お互いに名前を教え合った。 | となり に すわった ひと と、 おたがい に なまえ を おしえあった。 | tonari ni suwatta hito to, otagai ni namae o oshieatta.
+隣に座った人と、お互いに名前を教え合いました。 | となり に すわった ひと と、 おたがい に なまえ を おしえあいました。 | tonari ni suwatta hito to, otagai ni namae o oshieaimashita.
+二人は手紙を送りました。 | ふたり は てがみ を おくりました。 | futari wa tegami o okurimashita.
+二人は手紙を送り合いました。 | ふたり は てがみ を おくりあいました。 | futari wa tegami o okuriaimashita.
+日本語の勉強、一人だと大変だよ。 | にほんご の べんきょう、 ひとり だ と たいへん だ よ。 | nihongo no benkyou, hitori da to taihen da yo.
+じゃあ、教え合わない？私は英語を習いたい。 | じゃあ、 おしえあわない？ わたし は えいご を ならいたい。 | jaa, oshieawanai? watashi wa eigo o naraitai.
+いいね。分からないところを聞き合おう。 | いい ね。 わからない ところ を ききあおう。 | ii ne. wakaranai tokoro o kikiaou.
+見せ合って | みせあって | miseatte
+と | と | to
+褒め合って | ほめあって | homeatte
+出し合いましょう | だしあいましょう | dashiaimashou
+妹と服を貸し合っています。 | いもうと と ふく を かしあって います。 | imouto to fuku o kashiatte imasu.
+妹と私は服を貸し合っています。 | いもうと と わたし は ふく を かしあって います。 | imouto to watashi wa fuku o kashiatte imasu.
+私は妹と服を貸し合っています。 | わたし は いもうと と ふく を かしあって います。 | watashi wa imouto to fuku o kashiatte imasu.
 
 ## read/shop-sign
 本日休業 | ほんじつ きゅうぎょう | honjitsu kyuugyou

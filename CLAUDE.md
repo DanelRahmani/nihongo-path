@@ -33,8 +33,10 @@ Personal Japanese study app: a static Next.js export, no backend, progress in `l
 - To remove the service worker, set `RETIRE_WORKER` in `lib/service-worker.ts` and deploy; deleting the route isn't enough.
 
 ## Next
-- **JLPT Phase 2 (N3) is under way:** 62 lessons in six units, 十四–十九, approved by the owner. The status line of `docs/PLAN-jlpt-phase2.md` says where to resume (update it at each checkpoint); the lesson plan is in `docs/jlpt-phase2-inventory.md`. Notes on units 十四–十六 are under Next in `docs/HISTORY.md`.
-  - After it, stop and report. Phase 3 (N2, with placement to N2) and Phase 4 (an LLM sentence checker, design first) start only when the owner says so.
+- **JLPT Phase 2 (N3) is finished** (2026-12-22, on `features`, not yet on `main`): 62 lessons in six units, 十四–十九. The lesson plan is in `docs/jlpt-phase2-inventory.md`; notes on each unit are in `docs/HISTORY.md`.
+  - Phase 3 (N2, with placement to N2) and Phase 4 (an LLM sentence checker, design first) start only when the owner says so.
+  - Before the next lessons: the word-to-lesson index is almost at its 64 KB test cap (raised from 60 KB in unit 十九).
+  - Before the next release: merge `main` into `features` (it has one commit `features` lacks, `13c3204`).
   - Levels come from Bunpro, cross-checked with JLPT Sensei (`content/jlpt.ts`).
   - A longer N3 plan drafted on 2026-12-22 by mistake (101 lessons, with points this phase marks optional or skipped) is on the local branch `backup/phase2-duplicate-2026-12-22`: ideas for a later unit.
 - `npm run expand-refresh` reports 17 "part of speech now …" findings on JMdict 3.6.2. They are reviewed corrections (`// pos: was X`); teach the script to accept them. Run it before each new expansion batch.
@@ -53,6 +55,8 @@ Personal Japanese study app: a static Next.js export, no backend, progress in `l
   - 十五: 席は一つおきに or 一席おきに; positive or neutral ばかりだ (仕事は大変になるばかり); 季節の変化につれて.
   - 十六: 疲れるよりむしろ元気になります (`needsReview`); むしろ for かえって in 薬を飲んだけどむしろ悪くなった; a busy Sunday with にしては; 来週の金曜日というと、十日ですね; 安いにしては never heard; 意見に対して反対する; 食べ物についてはどうですか; 友達にとって、料理を作りました as the ✗; narrowed というのは cards where とは also fits.
   - 十七: あまり暑くて beside あまりに暑くて; もし…ても where the card wants たとえ; 全然 where it wants なかなか; こちらこそ followed by 本当に助かりました.
+  - 十八: 日を決め直そう; 分からないところを聞き合おう (or 質問し合おう, 教え合おう); 食べかけパン as the ✗.
+  - 十九: おいしいに違いないよ in a casual chat and 好きじゃないことはない (both `needsReview`); 部屋が広いように見えます beside 広く見えます; ことだ cards where んだ or ほうがいい can also be said; ちょうど accepted for まるで; かまいません cards that test only the ending.
 - I2 keyboard steps not checked on real devices (written from general knowledge; the page says to search settings where names differ):
   - iOS 17–18: Settings → General → Keyboard → Keyboards → Add New Keyboard → Japanese → Romaji/Kana; whether kanji appear as you type by default; whether x/l small kana work on the Romaji layout; the ー key.
   - Gboard: the gear in its toolbar; Languages → Add keyboard → 日本語 → QWERTY or 12 keys; the globe key; x/l small kana.

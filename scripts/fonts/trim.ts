@@ -76,7 +76,7 @@ export function trimFontCss(css: string, used: Set<number>): { css: string; kept
 
 /** The font files to delete: those whose file name nothing named (a kept rule, a page, a script, a preload link). */
 export function unnamedFonts(fonts: string[], named: Set<string>): string[] {
-  const base = (path: string) => path.slice(path.lastIndexOf("/") + 1);
+  const base = (path: string) => path.slice(Math.max(path.lastIndexOf("/"), path.lastIndexOf("\\")) + 1);
   return fonts.filter((f) => !named.has(base(f)));
 }
 

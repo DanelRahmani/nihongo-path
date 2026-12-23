@@ -39,6 +39,8 @@ describe("the font trim (H1)", () => {
   it("deletes only font files nothing names", () => {
     const fonts = ["out/_next/static/media/a.woff2", "out/_next/static/media/b.woff2", "out/_next/static/media/c.woff2"];
     expect(unnamedFonts(fonts, new Set(["a.woff2", "c.woff2"]))).toEqual(["out/_next/static/media/b.woff2"]);
+    // Windows paths too: the build there once deleted every font.
+    expect(unnamedFonts(fonts.map((p) => p.replaceAll("/", "\\")), new Set(["a.woff2", "c.woff2"]))).toEqual(["out\\_next\\static\\media\\b.woff2"]);
   });
 
   it("names the required characters the scan missed", () => {

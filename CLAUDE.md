@@ -7,7 +7,7 @@ Personal Japanese study app: a static Next.js export, no backend, progress in `l
 ## Workflow
 - Work on branch `features`. Push to `main` only when the owner asks: Vercel deploys the live site from it. No other deploys; leave hosting and protection settings alone.
 - Before committing: `npm test`, `npm run typecheck`, `npm run lint`, `npm run build`, and `npm run a11y -- --route …` on the pages touched (needs a build). The full `npm run a11y` runs before `main`; try a sample route first.
-- On Windows, `npm run build`'s font trim deletes every font from `out/` (see `BACKLOG.md`); Vercel builds on Linux and is unaffected.
+- On Windows, `npm run a11y` needs extra steps after the build: see `BACKLOG.md`.
 - JLPT phases: a checkpoint commit per finished unit, pushed to `features`, then a report and a stop at the end of the phase. Keep new tests to an absolute minimum.
 - New lessons: writers on Opus, one at a time, following `docs/jlpt-writer-spec.md`; then one fresh reviewer per unit and a fixer, both on Sonnet; Haiku only for mechanical passes. Writers don't commit, push or edit this file.
 - Installing devDependencies: `npx -y npm@11 i -D …` (npm 10 strips the lockfile's `libc` fields). Playwright stays pinned at 1.56.1.
@@ -34,6 +34,7 @@ Personal Japanese study app: a static Next.js export, no backend, progress in `l
 
 ## Next
 - **JLPT Phase 2 (N3) is finished** (2026-12-22, on `features`, not yet on `main`): 62 lessons in six units, 十四–十九. The lesson plan is in `docs/jlpt-phase2-inventory.md`; notes on each unit are in `docs/HISTORY.md`.
+  - **Resume here:** the full accessibility sweep, not done for the Phase 1 and Phase 2 pages and required before `main`. It was started on 2026-12-23 and stopped before it gave results; the steps for this PC are in `BACKLOG.md`.
   - Phase 3 (N2, with placement to N2) and Phase 4 (an LLM sentence checker, design first) start only when the owner says so.
   - Before the next lessons: the word-to-lesson index is almost at its 64 KB test cap (raised from 60 KB in unit 十九).
   - Before the next release: merge `main` into `features` (it has one commit `features` lacks, `13c3204`).
@@ -48,7 +49,6 @@ Personal Japanese study app: a static Next.js export, no backend, progress in `l
   - No native speaker has read the 74 new lessons; the reviewers were AI. Most worth a native check: the keigo lessons, the conditionals compared, the suffering passive, and quiz answer lists that accept contractions in polite answers (なきゃいけません, 起きたらよかったです).
   - 45 disputed JLPT levels (Bunpro vs JLPT Sensei), listed in `phase1-disputes.txt` in the session notes and on each topic.
   - Keigo has no cloze cards (the plain polite verb fits every gap); it is drilled by its quizzes and the trainer's honorific and humble forms.
-  - On Windows, `npm run build`'s font trim deletes every font (BACKLOG.md); Vercel builds on Linux.
   - Not done: the full accessibility sweep (`npm run a11y`) on the new pages, and an export downloaded in the browser (the export's JLPT fields were checked with a script).
 - JLPT Phase 2, for a native speaker:
   - 十四: whether cause ために with a non-past state is "rather formal"; 約束を忘れるわけがない / 怒るわけがない (はずがない odd with your own will); わけにいかない and わけには いかない です as accepted forms.

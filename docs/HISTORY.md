@@ -428,6 +428,7 @@ Content rules: `content/STYLE.md`. Before changing the reading engine (`lib/roma
   - 直す is N4: Bunpro lists it in kana (なおす, N4), JLPT Sensei at N3. The plan had it as missing from Bunpro. まま is N3 (Sensei N4).
   - Little or no cloze practice for verb stem + っぽい, ないまま and most of 切れない (another pattern fits the gap); their quizzes cover them.
   - Checked: 1,028 tests, typecheck, lint, build, check-words (the 23 known findings), three lessons at 375 px. 2,080 cloze cards.
+- **Font trim on Windows (2026-12-23):** `unnamedFonts` (`scripts/fonts/trim.ts`) now takes the file name after either slash, so `npm run build` on Windows keeps the 381 fonts the site uses instead of deleting all 729. The existing font test covers Windows paths.
 - **JLPT Phase 2, unit 十九 `n3-attitude` (2026-12-22):** 14 lessons, 25 topics: ようとする, ふりをする, に違いない, べき, ものだ, ことだ/ことはない, ずに, させてもらう, ことになっている, ないことはない/とは限らない, まるで, ように見える, くせに, てもかまわない. The last unit of Phase 2 (62 lessons).
   - Two Opus writers, seven lessons each; one Sonnet review of the whole unit (6 errors, 5 should-fix, 8 polish), applied by the orchestrating session except S3: the かまいません cards keep testing the ending, because いい would fit a wider gap.
   - Cards excluded where another pattern fits: べきだった (んだった), ものだ (べきだ), うちでは…ことになっている (している).

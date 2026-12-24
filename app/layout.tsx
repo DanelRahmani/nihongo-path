@@ -26,10 +26,22 @@ const gothic = Zen_Kaku_Gothic_New({
   preload: false,
 });
 
+const DESCRIPTION = "Learn Japanese grammar from the kana up: lessons with clear example pairs, drills and conversation culture.";
+
 export const metadata: Metadata = {
-  title: { default: "Nihongo Path", template: "%s · Nihongo Path" },
-  description: "Learn kana, particles, grammar and conversation culture with clear example pairs.",
+  // Absolute URLs for the Open Graph image and links (app/opengraph-image.png, drawn by `npm run icons`).
+  metadataBase: new URL("https://nihonbunpo.vercel.app"),
+  title: { default: "Nihongo Path · Learn Japanese grammar", template: "%s · Nihongo Path" },
+  description: DESCRIPTION,
   applicationName: "Nihongo Path",
+  openGraph: {
+    type: "website",
+    siteName: "Nihongo Path",
+    title: "Nihongo Path · Learn Japanese grammar",
+    description: DESCRIPTION,
+    locale: "en_GB",
+  },
+  twitter: { card: "summary_large_image" },
   // The name iOS offers for Add to Home Screen (otherwise the page's own title).
   appleWebApp: { title: "Nihongo Path", statusBarStyle: "default" },
 };
@@ -84,7 +96,11 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
               ·{" "}
               <Link href="/credits" className="underline-offset-2 hover:text-accent hover:underline">
                 Credits
-              </Link>
+              </Link>{" "}
+              · by{" "}
+              <a href="https://danelrahmani.com" className="underline-offset-2 hover:text-accent hover:underline">
+                danelrahmani.com
+              </a>
               <span className="mt-1 block">Dictionary and kanji data: JMdict and KANJIDIC2 © EDRDG, wordfreq; CC BY-SA 4.0.</span>
             </span>
             <span className="flex shrink-0 items-center gap-2 whitespace-nowrap">

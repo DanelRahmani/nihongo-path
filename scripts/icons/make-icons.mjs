@@ -34,6 +34,21 @@ try {
     await page.close();
     console.log(`${file} (${size}×${size})`);
   }
+  // The Open Graph card (1200×630): the mark, the 日本語の道 wordmark in Shippori Mincho and the tagline, on paper.
+  const og = await browser.newPage({ viewport: { width: 1200, height: 630 }, deviceScaleFactor: 1 });
+  await og.setContent(
+    `<!doctype html><html><head><meta charset="utf-8">` +
+      `<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@700;800&display=block">` +
+      `</head><body style="margin:0;width:1200px;height:630px;background:#ffffff;display:flex;align-items:center;gap:72px;padding:0 96px;box-sizing:border-box;font-family:'Shippori Mincho',serif;color:#17161a">` +
+      `<div style="flex:none;width:300px;height:300px">${svg.replace("<svg ", '<svg width="100%" height="100%" ')}</div>` +
+      `<div><div lang="ja" style="font-size:112px;font-weight:800;letter-spacing:0.08em;line-height:1.1">日本語の道</div>` +
+      `<div style="margin-top:20px;font-size:44px;font-weight:700">Nihongo Path</div>` +
+      `<div style="margin-top:12px;font-size:32px;color:#5f5a5c;font-family:system-ui,sans-serif">Learn Japanese grammar, one step at a time</div></div>` +
+      `</body></html>`,
+  );
+  await og.evaluate(() => document.fonts.ready);
+  writeFileSync(join(root, "app/opengraph-image.png"), await og.screenshot({ type: "png" }));
+  console.log("app/opengraph-image.png (1200×630)");
 } finally {
   await browser.close();
 }

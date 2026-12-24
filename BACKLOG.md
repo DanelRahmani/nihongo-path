@@ -11,7 +11,7 @@ Things noticed while working on something else, left for later.
   3. `$env:CHROME_PATH = "$env:LOCALAPPDATA\ms-playwright\chromium_headless_shell-1194\chrome-win\headless_shell.exe"` (Lighthouse: the full Chromium doesn't start here).
   4. `npm run a11y`, with no time limit: `/grammar` alone takes over 4½ minutes. It covers 220 pages with 8 browsers and left about 2.8 GB of memory free. In Git Bash, set `MSYS_NO_PATHCONV=1` before using `--route`.
 
-  Done so far: only `/learn/n3-attitude/you-ni-mieru` and `/learn/n3-states/mama` (no findings, Lighthouse 100).
+  A full run takes about 20 minutes; the last one (2026-12-24) had no findings.
 
   ```js
   // Windows only: Next's export nests __next.a/b/__PAGE__.txt where the client asks for __next.a.b.__PAGE__.txt.

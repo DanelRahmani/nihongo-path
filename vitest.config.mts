@@ -8,6 +8,6 @@ export default defineConfig({
   test: {
     include: ["tests/**/*.test.ts"],
     // Tests that build every deck from the whole curriculum take seconds, more under the full run's parallel load.
-    testTimeout: 20_000,
+    testTimeout: 60_000,
   },
 });

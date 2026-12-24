@@ -39,7 +39,7 @@ const EXTRAS: MenuItem[] = [
 ];
 
 const pill = (active: boolean) =>
-  `flex h-9 items-center gap-1.5 rounded-full px-1.5 text-sm whitespace-nowrap transition-colors duration-150 sm:px-2.5 min-[50rem]:px-3.5 ${
+  `flex h-9 items-center gap-1.5 rounded-full px-1.5 text-sm whitespace-nowrap transition-colors duration-150 sm:px-2.5 min-[52rem]:px-3.5 ${
     active ? "bg-accent-soft text-accent" : "text-ink-2 hover:bg-paper-2 hover:text-ink"
   }`;
 
@@ -64,8 +64,8 @@ function NavMenu({ id, jp, label, items, pathname }: { id: string; jp: string; l
         <span lang="ja" className="font-serif text-base">
           {jp}
         </span>
-        <span className="sr-only min-[50rem]:not-sr-only">{label}</span>
-        <span aria-hidden className="hidden text-xs min-[50rem]:inline">
+        <span className="sr-only min-[52rem]:not-sr-only">{label}</span>
+        <span aria-hidden className="hidden text-xs min-[52rem]:inline">
           ▾
         </span>
       </button>
@@ -117,7 +117,7 @@ export function NavLinks() {
             <span lang="ja" className="font-serif text-base">
               {l.jp}
             </span>
-            <span className="sr-only min-[50rem]:not-sr-only">{l.label}</span>
+            <span className="sr-only min-[52rem]:not-sr-only">{l.label}</span>
           </Link>
         );
       })}

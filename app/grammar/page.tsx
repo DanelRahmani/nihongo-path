@@ -7,6 +7,7 @@ import { GRAMMAR, GRAMMAR_TOPICS } from "@/content/grammar";
 import { ALL_LESSONS } from "@/content/units";
 import { ArrowStrip } from "@/components/ui/ArrowStrip";
 import { GrammarLevels } from "@/components/GrammarLevels";
+import { OpenOnHash } from "@/components/OpenOnHash";
 
 export const metadata: Metadata = { title: "Grammar overview" };
 
@@ -26,11 +27,12 @@ export default function GrammarPage() {
         <span lang="ja">文法</span> <span className="text-2xl text-ink-2">Grammar overview</span>
       </h1>
       <p className="mt-4 leading-relaxed text-ink-2">
-        The constructions the particle, grammar and verb lessons teach, on one page: the pattern, what it means, and an example from its lesson. Tap a
-        word for its meaning, or follow the link to the lesson for the full story. JLPT levels follow Bunpro&apos;s lists, checked against JLPT
+        The constructions the particle, grammar and verb lessons teach, on one page: the pattern, what it means, and an example from its lesson. Open
+        a group, then tap a word for its meaning, or follow the link to the lesson for the full story. JLPT levels follow Bunpro&apos;s lists, checked against JLPT
         Sensei&apos;s; there is no official list, and the two differ in places.
       </p>
 
+      <OpenOnHash />
       <GrammarLevels counts={COUNTS}>
       <ArrowStrip as="nav" aria-label="Grammar groups" className="scroll-strip -mx-4 mt-6 flex gap-1.5 overflow-x-auto px-4 py-1.5">
         {GRAMMAR.map((g) => (
@@ -46,11 +48,15 @@ export default function GrammarPage() {
       </ArrowStrip>
 
       {GRAMMAR.map((group) => (
-        <section key={group.slug} id={group.slug} data-levels={levelsOf(group.topics)} aria-labelledby={`${group.slug}-heading`} className="mt-14 scroll-mt-4">
-          <h2 id={`${group.slug}-heading`} className="font-serif text-2xl font-bold">
-            {group.title}
-          </h2>
-          <div className="mt-5 flex flex-col gap-4">
+        <section key={group.slug} id={group.slug} data-levels={levelsOf(group.topics)} aria-labelledby={`${group.slug}-heading`} className="mt-4 scroll-mt-4">
+          {/* Closed at first: open, the page has over 800 Tab stops. */}
+          <details>
+          <summary className="cursor-pointer rounded py-2 font-serif text-2xl font-bold hover:text-accent">
+            <h2 id={`${group.slug}-heading`} className="inline">
+              {group.title}
+            </h2>
+          </summary>
+          <div className="mt-3 mb-10 flex flex-col gap-4">
             {group.topics.map((topic) => {
               const lesson = LESSONS.get(topic.lesson)!;
               return (
@@ -82,6 +88,7 @@ export default function GrammarPage() {
               );
             })}
           </div>
+          </details>
         </section>
       ))}
       </GrammarLevels>

@@ -13,9 +13,9 @@
  * - motion: no running animation or transition longer than 1 ms, after load and after every Tab;
  * - the page answers 200 and logs no console error or uncaught exception.
  * Then the states the walk can't reach: the search dialog with results, the Extras menu, the Display popover, the
- * word card, a drill and a quiz after a miss, a quiz's second try and its call to action when every answer is right, the More words deck switched on, the home page with saved progress, and the dictionary's row radios
+ * word card, a drill and a quiz after a miss, a quiz's second try and its call to action when every answer is right, the More words deck switched on, the home page with saved progress, an open group of the grammar overview, and the dictionary's row radios
  * walked with the arrow keys. Each scenario fails if it doesn't reach its state. A third pass at text size L
- * with furigana and romaji, and one at 768 and 800 px (a tablet; the header's labels show from 800), check
+ * with furigana and romaji, and one at 768 and 832 px (a tablet; the header's labels show from 832), check
  * overflow only. Last, Lighthouse's accessibility audit on representative pages
  * must score 100 (skip it with --no-lighthouse).
  *
@@ -540,6 +540,16 @@ const SCENARIOS = [
     },
   },
   {
+    name: "grammar group open",
+    route: "/grammar#n3-reasons",
+    limit: 60,
+    async setup(page) {
+      await reach(page, "the open group", () => !!document.querySelector("#n3-reasons details[open]"));
+      await page.keyboard.press("Tab"); // Keyboard modality, so programmatic focus shows its ring.
+      await page.locator("#n3-reasons summary").focus();
+    },
+  },
+  {
     name: "dictionary row radios",
     route: "/dictionary",
     limit: 20,
@@ -660,11 +670,11 @@ try {
     );
   }
   if (!only) {
-    // A tablet in portrait: the header shows its English labels from 50rem, so check the widths around it too.
+    // A tablet in portrait: the header shows its English labels from 52rem, so check the widths around it too.
     await pool(
       list.filter((l) => l.expect === 200),
       async (browser, { route }) => {
-        for (const width of [768, 800]) {
+        for (const width of [768, 832]) {
           let context;
           const where = `${route} (${width} px)`;
           try {

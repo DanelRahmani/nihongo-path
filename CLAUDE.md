@@ -33,11 +33,9 @@ Personal Japanese study app: a static Next.js export, no backend, progress in `l
 - To remove the service worker, set `RETIRE_WORKER` in `lib/service-worker.ts` and deploy; deleting the route isn't enough.
 
 ## Next
-- **JLPT Phase 2 (N3) is finished** (2026-12-22, on `features`, not yet on `main`): 62 lessons in six units, 十四–十九. The lesson plan is in `docs/jlpt-phase2-inventory.md`; notes on each unit are in `docs/HISTORY.md`.
-  - **Resume here:** the full accessibility sweep, not done for the Phase 1 and Phase 2 pages and required before `main`. It was started on 2026-12-23 and stopped before it gave results; the steps for this PC are in `BACKLOG.md`.
+- **JLPT Phase 2 (N3) is finished** (2026-12-22, released to `main` 2026-12-24): 62 lessons in six units, 十四–十九. The lesson plan is in `docs/jlpt-phase2-inventory.md`; notes on each unit are in `docs/HISTORY.md`.
   - Phase 3 (N2, with placement to N2) and Phase 4 (an LLM sentence checker, design first) start only when the owner says so.
   - Before the next lessons: the word-to-lesson index is almost at its 64 KB test cap (raised from 60 KB in unit 十九).
-  - Before the next release: merge `main` into `features` (it has one commit `features` lacks, `13c3204`).
   - Levels come from Bunpro, cross-checked with JLPT Sensei (`content/jlpt.ts`).
   - A longer N3 plan drafted on 2026-12-22 by mistake (101 lessons, with points this phase marks optional or skipped) is on the local branch `backup/phase2-duplicate-2026-12-22`: ideas for a later unit.
 - `npm run expand-refresh` reports 17 "part of speech now …" findings on JMdict 3.6.2. They are reviewed corrections (`// pos: was X`); teach the script to accept them. Run it before each new expansion batch.
@@ -49,7 +47,7 @@ Personal Japanese study app: a static Next.js export, no backend, progress in `l
   - No native speaker has read the 74 new lessons; the reviewers were AI. Most worth a native check: the keigo lessons, the conditionals compared, the suffering passive, and quiz answer lists that accept contractions in polite answers (なきゃいけません, 起きたらよかったです).
   - 45 disputed JLPT levels (Bunpro vs JLPT Sensei), listed in `phase1-disputes.txt` in the session notes and on each topic.
   - Keigo has no cloze cards (the plain polite verb fits every gap); it is drilled by its quizzes and the trainer's honorific and humble forms.
-  - Not done: the full accessibility sweep (`npm run a11y`) on the new pages, and an export downloaded in the browser (the export's JLPT fields were checked with a script).
+  - Not done: an export downloaded in the browser (its JLPT fields were checked with a script).
 - JLPT Phase 2, for a native speaker:
   - 十四: whether cause ために with a non-past state is "rather formal"; 約束を忘れるわけがない / 怒るわけがない (はずがない odd with your own will); わけにいかない and わけには いかない です as accepted forms.
   - 十五: 席は一つおきに or 一席おきに; positive or neutral ばかりだ (仕事は大変になるばかり); 季節の変化につれて.

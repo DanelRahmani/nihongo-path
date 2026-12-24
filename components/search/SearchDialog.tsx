@@ -118,7 +118,10 @@ export default function SearchDialog({ request }: { request: number }) {
   const go = (item: SearchItem | undefined) => {
     if (!item) return;
     dialog.current?.close();
-    router.push(item.href);
+    // On the same page, a real hash change, so the page can open the group the topic is in.
+    const [path, hash] = item.href.split("#");
+    if (hash && path === location.pathname) location.hash = hash;
+    else router.push(item.href);
   };
 
   const onKeyDown = (e: React.KeyboardEvent<HTMLInputElement>) => {

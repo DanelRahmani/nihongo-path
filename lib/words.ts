@@ -34,6 +34,9 @@ export const FUNCTION_WORDS = new Set([
   ..."っけ にかけて において における".split(" "),
   // とともに (together with; as …) and いっても in といっても (I say that, but …; いって alone would show [行|い]く).
   ..."とともに いっても".split(" "),
+  // につき (owing to) and にて (at, by) in notices; からといって and だからといって (just because), one word because いって alone would
+  // show [行|い]く.
+  ..."につき にて からといって だからといって".split(" "),
   // あろう (であろう, the written だろう): ある's old volitional, which the engine doesn't build.
   "あろう",
 ]);

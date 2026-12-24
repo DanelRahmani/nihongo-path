@@ -427,6 +427,12 @@ Content rules: `content/STYLE.md`. Before changing the reading engine (`lib/roma
   - `lib/words.ts`: 込む, がたい and っぱなし resolve by ending; っきり joins a た form. New keyboard spellings folded in `lib/quiz.ts` are listed in STYLE §5.
   - Checked: 1,058 tests, typecheck, lint, build; all 16 lessons, the home page, /grammar, /placement, /cloze and /register at 375 px; the accessibility sweep on two lessons, no findings. Word index 36.7 KB.
   - For a native speaker: ですっけ beside でしたっけ (`needsReview`), 何ていうんだっけ, テストあるっけ; だらけな before a noun; 歩き込む never meaning "walk into"; そういえば for ところで where nothing prompts the new subject.
+- **JLPT Phase 3, unit 二十一 `n2-reasons` (2026-12-24):** 11 lessons, 27 topics: からには/以上は/上は, ものだから/もので/もん, ことだから, さすが/だけあって/だけのことはある/だけに, ばかりに/せいか, につき/にて, をきっかけに/を契機に, 結果/末に/あげく, からといって/ことにはならない, かいがある, したがって/要するに/ということは.
+  - One Opus writer (stopped once by the usage limit, resumed from its file); one Sonnet review (8 errors, 9 should-fix, 9 polish), all applied.
+  - No cloze cards for ものだから/もので/もん, ばかりに, につき, にて, したがって, 末に and あげく: から, ので, で, により or 後に fits every gap. The reviewer looked for honest cards and found none; the quizzes cover them.
+  - Levels: もの・もん and ばかりに are N3 (Bunpro); せいか is on JLPT Sensei's N2 list only.
+  - Checked: 1,069 tests, typecheck, lint, build; all 11 lessons at 375 px; the accessibility sweep on two lessons, no findings.
+  - For a native speaker: 本日の営業は九時にて終了いたします; 上は on casual lines (走るしかないよ); 地震を契機に、建物に関する法律が厳しくなった; 急な話だけに; 誰も食べてくれないなら、作ったかいがない; ここに車を止めていいということにはならない.
 - **JLPT Phase 2, unit 十七 `n3-degree` (2026-12-22):** 12 lessons, 24 topics; checkpoint 56c28dd. (Units 十四–十六: under Next above.)
   - Written by Opus in October. The first review's findings file was lost with its session, so a fresh Sonnet reviewer read the unit again (8 errors, 18 should-fix, 9 polish); the orchestrating session applied them.
   - Four examples for each of the six adverbs, for いくら and for number + ほど; たとえ + い-adjective shown; the では and ばっかり forms accepted; a "Fix it" line that was good Japanese (歩きしかない) replaced; まったく no longer said to need a negative.

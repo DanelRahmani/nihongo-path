@@ -1,5 +1,5 @@
 import type { Word } from "@/content/types";
-import { iAdj, naAdj, noun, verb, w } from "@/content/words/make";
+import { iAdj, naAdj, noun, w } from "@/content/words/make";
 
 /**
  * Example words for kanji the lessons use only in prose, names or labels (content/kanji.ts): common words
@@ -58,7 +58,6 @@ export const EXTRA_WORDS: Word[] = [
   noun("[昨年|さくねん]", "last year (formal)", "time"),
   noun("[配達|はいたつ]", "delivery (する: to deliver)", "everyday"),
   noun("[谷|たに]", "valley", "nature"),
-  verb("[生|う]まれる", "ichidan", "to be born", "people"),
   noun("[女|おんな]の[人|ひと]", "woman", "people"),
   noun("[空|そら]", "sky", "nature"),
 ];

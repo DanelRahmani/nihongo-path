@@ -4,7 +4,7 @@ import { x } from "@/content/words/expansion/make";
 /** Expansion batch 02: candidates 251–500. Meanings are ours; forms from JMdict (© EDRDG, CC BY-SA 4.0). */
 export const BATCH_02: Word[] = [
   x("1273820", "[公式|こうしき]", "noun", "official; formula (maths)", "everyday"),
-  x("1333040", "[終了|しゅうりょう]", "noun", "end, finish (する: to end)", "everyday"),
+  // moved to the lessons (n2-reasons/ni-tsuki): 1333040 [終了|しゅうりょう]
   // moved to the lessons (n3-relations/ni-totte): 1412890 [大|おお]きな
   // moved to the lessons (n3-reasons/wake-ni-wa-ikanai): 1413940 [大事|だいじ]
   // moved to the lessons (n3-relations/kawari-ni): 1348910 [少|すく]ない
@@ -16,7 +16,7 @@ export const BATCH_02: Word[] = [
   // skipped: 1129970 マン (マン, a suffix-like "man" (as in -man); not a word on its own)
   x("1135270", "モデル", "noun", "model; fashion model", "people"),
   x("1196030", "[過去|かこ]", "noun", "the past", "time"),
-  x("1220570", "[期待|きたい]", "noun", "expectation, hope (する: to expect)", "feelings"),
+  // moved to the lessons (n2-reasons/dake-atte): 1220570 [期待|きたい]
   x("1275130", "[効果|こうか]", "noun", "effect", "everyday"),
   x("1282100", "[行動|こうどう]", "noun", "action, behaviour (する: to act)", "everyday"),
   x("1375970", "[政治|せいじ]", "noun", "politics", "school-work"),
@@ -193,7 +193,7 @@ export const BATCH_02: Word[] = [
   x("1075900", "タイトル", "noun", "title", "hobbies"),
   x("1172690", "[運営|うんえい]", "noun", "management (する: to run)", "school-work"),
   x("1198960", "[解決|かいけつ]", "noun", "solution (する: to solve)", "everyday"),
-  x("1261190", "[原因|げんいん]", "noun", "cause", "everyday"),
+  // moved to the lessons (n2-reasons/kekka-sue-ageku): 1261190 [原因|げんいん]
   x("1271750", "[交換|こうかん]", "noun", "exchange (する: to exchange)", "shopping"),
   x("1310720", "[死|し]", "noun", "death", "everyday"),
   // moved to the lessons (n3-time/te-hajimete): 1414170 [大人|おとな]
@@ -215,14 +215,14 @@ export const BATCH_02: Word[] = [
   x("1585230", "[例|れい]", "noun", "example", "language"),
   x("1923480", "キャラ", "noun", "character (in a story or game); personality (casual)", "hobbies"),
   // moved to the lessons (n4-seeming/sou-looks): 2008740 そんなに
-  x("1552390", "さすが", "adverb", "as expected; indeed", "language"),
+  // moved to the lessons (n2-reasons/dake-atte): 1552390 さすが
   // skipped: 1211140 [巻|まき] (巻 as a roll or volume is mostly a counter-like word)
   x("1270990", "[語|かた]る", "verb", "to talk about, tell", "language", "godan"),
   // skipped: 1009900 ねた (ねた is slang (a reversal of たね))
   x("1448810", "[当|あ]たる", "verb", "to hit; to correspond to; to be right on target", "everyday", "godan"),
   // moved to the lessons (n3-time/tabi-ni): 1309260 [思|おも]い[出|だ]す
   // skipped: 2083720 っぽい (っぽい is a suffix (-ish))
-  x("1003430", "きっと", "adverb", "surely, certainly", "language"),
+  // moved to the lessons (n2-reasons/koto-dakara): 1003430 きっと
   x("1047300", "グループ", "noun", "group", "people"),
   x("1074600", "セット", "noun", "set", "everyday"),
   x("1223150", "[記憶|きおく]", "noun", "memory (する: to memorize)", "school-work"),

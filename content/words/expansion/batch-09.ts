@@ -247,7 +247,7 @@ export const BATCH_09: Word[] = [
   x("1588840", "[覆|おお]う", "verb", "to cover, to hide", "everyday", "godan"),
   x("1426090", "[仲良|なかよ]く", "adverb", "on good terms, in a friendly way", "people"),
   x("1383160", "[責|せ]める", "verb", "to blame, to criticise; to press", "feelings", "ichidan"),
-  x("1525250", "[末|すえ]", "noun", "end (of a period); after (much effort); the future", "time"),
+  // moved to the lessons (n2-reasons/kekka-sue-ageku): 1525250 [末|すえ]
   // skipped: 1525260 [末|まつ] (homograph; suffix-like 〜末 "end of (a month, year)")
   x("1595080", "どく", "verb", "to step aside, to get out of the way", "everyday", "godan"),
   x("2154810", "さよなら", "interjection", "goodbye, farewell", "greetings"),

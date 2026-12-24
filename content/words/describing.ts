@@ -170,4 +170,10 @@ export const DESCRIBING: Word[] = [
   w("adverb", "[必|かなら]ず", "without fail, for certain", "everyday"),
   naAdj("[重要|じゅうよう]", "important, essential", "everyday"),
   w("adverb", "こんなに", "this much, so (much)", "language"),
+  // Reasons, triggers and results (unit 二十一)
+  naAdj("[真面目|まじめ]", "serious, conscientious", "people"),
+  naAdj("いろいろ", "various, all sorts of", "everyday"),
+  w("adverb", "さすが", "just what you'd expect of; さすがに: even so", "language"),
+  w("adverb", "きっと", "surely, I'm sure", "language"),
+  w("adverb", "さんざん", "no end, thoroughly (of something tiresome)", "language"),
 ];

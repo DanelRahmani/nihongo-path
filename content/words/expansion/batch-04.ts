@@ -68,7 +68,7 @@ export const BATCH_04: Word[] = [
   // moved to the lessons (n3-degree/tatoe-temo): 2136180 [小|ちい]さな
   x("2164610", "[横浜|よこはま]", "noun", "Yokohama", "places"),
   x("1605280", "もともと", "adverb", "originally, from the start", "time"),
-  x("1469870", "[悩|なや]む", "verb", "to worry, to be troubled", "feelings", "godan"),
+  // moved to the lessons (n2-reasons/kekka-sue-ageku): 1469870 [悩|なや]む
   // skipped: 1583630 [付|つ]き (a suffix: "attached to, with")
   // moved to the lessons (n4-giving-voice/kenjougo): 1006780 そちら
   x("1365860", "つらい", "i-adj", "painful, hard to bear", "feelings"),
@@ -124,14 +124,14 @@ export const BATCH_04: Word[] = [
   x("1076010", "タイム", "noun", "time (race time); time out", "hobbies"),
   x("1141500", "リスト", "noun", "list", "everyday"),
   x("1205830", "[確実|かくじつ]", "na-adj", "certain, sure", "everyday"),
-  x("1257890", "[検査|けんさ]", "noun", "inspection, test (する: to inspect)", "everyday"),
+  // moved to the lessons (n2-reasons/kekka-sue-ageku): 1257890 [検査|けんさ]
   x("1294090", "[最新|さいしん]", "noun", "latest, newest", "time"),
   x("1305500", "[仕様|しよう]", "noun", "specification; way of doing", "everyday"),
   x("1355710", "[城|しろ]", "noun", "castle", "places"),
   x("1375290", "[性格|せいかく]", "noun", "personality, character", "people"),
   x("1380760", "[製品|せいひん]", "noun", "product, manufactured goods", "shopping"),
   x("1436320", "[提案|ていあん]", "noun", "proposal, suggestion (する: to propose)", "school-work"),
-  x("1445130", "[努力|どりょく]", "noun", "effort (する: to make an effort)", "school-work"),
+  // moved to the lessons (n2-reasons/kai-ga-aru): 1445130 [努力|どりょく]
   x("1447440", "[東|ひがし]", "noun", "east", "places"),
   x("1452510", "[同時|どうじ]に", "adverb", "at the same time", "time"),
   x("1500700", "[復活|ふっかつ]", "noun", "revival, comeback (する: to revive)", "everyday"),

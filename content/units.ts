@@ -5,6 +5,7 @@ import { n3Degree } from "@/content/lessons/n3-degree";
 import { n3States } from "@/content/lessons/n3-states";
 import { n3Attitude } from "@/content/lessons/n3-attitude";
 import { n3More } from "@/content/lessons/n3-more";
+import { n2Reasons } from "@/content/lessons/n2-reasons";
 import { n3Reasons } from "@/content/lessons/n3-reasons";
 import { n3Relations } from "@/content/lessons/n3-relations";
 import { n3Time } from "@/content/lessons/n3-time";
@@ -190,6 +191,14 @@ export const UNITS: Unit[] = [
     titleJp: "[補足|ほそく]",
     description: "Linking sentences with what happened next, what went against expectation and the reason why; exactly as you were told, what was it again, while you're at it, from A through to B, the formal in and at, and reading である; verbs that go into or deep into something, hard to believe, left on or never since, covered in mud, suited to or made for, I say that but it's only a little, from the fact that, and together with or at the same time.",
     lessons: n3More,
+  },
+  {
+    slug: "n2-reasons",
+    kind: "grammar",
+    title: "Reasons, triggers and results",
+    titleJp: "[原因|げんいん]",
+    description: "Now that it's settled, it's just that and but …!, knowing them they will, just what you'd expect and all the more because, all because of one thing and perhaps because, the につき and にて of notices, what set it off, what it all came to, just because doesn't mean, worth the trouble or all for nothing, and therefore, in short and so that means.",
+    lessons: n2Reasons,
   },
 ];
 

@@ -1,6 +1,6 @@
 # JLPT Phase 3: N2 grammar
 
-**Status (2026-12-24), the resume point:** all 108 lessons are approved by the owner. Done: the preparation and unit 二十 (`n3-more`, 16 lessons). Next: unit 二十一, `n2-reasons`. Units run one after another without waiting for a new approval.
+**Status (2026-12-24), the resume point:** all 108 lessons are approved by the owner. Done: the preparation and units 二十 (`n3-more`) and 二十一 (`n2-reasons`), 27 lessons. Next: unit 二十二, `n2-time`. Units run one after another without waiting for a new approval.
 
 A brief for a fresh session. Read this file, then `CLAUDE.md`, `AGENTS.md`, `content/STYLE.md` (all of it; §6 before touching `lib/romaji.ts` or `lib/markup.ts`), `docs/jlpt-phase3-inventory.md` and `docs/jlpt-writer-spec.md` (the spec every writer follows). Search `docs/HISTORY.md` for "JLPT Phase 2" rather than reading it whole. Stop at the end of the phase; Phase 4 is not part of it.
 

@@ -26,7 +26,7 @@ export const BATCH_07: Word[] = [
   x("1327020", "[取材|しゅざい]", "noun", "gathering material, covering a story (する: to cover)", "school-work"),
   x("1351510", "[衝撃|しょうげき]", "noun", "shock, impact", "feelings"),
   x("1352590", "[上位|じょうい]", "noun", "top rank, higher rank", "school-work"),
-  x("1364360", "[真面目|まじめ]", "na-adj", "serious, earnest; honest", "people"),
+  // moved to the lessons (n2-reasons/koto-dakara): 1364360 [真面目|まじめ]
   x("1376910", "[正義|せいぎ]", "noun", "justice", "everyday"),
   x("1484660", "[避難|ひなん]", "noun", "evacuation, taking shelter (する: to evacuate)", "everyday"),
   x("1491520", "[不可能|ふかのう]", "na-adj", "impossible", "everyday"),
@@ -229,7 +229,7 @@ export const BATCH_07: Word[] = [
   // skipped: 1190710 [可|か] (single kanji (acceptable, approval); rare as a word)
   x("1199040", "[解消|かいしょう]", "noun", "relieving (stress), clearing up (する: to resolve)", "everyday"),
   x("1206800", "[学者|がくしゃ]", "noun", "scholar", "people"),
-  x("1257040", "けんか", "noun", "quarrel, fight (する: to quarrel)", "everyday"),
+  // moved to the lessons (n2-reasons/kekka-sue-ageku): 1257040 けんか
   // skipped: 1261140 [原|はら] (field, plain (rare alone; usually in names))
   // skipped: 1263360 [源|みなもと] (source (rare alone; usually in names))
   x("1273510", "[公共|こうきょう]", "noun", "public", "everyday"),

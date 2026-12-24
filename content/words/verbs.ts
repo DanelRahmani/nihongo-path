@@ -251,4 +251,7 @@ export const VERBS: Word[] = [
   verb("[受|う]け[入|い]れる", "ichidan", "to accept, to take in", "everyday"),
   verb("[残|のこ]る", "godan", "to be left, to remain", "everyday"),
   verb("[泊|と]まる", "godan", "to stay the night", "travel"),
+  // Reasons, triggers and results (unit 二十一)
+  verb("[生|う]まれる", "ichidan", "to be born", "people"),
+  verb("[悩|なや]む", "godan", "to worry, to be troubled", "feelings"),
 ];

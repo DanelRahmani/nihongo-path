@@ -9,7 +9,7 @@ const BANDS = placementBands();
 describe("the bands", () => {
   it("are the units after the kana, in path order, two lesson-quiz questions each, typed in Japanese", () => {
     expect(BANDS.map((b) => b.unit)).toEqual(UNITS.map((u) => u.slug).filter((s) => s !== "hiragana" && s !== "katakana"));
-    expect(BANDS).toHaveLength(19);
+    expect(BANDS).toHaveLength(20);
     for (const b of BANDS) {
       expect(b.questions, b.unit).toHaveLength(PER_BAND);
       expect(new Set(b.questions.map((q) => q.prompt)).size, b.unit).toBe(PER_BAND);
@@ -62,6 +62,8 @@ describe("the bands", () => {
         "n3-attitude/zuni: Polite, with ずにはいられない (use [読|よ]む): “With this novel, I can't help reading on to the end”: この[小説|しょうせつ]は、[最後|さいご]まで＿。",
         "n3-more/toori: Fix it: [仕事|しごと]は[計画|けいかく]とおりに[終|お]わった。",
         "n3-more/kke: Casual, with っけ (use [曲|ま]がる): “Which corner is it that we turn at again?”: どの[角|かど]を＿？",
+        "n2-reasons/kara-ni-wa: With からには (use [始|はじ]める): “Now that we've started, let's keep going to the end”: ＿、[最後|さいご]まで[続|つづ]けましょう。",
+        "n2-reasons/kekka-sue-ageku: With あげく (use [待|ま]つ): “I waited two hours, and after all that he didn't come”: [二時間|にじかん]も＿、[彼|かれ]は[来|こ]なかった。",
       ]
     `);
   });

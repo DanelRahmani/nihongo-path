@@ -42,6 +42,16 @@ export const KANA_WORDS: [string, string][] = [
   ["幾ら", "いくら"],
   // [聞|き]きながら with music (n3-more): a keyboard offers 聴き.
   ["聴き", "きき"],
+  // からといって, 要するに, かいがある, きっかけ, したがって, さすが, あげく (n2-reasons): a keyboard offers these kanji.
+  ["からと言って", "からといって"],
+  ["甲斐", "かい"],
+  ["切っ掛け", "きっかけ"],
+  ["切っかけ", "きっかけ"],
+  ["従って", "したがって"],
+  ["流石", "さすが"],
+  ["挙げ句", "あげく"],
+  ["挙句", "あげく"],
+  ["揚げ句", "あげく"],
   // かける and つける (n3-states: [飲|の]みかけ, つけた まま): a keyboard offers 掛ける, 付ける (after を only: 片付ける keeps its kanji) and 点ける.
   ["掛け", "かけ"],
   ["を付け", "をつけ"],

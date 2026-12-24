@@ -1250,6 +1250,227 @@ export const CLOZE_EXCLUSIONS: Record<string, string> = {
   "n3-more/to-tomo-ni#15wqtk2": "につれて also fits: with the times.",
   // いつ の [時代|じだい] に＿＿ も、 [健康|けんこう] は [大切|たいせつ] な もの だ。 (おいて)
   "n3-more/ni-oite#dub8c6": "なって and あって also fit: in any age.",
+  // Reasons, triggers and results (unit 二十一)
+  // プロ で ある ＿＿、 [同|おな]じ [失敗|しっぱい] は [許|ゆる]されない。 ([以上|いじょう])
+  "n2-reasons/kara-ni-wa#1kawyg5": "から and ので also fit when no は follows.",
+  // プロ で ある ＿＿、 [同|おな]じ [失敗|しっぱい] は [許|ゆる]されません。 ([以上|いじょう])
+  "n2-reasons/kara-ni-wa#1semdod": "から and ので also fit when no は follows.",
+  // [日本|にほん] に [来|き]た ＿＿、 [日本語|にほんご] が [上手|じょうず] に なった。 (から)
+  "n2-reasons/kara-ni-wa#19jcfl7": "から and ので also fit when no は follows.",
+  // [道|みち] が [混|こ]んで いた ＿＿、 [遅|おく]れて しまいました。 (もの です から)
+  "n2-reasons/mono-dakara#qf5e47": "から and ので also fit; only the excuse differs.",
+  // [道|みち] が [混|こ]んで いた ＿＿、 [遅|おく]れて しまった。 (もの だ から)
+  "n2-reasons/mono-dakara#579roh": "から and ので also fit; only the excuse differs.",
+  // とても [安|やす]かった ＿＿、 [三|みっ]つ も [買|か]って しまった。 (もの だ から)
+  "n2-reasons/mono-dakara#1yko4ay": "から and ので also fit; only the excuse differs.",
+  // とても [安|やす]かった ＿＿、 [三|みっ]つ も [買|か]って しまいました。 (もの です から)
+  "n2-reasons/mono-dakara#lqptjm": "から and ので also fit; only the excuse differs.",
+  // [猫|ねこ] が [好|す]き な ＿＿、 また [写真|しゃしん] を [撮|と]って しまった。 (もの だ から)
+  "n2-reasons/mono-dakara#1jcyr4d": "から and ので also fit; only the excuse differs.",
+  // [猫|ねこ] が [好|す]き な ＿＿、 また [写真|しゃしん] を [撮|と]って しまいました。 (もの です から)
+  "n2-reasons/mono-dakara#re167f": "から and ので also fit; only the excuse differs.",
+  // [日本|にほん] は [初|はじ]めて な ＿＿、 まだ [何|なに] も [分|わ]かりません。 (もの です から)
+  "n2-reasons/mono-dakara#1s9ve0s": "から and ので also fit; only the excuse differs.",
+  // [日本|にほん] は [初|はじ]めて な ＿＿、 まだ [何|なに] も [分|わ]からない。 (もの だ から)
+  "n2-reasons/mono-dakara#1iu3dqp": "から and ので also fit; only the excuse differs.",
+  // [風邪|かぜ] を [引|ひ]いて いた ＿＿、 [電話|でんわ] に [出|で]られません でした。 (もの で)
+  "n2-reasons/mono-dakara#1hxsn2v": "から and ので also fit; only the excuse differs.",
+  // [風邪|かぜ] を [引|ひ]いて いた ＿＿、 [電話|でんわ] に [出|で]られなかった。 (もの で)
+  "n2-reasons/mono-dakara#1vmwh79": "から and ので also fit; only the excuse differs.",
+  // [急|いそ]いで いた ＿＿、 [挨拶|あいさつ] も しないで [帰|かえ]って しまいました。 (もの で)
+  "n2-reasons/mono-dakara#1r5ha43": "から and ので also fit; only the excuse differs.",
+  // [急|いそ]いで いた ＿＿、 [挨拶|あいさつ] も しないで [帰|かえ]って しまった。 (もの で)
+  "n2-reasons/mono-dakara#lfns2x": "から and ので also fit; only the excuse differs.",
+  // すみません、 [目|め] が [悪|わる]い ＿＿、 よく [見|み]えない ん です。 (もの で)
+  "n2-reasons/mono-dakara#8ed885": "から and ので also fit; only the excuse differs.",
+  // ごめん、 [目|め] が [悪|わる]い ＿＿、 よく [見|み]えない ん だ。 (もの で)
+  "n2-reasons/mono-dakara#1sl0f8r": "から and ので also fit; only the excuse differs.",
+  // すみません、 [仕事|しごと] が なかなか [終|お]わらなかった ＿＿… (もの で)
+  "n2-reasons/mono-dakara#54qxnj": "から and ので also fit; only the excuse differs.",
+  // だって、 まだ [眠|ねむ]い ＿＿。 (もん)
+  "n2-reasons/mono-dakara#v8qjip": "から also fits at the end of the sentence; only the sulk differs.",
+  // [今日|きょう] は [行|い]かない よ。 [雨|あめ] が [降|ふ]って いる ＿＿。 (もん)
+  "n2-reasons/mono-dakara#1qzdfvw": "から also fits at the end of the sentence; only the sulk differs.",
+  // だって、 [誰|だれ] も [教|おし]えて くれなかった ん だ ＿＿。 (もん)
+  "n2-reasons/mono-dakara#18toyib": "から also fits at the end of the sentence; only the sulk differs.",
+  // [一人|ひとり] で できる よ。 もう [子供|こども] じゃ ない ＿＿。 (もん)
+  "n2-reasons/mono-dakara#1oq63hq": "から also fits at the end of the sentence; only the sulk differs.",
+  // [彼女|かのじょ] は [上手|じょうず] だ よ。 [毎日|まいにち] [練習|れんしゅう] して いる ＿＿。 (もの)
+  "n2-reasons/mono-dakara#1ho2ebj": "から also fits at the end of the sentence; only the sulk differs.",
+  // だって、 [今日|きょう] は ない ＿＿。 (もん)
+  "n2-reasons/mono-dakara#fzvuui": "から also fits at the end of the sentence; only the sulk differs.",
+  // [靴|くつ] が ない ＿＿、 もう [出|で]かけた と [分|わ]かった。 (こと から)
+  "n2-reasons/koto-dakara#utg3q2": "ので also fits: because his shoes were gone.",
+  // [京都|きょうと] で [一番|いちばん] [有名|ゆうめい] な お[寺|てら] ＿＿、 いつも [人|ひと] が いっぱい です。 (だけ あって)
+  "n2-reasons/dake-atte#qwi2sy": "から, だから or なので also fits; only the praise or the “all the more” differs.",
+  // [京都|きょうと] で [一番|いちばん] [有名|ゆうめい] な お[寺|てら] ＿＿、 いつも [人|ひと] が いっぱい だ。 (だけ あって)
+  "n2-reasons/dake-atte#19mahva": "から, だから or なので also fits; only the praise or the “all the more” differs.",
+  // [彼女|かのじょ] の [英語|えいご] は [素晴|すば]らしい。 イギリス に [留学|りゅうがく] した ＿＿。 (だけ の こと は ある)
+  "n2-reasons/dake-atte#ucw4yq": "わけだ also fits: no wonder, that's why.",
+  // [彼女|かのじょ] の [英語|えいご] は [素晴|すば]らしい です。 イギリス に [留学|りゅうがく] した ＿＿。 (だけ の こと は あります)
+  "n2-reasons/dake-atte#1tdfmzm": "わけだ also fits: no wonder, that's why.",
+  // ここ の ラーメン、 おいしい ね。 [有名|ゆうめい] な ＿＿ よ。 (だけ の こと は ある)
+  "n2-reasons/dake-atte#12zs8hq": "わけだ also fits: no wonder, that's why.",
+  // ここ の ラーメン、 おいしい です ね。 [有名|ゆうめい] な ＿＿ よ。 (だけ の こと は あります)
+  "n2-reasons/dake-atte#qhe9og": "わけだ also fits: no wonder, that's why.",
+  // [週末|しゅうまつ] ＿＿、 [映画館|えいがかん] は [混|こ]んで いた。 (だけ に)
+  "n2-reasons/dake-atte#1e2w6w5": "から, だから or なので also fits; only the praise or the “all the more” differs.",
+  // [週末|しゅうまつ] ＿＿、 [映画館|えいがかん] は [混|こ]んで いました。 (だけ に)
+  "n2-reasons/dake-atte#zyv58m": "から, だから or なので also fits; only the praise or the “all the more” differs.",
+  // [急|きゅう] な [話|はなし] ＿＿、 みんな [困|こま]って います。 (だけ に)
+  "n2-reasons/dake-atte#aiscyh": "から, だから or なので also fits; only the praise or the “all the more” differs.",
+  // [急|きゅう] な [話|はなし] ＿＿、 みんな [困|こま]って いる。 (だけ に)
+  "n2-reasons/dake-atte#opw9tt": "から, だから or なので also fits; only the praise or the “all the more” differs.",
+  // [期待|きたい] して いた ＿＿、 [負|ま]けた の は とても [残念|ざんねん] だ。 (だけ に)
+  "n2-reasons/dake-atte#1ii9tws": "から, だから or なので also fits; only the praise or the “all the more” differs.",
+  // [期待|きたい] して いた ＿＿、 [負|ま]けた の は とても [残念|ざんねん] です。 (だけ に)
+  "n2-reasons/dake-atte#1ggesb4": "から, だから or なので also fits; only the praise or the “all the more” differs.",
+  // [何度|なんど] も [失敗|しっぱい] した ＿＿、 [合格|ごうかく] できて [本当|ほんとう] に うれしい です。 (だけ に)
+  "n2-reasons/dake-atte#9b7o6j": "から, だから or なので also fits; only the praise or the “all the more” differs.",
+  // [何度|なんど] も [失敗|しっぱい] した ＿＿、 [合格|ごうかく] できて [本当|ほんとう] に うれしい。 (だけ に)
+  "n2-reasons/dake-atte#127xtbx": "から, だから or なので also fits; only the praise or the “all the more” differs.",
+  // いつも [元気|げんき] な [人|ひと] ＿＿、 [入院|にゅういん] した と [聞|き]いて [驚|おどろ]いた。 (だけ に)
+  "n2-reasons/dake-atte#zvp96o": "から, だから or なので also fits; only the praise or the “all the more” differs.",
+  // いつも [元気|げんき] な [人|ひと] ＿＿、 [入院|にゅういん] した と [聞|き]いて [驚|おどろ]きました。 (だけ に)
+  "n2-reasons/dake-atte#1n0ch44": "から, だから or なので also fits; only the praise or the “all the more” differs.",
+  // [初|はじ]めて の [子供|こども] ＿＿、 [両親|りょうしん] は とても [心配|しんぱい] して います。 (だけ に)
+  "n2-reasons/dake-atte#v4q5qc": "から, だから or なので also fits; only the praise or the “all the more” differs.",
+  // [初|はじ]めて の [子供|こども] ＿＿、 [両親|りょうしん] は とても [心配|しんぱい] して いる。 (だけ に)
+  "n2-reasons/dake-atte#1z0lwkq": "から, だから or なので also fits; only the praise or the “all the more” differs.",
+  // [有名|ゆうめい] な [店|みせ] ＿＿、 とても おいしかった。 (だけ あって)
+  "n2-reasons/dake-atte#4mry7m": "から, だから or なので also fits; only the praise or the “all the more” differs.",
+  // [有名|ゆうめい] な [店|みせ] ＿＿、 おいしくなくて びっくり した。 (だけ に)
+  "n2-reasons/dake-atte#1xrp066": "から, だから or なので also fits; only the praise or the “all the more” differs.",
+  // [本当|ほんとう] の こと を [言|い]った ＿＿、 [友達|ともだち] を なくして しまった。 (ばかり に)
+  "n2-reasons/bakari-ni#68joch": "から, ので and せいで also fit; only the regret differs.",
+  // [本当|ほんとう] の こと を [言|い]った ＿＿、 [友達|ともだち] を なくして しまいました。 (ばかり に)
+  "n2-reasons/bakari-ni#tfwwqj": "から, ので and せいで also fit; only the regret differs.",
+  // [五分|ごふん] [寝坊|ねぼう] した ＿＿、 [飛行機|ひこうき] に [乗|の]れません でした。 (ばかり に)
+  "n2-reasons/bakari-ni#ev3tln": "から, ので and せいで also fit; only the regret differs.",
+  // [五分|ごふん] [寝坊|ねぼう] した ＿＿、 [飛行機|ひこうき] に [乗|の]れなかった。 (ばかり に)
+  "n2-reasons/bakari-ni#ner9wp": "から, ので and せいで also fit; only the regret differs.",
+  // お[金|かね] が ない ＿＿、 [留学|りゅうがく] を [諦|あきら]めた。 (ばかり に)
+  "n2-reasons/bakari-ni#84f42u": "から, ので and せいで also fit; only the regret differs.",
+  // お[金|かね] が ない ＿＿、 [留学|りゅうがく] を [諦|あきら]めました。 (ばかり に)
+  "n2-reasons/bakari-ni#1t4sz9t": "から, ので and せいで also fit; only the regret differs.",
+  // [字|じ] が [下手|へた] な ＿＿、 いつも [名前|なまえ] を [間違|まちが]えられる。 (ばかり に)
+  "n2-reasons/bakari-ni#18xt62p": "から, ので and せいで also fit; only the regret differs.",
+  // [字|じ] が [下手|へた] な ＿＿、 いつも [名前|なまえ] を [間違|まちが]えられます。 (ばかり に)
+  "n2-reasons/bakari-ni#1b1v2hl": "から, ので and せいで also fit; only the regret differs.",
+  // [外国人|がいこくじん] で ある ＿＿、 [部屋|へや] を [貸|か]して もらえません でした。 (ばかり に)
+  "n2-reasons/bakari-ni#1rb2ohl": "から, ので and せいで also fit; only the regret differs.",
+  // [外国人|がいこくじん] で ある ＿＿、 [部屋|へや] を [貸|か]して もらえなかった。 (ばかり に)
+  "n2-reasons/bakari-ni#1gnmrmr": "から, ので and せいで also fit; only the regret differs.",
+  // [窓|まど] を [開|あ]けて [寝|ね]た ＿＿、 [風邪|かぜ] を [引|ひ]いちゃった。 (ばかり に)
+  "n2-reasons/bakari-ni#efsws7": "から, ので and せいで also fit; only the regret differs.",
+  // [発表|はっぴょう] は [二階|にかい] の [教室|きょうしつ] ＿＿ [行|おこな]います。 (にて)
+  "n2-reasons/ni-tsuki#1ju17d2": "で and sometimes において also fit; only the formality differs.",
+  // [結果|けっか] は メール ＿＿ ご[連絡|れんらく] いたします。 (にて)
+  "n2-reasons/ni-tsuki#3ci54c": "で and sometimes において also fit; only the formality differs.",
+  // [本日|ほんじつ] の [営業|えいぎょう] は [九時|くじ] ＿＿ [終了|しゅうりょう] いたします。 (にて)
+  "n2-reasons/ni-tsuki#pq85ms": "で and sometimes において also fit; only the formality differs.",
+  // [駅|えき] の [改札|かいさつ] [前|まえ] ＿＿ お[待|ま]ち して おります。 (にて)
+  "n2-reasons/ni-tsuki#10u8v0v": "で and sometimes において also fit; only the formality differs.",
+  // [工事中|こうじちゅう] ＿＿、 [気|き] を つけて ください ね。 (な ので)
+  "n2-reasons/ni-tsuki#tyjx93": "だから and ですから also fit.",
+  // [雪|ゆき] の [事故|じこ] ＿＿、 [電車|でんしゃ] が [止|と]まった。 (によって)
+  "n2-reasons/kikkake#651r7z": "で also fits: a direct cause.",
+  // よく [調|しら]べた ＿＿、 [原因|げんいん] が [分|わ]かった。 ([結果|けっか])
+  "n2-reasons/kekka-sue-ageku#1ecmcvy": "ので and ところ also fit after a た form.",
+  // よく [調|しら]べた ＿＿、 [原因|げんいん] が [分|わ]かりました。 ([結果|けっか])
+  "n2-reasons/kekka-sue-ageku#1huo70i": "ので and ところ also fit after a た form.",
+  // みんな で [話|はな]し[合|あ]った ＿＿、 [旅行|りょこう] は [来年|らいねん] に なりました。 ([結果|けっか])
+  "n2-reasons/kekka-sue-ageku#3w78gk": "ので and ところ also fit after a た form.",
+  // みんな で [話|はな]し[合|あ]った ＿＿、 [旅行|りょこう] は [来年|らいねん] に なった。 ([結果|けっか])
+  "n2-reasons/kekka-sue-ageku#2q5xcg": "ので and ところ also fit after a た form.",
+  // [長|なが]い [話|はな]し[合|あ]い の ＿＿ に、 やっと みんな の [意見|いけん] が [同|おな]じ に なりました。 ([末|すえ])
+  "n2-reasons/kekka-sue-ageku#8yz5ul": "[最後|さいご]に and [後|あと]に also fit after a noun.",
+  // [長|なが]い [話|はな]し[合|あ]い の ＿＿ に、 やっと みんな の [意見|いけん] が [同|おな]じ に なった。 ([末|すえ])
+  "n2-reasons/kekka-sue-ageku#1xn397p": "[最後|さいご]に and [後|あと]に also fit after a noun.",
+  // [三時間|さんじかん] の [試合|しあい] の ＿＿ に、 [青|あお] チーム が [勝|か]った。 ([末|すえ])
+  "n2-reasons/kekka-sue-ageku#1v9jsp7": "[最後|さいご]に and [後|あと]に also fit after a noun.",
+  // [三時間|さんじかん] の [試合|しあい] の ＿＿ に、 [青|あお] チーム が [勝|か]ちました。 ([末|すえ])
+  "n2-reasons/kekka-sue-ageku#4hlm8u": "[最後|さいご]に and [後|あと]に also fit after a noun.",
+  // さんざん [待|ま]たされた ＿＿、 チケット は [買|か]えなかった。 (あげく)
+  "n2-reasons/kekka-sue-ageku#wyg2nh": "[末|すえ]に and [結果|けっか] also fit; only the sigh differs.",
+  // さんざん [待|ま]たされた ＿＿、 チケット は [買|か]えません でした。 (あげく)
+  "n2-reasons/kekka-sue-ageku#19i81bz": "[末|すえ]に and [結果|けっか] also fit; only the sigh differs.",
+  // さんざん [文句|もんく] を [言|い]った ＿＿、 [彼|かれ] は お[金|かね] を [払|はら]わないで [帰|かえ]って しまいました。 (あげく)
+  "n2-reasons/kekka-sue-ageku#1mmqo97": "[末|すえ]に and [結果|けっか] also fit; only the sigh differs.",
+  // さんざん [文句|もんく] を [言|い]った ＿＿、 [彼|かれ] は お[金|かね] を [払|はら]わないで [帰|かえ]って しまった。 (あげく)
+  "n2-reasons/kekka-sue-ageku#10s1b4h": "[末|すえ]に and [結果|けっか] also fit; only the sigh differs.",
+  // [長|なが]い けんか の ＿＿ に、 [二人|ふたり] は [別|わか]れて しまいました。 (あげく)
+  "n2-reasons/kekka-sue-ageku#18xwrpl": "[最後|さいご]に and [後|あと]に also fit after a noun.",
+  // [長|なが]い けんか の ＿＿ に、 [二人|ふたり] は [別|わか]れて しまった。 (あげく)
+  "n2-reasons/kekka-sue-ageku#1mnpww3": "[最後|さいご]に and [後|あと]に also fit after a noun.",
+  // [何日|なんにち] も [考|かんが]えた ＿＿、 [何|なに] も [決|き]められなかった。 (あげく)
+  "n2-reasons/kekka-sue-ageku#1agoy7w": "[末|すえ]に and [結果|けっか] also fit; only the sigh differs.",
+  // [一人|ひとり] で [住|す]む の は [寂|さび]しい。 ＿＿、 [家族|かぞく] と [住|す]みたい わけ で は ない。 (だからといって)
+  "n2-reasons/kara-to-itte#ylagox": "でも also fits: but.",
+  // [一人|ひとり] で [住|す]む の は [寂|さび]しい です。 ＿＿、 [家族|かぞく] と [住|す]みたい わけ で は ありません。 (だからといって)
+  "n2-reasons/kara-to-itte#18plqil": "でも also fits: but.",
+  // [安|やす]い ＿＿、 [買|か]う。 (から)
+  "n2-reasons/kara-to-itte#d03kv4": "ので and し also fit.",
+  // [子供|こども] の [数|かず] が [減|へ]って いる。 ＿＿、 [学校|がっこう] も [少|すく]なく なる だろう。 (したがって)
+  "n2-reasons/connectors-so#1b7l6cv": "だから, ですから and そのため also fit; only the formality differs.",
+  // [子供|こども] の [数|かず] が [減|へ]って います。 ＿＿、 [学校|がっこう] も [少|すく]なく なる でしょう。 (したがって)
+  "n2-reasons/connectors-so#dhz1zh": "だから, ですから and そのため also fit; only the formality differs.",
+  // この [薬|くすり] を [飲|の]む と、 [眠|ねむ]く なります。 ＿＿、 [飲|の]んだ [後|あと] は [運転|うんてん] できません。 (したがって)
+  "n2-reasons/connectors-so#6puffj": "だから, ですから and そのため also fit; only the formality differs.",
+  // この [薬|くすり] を [飲|の]む と、 [眠|ねむ]く なる。 ＿＿、 [飲|の]んだ [後|あと] は [運転|うんてん] できない。 (したがって)
+  "n2-reasons/connectors-so#1620x2t": "だから, ですから and そのため also fit; only the formality differs.",
+  // [彼|かれ] は その [夜|よる]、 [大阪|おおさか] に いた。 ＿＿、 [東京|とうきょう] で [彼|かれ] を [見|み]た と いう [話|はなし] は [正|ただ]しくない。 (したがって)
+  "n2-reasons/connectors-so#1mpgfyt": "だから, ですから and そのため also fit; only the formality differs.",
+  // [彼|かれ] は その [夜|よる]、 [大阪|おおさか] に いました。 ＿＿、 [東京|とうきょう] で [彼|かれ] を [見|み]た と いう [話|はなし] は [正|ただ]しく ありません。 (したがって)
+  "n2-reasons/connectors-so#uyvq7i": "だから, ですから and そのため also fit; only the formality differs.",
+  // [今年|ことし] の [夏|なつ] は [雨|あめ] が [少|すく]なかった。 ＿＿、 [野菜|やさい] の [値段|ねだん] が [上|あ]がって いる。 (したがって)
+  "n2-reasons/connectors-so#13qk562": "だから, ですから and そのため also fit; only the formality differs.",
+  // [今年|ことし] の [夏|なつ] は [雨|あめ] が [少|すく]なかった です。 ＿＿、 [野菜|やさい] の [値段|ねだん] が [上|あ]がって います。 (したがって)
+  "n2-reasons/connectors-so#16etrtk": "だから, ですから and そのため also fit; only the formality differs.",
+  // お[客|きゃく]さん が [減|へ]った。 ＿＿、 [新|あたら]しい メニュー を [作|つく]ろう よ。 (だから)
+  "n2-reasons/connectors-so#2ad1go": "それで and じゃあ also fit.",
+  // [客|きゃく] の [数|かず] が [減|へ]った。 ＿＿、 [新|あたら]しい [計画|けいかく] が [必要|ひつよう] で ある。 (したがって)
+  "n2-reasons/connectors-so#39bimt": "だから, ですから and そのため also fit; only the formality differs.",
+  // [一年|いちねん] [悩|なや]んだ ＿＿ に、 [会社|かいしゃ] を [辞|や]める こと に した。 ([末|すえ])
+  "n2-reasons/kekka-sue-ageku#1eilhgj": "後 also fits after a た form.",
+  // [一年|いちねん] [悩|なや]んだ ＿＿ に、 [会社|かいしゃ] を [辞|や]める こと に しました。 ([末|すえ])
+  "n2-reasons/kekka-sue-ageku#1blfjdg": "後 also fits after a た form.",
+  // [何度|なんど] も [考|かんが]えた ＿＿ に、 [国|くに] に [帰|かえ]る こと に しました。 ([末|すえ])
+  "n2-reasons/kekka-sue-ageku#1eta1zz": "後 also fits after a た form.",
+  // [何度|なんど] も [考|かんが]えた ＿＿ に、 [国|くに] に [帰|かえ]る こと に した。 ([末|すえ])
+  "n2-reasons/kekka-sue-ageku#xp8des": "後 also fits after a た form.",
+  // [何日|なんにち] も [考|かんが]えた ＿＿ に、 いい [名前|なまえ] を [決|き]めた。 ([末|すえ])
+  "n2-reasons/kekka-sue-ageku#1699pf5": "後 also fits after a た form.",
+  // [一時間|いちじかん] も [迷|まよ]った ＿＿ に、 [何|なに] も [買|か]わないで [帰|かえ]った。 (あげく)
+  "n2-reasons/kekka-sue-ageku#163dpqw": "後 also fits after a た form.",
+  // [一時間|いちじかん] も [迷|まよ]った ＿＿ に、 [何|なに] も [買|か]わないで [帰|かえ]りました。 (あげく)
+  "n2-reasons/kekka-sue-ageku#1iye89o": "後 also fits after a た form.",
+  // ううん。 [三時間|さんじかん] も [迷|まよ]った ＿＿ に、 [買|か]わなかった。 (あげく)
+  "n2-reasons/kekka-sue-ageku#p4mw86": "後 also fits after a た form.",
+  // [試験|しけん] の ＿＿、 [妹|いもうと] は [一番|いちばん] [上|うえ] の クラス に [入|はい]った。 ([結果|けっか])
+  "n2-reasons/kekka-sue-ageku#wxagsj": "後 also fits.",
+  // [試験|しけん] の ＿＿、 [妹|いもうと] は [一番|いちばん] [上|うえ] の クラス に [入|はい]りました。 ([結果|けっか])
+  "n2-reasons/kekka-sue-ageku#1cc8i8b": "後 also fits.",
+  // [工事中|こうじちゅう] に＿＿、 この [橋|はし] は [渡|わた]れません。 (つき)
+  "n2-reasons/ni-tsuki#180g8oc": "により also fits: the reason by によって.",
+  // [本日|ほんじつ] は [定休日|ていきゅうび] に＿＿、 お[休|やす]み させて いただきます。 (つき)
+  "n2-reasons/ni-tsuki#139quoj": "により also fits: the reason by によって.",
+  // [台風|たいふう] に＿＿、 [本日|ほんじつ] の [営業|えいぎょう] は [三時|さんじ] まで と いたします。 (つき)
+  "n2-reasons/ni-tsuki#zgnxb": "により also fits: the reason by によって.",
+  // [好評|こうひょう] に＿＿、 [冬|ふゆ] の メニュー を [来月|らいげつ] まで [続|つづ]けます。 (つき)
+  "n2-reasons/ni-tsuki#1t6daz0": "により also fits: the reason by によって.",
+  // [工事中|こうじちゅう] に＿＿、 ご[注意|ちゅうい] ください。 (つき)
+  "n2-reasons/ni-tsuki#saq1oz": "により also fits: the reason by によって.",
+  // [先生|せんせい] が [教|おし]えて くれた ＿＿、 [合格|ごうかく] できた。 (おかげ で)
+  "n2-reasons/kai-ga-aru#1jsz8qr": "から and ので also fit; the pair line tests another point.",
+  // [部屋|へや] が [静|しず]か な ＿＿ か、 よく [眠|ねむ]れた。 (せい)
+  "n2-reasons/bakari-ni#9x0vad": "おかげ also fits: a good result.",
+  // [部屋|へや] が [静|しず]か な ＿＿ か、 よく [眠|ねむ]れました。 (せい)
+  "n2-reasons/bakari-ni#1ypcfye": "おかげ also fits: a good result.",
+  // [静|しず]か で きれい だ し、 この ホテル は [高|たか]い ＿＿ ね。 (だけ の こと は ある)
+  "n2-reasons/dake-atte#1r08jh3": "わけだ also fits: no wonder.",
+  // [静|しず]か で きれい です し、 この ホテル は [高|たか]い ＿＿ ね。 (だけ の こと は あります)
+  "n2-reasons/dake-atte#14wsa69": "わけだ also fits: no wonder.",
 };
 
 /**
@@ -2786,4 +3007,267 @@ export const CLOZE_ALSO: Record<string, string[]> = {
   "n3-more/ppanashi#ort2fl": ["[続|つづ]け"],
   // [座|すわ]り＿＿ の [仕事|しごと] は、 [体|からだ] に よくない よ。 (っぱなし)
   "n3-more/ppanashi#2bv4hf": ["[続|つづ]け"],
+  // Reasons, triggers and results (unit 二十一)
+  // [約束|やくそく] した ＿＿ は、 [守|まも]らなければ ならない。 (から に)
+  "n2-reasons/kara-ni-wa#dl4w9v": ["[以上|いじょう]", "[上|うえ]"],
+  // [約束|やくそく] した ＿＿ は、 [守|まも]らなければ なりません。 (から に)
+  "n2-reasons/kara-ni-wa#1x6nioi": ["[以上|いじょう]", "[上|うえ]"],
+  // [試合|しあい] に [出|で]る ＿＿ は、 [必|かなら]ず [勝|か]ちたい です。 (から に)
+  "n2-reasons/kara-ni-wa#enmcqz": ["[以上|いじょう]"],
+  // [試合|しあい] に [出|で]る ＿＿ は、 [必|かなら]ず [勝|か]ちたい。 (から に)
+  "n2-reasons/kara-ni-wa#a9usf1": ["[以上|いじょう]"],
+  // [北海道|ほっかいどう] に [来|き]た ＿＿ は、 おいしい [魚|さかな] を [食|た]べない と いけません ね。 (から に)
+  "n2-reasons/kara-ni-wa#5psa1j": ["[以上|いじょう]", "[上|うえ]"],
+  // [北海道|ほっかいどう] に [来|き]た ＿＿ は、 おいしい [魚|さかな] を [食|た]べない と いけない ね。 (から に)
+  "n2-reasons/kara-ni-wa#b2qonh": ["[以上|いじょう]", "[上|うえ]"],
+  // やる と [言|い]った ＿＿ は、 [最後|さいご] まで やります。 (から に)
+  "n2-reasons/kara-ni-wa#15o4oay": ["[以上|いじょう]", "[上|うえ]"],
+  // やる と [言|い]った ＿＿ は、 [最後|さいご] まで やる よ。 (から に)
+  "n2-reasons/kara-ni-wa#d6xr7g": ["[以上|いじょう]", "[上|うえ]"],
+  // [学生|がくせい] で ある ＿＿ は、 [勉強|べんきょう] を [一番|いちばん] に [考|かんが]える べき だ。 (から に)
+  "n2-reasons/kara-ni-wa#1b15zg6": ["[以上|いじょう]"],
+  // [学生|がくせい] で ある ＿＿ は、 [勉強|べんきょう] を [一番|いちばん] に [考|かんが]える べき です。 (から に)
+  "n2-reasons/kara-ni-wa#1ns6sfm": ["[以上|いじょう]"],
+  // [会社|かいしゃ] の お[金|かね] を [使|つか]う ＿＿ は、 レポート を [出|だ]さなければ なりません。 ([以上|いじょう])
+  "n2-reasons/kara-ni-wa#n6qeni": ["から に"],
+  // [会社|かいしゃ] の お[金|かね] を [使|つか]う ＿＿ は、 レポート を [出|だ]さなければ ならない。 ([以上|いじょう])
+  "n2-reasons/kara-ni-wa#2v74d3": ["から に"],
+  // [二人|ふたり] で [決|き]めた ＿＿ は、 もう [文句|もんく] は [言|い]えない。 ([以上|いじょう])
+  "n2-reasons/kara-ni-wa#10xku48": ["から に", "[上|うえ]"],
+  // [二人|ふたり] で [決|き]めた ＿＿ は、 もう [文句|もんく] は [言|い]えません。 ([以上|いじょう])
+  "n2-reasons/kara-ni-wa#198fe5e": ["から に", "[上|うえ]"],
+  // みなさん の [意見|いけん] を [聞|き]いた ＿＿ は、 [計画|けいかく] を [変|か]える つもり です。 ([以上|いじょう])
+  "n2-reasons/kara-ni-wa#8s9hb1": ["から に", "[上|うえ]"],
+  // みんな の [意見|いけん] を [聞|き]いた ＿＿ は、 [計画|けいかく] を [変|か]える つもり だ。 ([以上|いじょう])
+  "n2-reasons/kara-ni-wa#ld11ka": ["から に", "[上|うえ]"],
+  // こう なった ＿＿ は、 みんな で [頑張|がんば]る しか ない。 ([上|うえ])
+  "n2-reasons/kara-ni-wa#1c6kdo5": ["から に", "[以上|いじょう]"],
+  // こう なった ＿＿ は、 みんな で [頑張|がんば]る しか ありません。 ([上|うえ])
+  "n2-reasons/kara-ni-wa#awii51": ["から に", "[以上|いじょう]"],
+  // [社長|しゃちょう] が [決|き]めた ＿＿ は、 すぐ に [準備|じゅんび] を [始|はじ]めなければ なりません。 ([上|うえ])
+  "n2-reasons/kara-ni-wa#1xlsjr3": ["から に", "[以上|いじょう]"],
+  // [社長|しゃちょう] が [決|き]めた ＿＿ は、 すぐ に [準備|じゅんび] を [始|はじ]めなければ ならない。 ([上|うえ])
+  "n2-reasons/kara-ni-wa#9oqwps": ["から に", "[以上|いじょう]"],
+  // [本当|ほんとう] の こと を [知|し]られた ＿＿ は、 [全部|ぜんぶ] [話|はな]します。 ([上|うえ])
+  "n2-reasons/kara-ni-wa#1fhhqzw": ["から に", "[以上|いじょう]"],
+  // [本当|ほんとう] の こと を [知|し]られた ＿＿ は、 [全部|ぜんぶ] [話|はな]す。 ([上|うえ])
+  "n2-reasons/kara-ni-wa#67udtd": ["から に", "[以上|いじょう]"],
+  // [代表|だいひょう] に [選|えら]ばれた ＿＿ は、 [必|かなら]ず いい [結果|けっか] を [出|だ]します。 ([上|うえ])
+  "n2-reasons/kara-ni-wa#7ygdxy": ["から に", "[以上|いじょう]"],
+  // [日本|にほん] に [来|き]た ＿＿ は、 [日本語|にほんご] が [上手|じょうず] に なりたい。 (から に)
+  "n2-reasons/kara-ni-wa#eu2nya": ["[以上|いじょう]", "[上|うえ]"],
+  // うん。 もう [申|もう]し[込|こ]んだ ＿＿ は、 [走|はし]る しか ない よ。 (から に)
+  "n2-reasons/kara-ni-wa#1mbjgh0": ["[以上|いじょう]", "[上|うえ]"],
+  // [父|ちち] の ＿＿、 また [傘|かさ] を [忘|わす]れた ん だろう。 (こと だ から)
+  "n2-reasons/koto-dakara#q2ayqp": ["こと な ので"],
+  // [父|ちち] の ＿＿、 また [傘|かさ] を [忘|わす]れた ん でしょう。 (こと です から)
+  "n2-reasons/koto-dakara#5kl4mf": ["こと だ から", "こと な ので"],
+  // [真面目|まじめ] な [彼女|かのじょ] の ＿＿、 きっと もう [終|お]わって いる でしょう。 (こと です から)
+  "n2-reasons/koto-dakara#jp24f6": ["こと だ から", "こと な ので"],
+  // [真面目|まじめ] な [彼女|かのじょ] の ＿＿、 きっと もう [終|お]わって いる だろう。 (こと だ から)
+  "n2-reasons/koto-dakara#1bwx080": ["こと な ので"],
+  // [優|やさ]しい [森|もり]-[先生|せんせい] の ＿＿、 [許|ゆる]して くれる と [思|おも]う よ。 (こと だ から)
+  "n2-reasons/koto-dakara#1urqsak": ["こと な ので"],
+  // [優|やさ]しい [森|もり]-[先生|せんせい] の ＿＿、 [許|ゆる]して くれる と [思|おも]います よ。 (こと です から)
+  "n2-reasons/koto-dakara#1uamh31": ["こと だ から", "こと な ので"],
+  // あの [二人|ふたり] の ＿＿、 [今|いま] も どこ か で [話|はな]して いる でしょう。 (こと です から)
+  "n2-reasons/koto-dakara#1r6tg06": ["こと だ から", "こと な ので"],
+  // あの [二人|ふたり] の ＿＿、 [今|いま] も どこ か で [話|はな]して いる だろう。 (こと だ から)
+  "n2-reasons/koto-dakara#a62hei": ["こと な ので"],
+  // いつも [混|こ]んで いる あの [店|みせ] の ＿＿、 [予約|よやく] した ほう が いい よ。 (こと だ から)
+  "n2-reasons/koto-dakara#puymdp": ["こと な ので"],
+  // いつも [混|こ]んで いる あの [店|みせ] の ＿＿、 [予約|よやく] した ほう が いい です よ。 (こと です から)
+  "n2-reasons/koto-dakara#18o68hl": ["こと だ から", "こと な ので"],
+  // あの [強|つよ]い チーム の ＿＿、 [今年|ことし] も [勝|か]つ に [違|ちが]い ない。 (こと だ から)
+  "n2-reasons/koto-dakara#oe52ds": ["こと な ので"],
+  // あの [強|つよ]い チーム の ＿＿、 [今年|ことし] も [勝|か]つ に [違|ちが]い ありません。 (こと です から)
+  "n2-reasons/koto-dakara#pwpibo": ["こと だ から", "こと な ので"],
+  // [彼|かれ] の ＿＿、 もう [駅|えき] に [着|つ]いて いる だろう。 (こと だ から)
+  "n2-reasons/koto-dakara#hdxs51": ["こと な ので"],
+  // [健太|けんた]-くん の ＿＿、 まだ [寝|ね]て いる ん じゃ ない？ (こと だ から)
+  "n2-reasons/koto-dakara#1rwdxi": ["こと な ので"],
+  // ＿＿ プロ です ね。 [歌|うた] が とても [上手|じょうず] です。 (さすが)
+  "n2-reasons/dake-atte#ogbx3": ["さすが は", "やっぱり", "やはり"],
+  // ＿＿ プロ だ ね。 [歌|うた] が とても [上手|じょうず] だ。 (さすが)
+  "n2-reasons/dake-atte#pqxh2r": ["さすが は", "やっぱり", "やはり"],
+  // [速|はや]い！ ＿＿ [日本|にほん] の [電車|でんしゃ] だ ね。 (さすが)
+  "n2-reasons/dake-atte#gwavz8": ["さすが は", "やっぱり", "やはり"],
+  // [速|はや]い です ね！ ＿＿ [日本|にほん] の [電車|でんしゃ] です ね。 (さすが)
+  "n2-reasons/dake-atte#1gg92tb": ["さすが は", "やっぱり", "やはり"],
+  // [十時間|じゅうじかん] も [歩|ある]いて、 ＿＿ [疲|つか]れました。 (さすが に)
+  "n2-reasons/dake-atte#3zwvt7": ["やっぱり", "やはり"],
+  // [十時間|じゅうじかん] も [歩|ある]いて、 ＿＿ [疲|つか]れた。 (さすが に)
+  "n2-reasons/dake-atte#1o4vf00": ["やっぱり", "やはり"],
+  // さすが [高|たか]い ＿＿、 この かばん は [軽|かる]くて [使|つか]いやすい です。 (だけ あって)
+  "n2-reasons/dake-atte#owaiol": ["だけ に", "だけ の こと は あって"],
+  // さすが [高|たか]い ＿＿、 この かばん は [軽|かる]くて [使|つか]いやすい。 (だけ あって)
+  "n2-reasons/dake-atte#jp9xcn": ["だけ に", "だけ の こと は あって"],
+  // さすが [十年|じゅうねん] も [日本|にほん] に [住|す]んで いた ＿＿、 [彼|かれ] は [日本語|にほんご] が [上手|じょうず] だ。 (だけ あって)
+  "n2-reasons/dake-atte#uy2dtk": ["だけ に", "だけ の こと は あって"],
+  // さすが [十年|じゅうねん] も [日本|にほん] に [住|す]んで いた ＿＿、 [彼|かれ] は [日本語|にほんご] が [上手|じょうず] です。 (だけ あって)
+  "n2-reasons/dake-atte#19odt4s": ["だけ に", "だけ の こと は あって"],
+  // さすが [電車|でんしゃ] が [好|す]き な ＿＿、 [弟|おとうと] は [駅|えき] の [名前|なまえ] を [全部|ぜんぶ] [覚|おぼ]えて いる。 (だけ あって)
+  "n2-reasons/dake-atte#5dwv2w": ["だけ に", "だけ の こと は あって"],
+  // さすが [電車|でんしゃ] が [好|す]き な ＿＿、 [弟|おとうと] は [駅|えき] の [名前|なまえ] を [全部|ぜんぶ] [覚|おぼ]えて います。 (だけ あって)
+  "n2-reasons/dake-atte#1d8lh26": ["だけ に", "だけ の こと は あって"],
+  // きれい な [写真|しゃしん] です ね。 さすが プロ ＿＿。 (だけ の こと は あります)
+  "n2-reasons/dake-atte#1xsnxcr": ["だけ あります", "だけ は あります"],
+  // きれい な [写真|しゃしん] だ ね。 さすが プロ ＿＿。 (だけ の こと は ある)
+  "n2-reasons/dake-atte#10cu411": ["だけ ある", "だけ は ある"],
+  // さすが [医者|いしゃ] ＿＿、 [森|もり]-さん は [薬|くすり] の [名前|なまえ] を よく [知|し]って います。 (だけ に)
+  "n2-reasons/dake-atte#1s0j8tb": ["だけ あって", "だけ の こと は あって"],
+  // さすが [医者|いしゃ] ＿＿、 [森|もり]-さん は [薬|くすり] の [名前|なまえ] を よく [知|し]って いる。 (だけ に)
+  "n2-reasons/dake-atte#11azri3": ["だけ あって", "だけ の こと は あって"],
+  // さすが [冬|ふゆ] の [北海道|ほっかいどう] ＿＿、 [朝|あさ] は とても [寒|さむ]い。 (だけ に)
+  "n2-reasons/dake-atte#60yy4s": ["だけ あって", "だけ の こと は あって"],
+  // さすが [冬|ふゆ] の [北海道|ほっかいどう] ＿＿、 [朝|あさ] は とても [寒|さむ]い です。 (だけ に)
+  "n2-reasons/dake-atte#kbk6m8": ["だけ あって", "だけ の こと は あって"],
+  // ＿＿ [東京|とうきょう] で [一番|いちばん] [高|たか]い [店|みせ] だ ね。 (さすが)
+  "n2-reasons/dake-atte#156aac5": ["さすが は", "やっぱり", "やはり"],
+  // [昨日|きのう] [飲|の]みすぎた ＿＿ か、 [頭|あたま] が [痛|いた]い です。 (せい)
+  "n2-reasons/bakari-ni#i1gnjh": ["から", "ため", "の"],
+  // [昨日|きのう] [飲|の]みすぎた ＿＿ か、 [頭|あたま] が [痛|いた]い。 (せい)
+  "n2-reasons/bakari-ni#4fe7db": ["から", "ため", "の"],
+  // [雨|あめ] の ＿＿ か、 [今日|きょう] は お[客|きゃく]さん が [少|すく]ない。 (せい)
+  "n2-reasons/bakari-ni#17mt84j": ["ため", "[影響|えいきょう]"],
+  // [雨|あめ] の ＿＿ か、 [今日|きょう] は お[客|きゃく]さん が [少|すく]ない です。 (せい)
+  "n2-reasons/bakari-ni#m6tvg1": ["ため", "[影響|えいきょう]"],
+  // [暑|あつ]い ＿＿ か、 [犬|いぬ] が ご[飯|はん] を [食|た]べない ん です。 (せい)
+  "n2-reasons/bakari-ni#bhv5ao": ["から", "ため", "の"],
+  // [暑|あつ]い ＿＿ か、 [犬|いぬ] が ご[飯|はん] を [食|た]べない ん だ。 (せい)
+  "n2-reasons/bakari-ni#5uv7n0": ["から", "ため", "の"],
+  // [最近|さいきん] [急|きゅう] に [寒|さむ]く なった ＿＿ か、 [風邪|かぜ] の [人|ひと] が [多|おお]い ね。 (せい)
+  "n2-reasons/bakari-ni#rxlbdw": ["から", "ため", "の"],
+  // [京都|きょうと] [旅行|りょこう] を ＿＿ に、 [日本語|にほんご] の [勉強|べんきょう] を [始|はじ]めました。 (きっかけ)
+  "n2-reasons/kikkake#v1xcce": ["[契機|けいき]", "[機|き]"],
+  // [京都|きょうと] [旅行|りょこう] を ＿＿ に、 [日本語|にほんご] の [勉強|べんきょう] を [始|はじ]めた。 (きっかけ)
+  "n2-reasons/kikkake#kki6kt": ["[契機|けいき]", "[機|き]"],
+  // [子供|こども] が [生|う]まれた の を ＿＿ に、 タバコ を やめた。 (きっかけ)
+  "n2-reasons/kikkake#1krlcaa": ["[契機|けいき]", "[機|き]"],
+  // [子供|こども] が [生|う]まれた の を ＿＿ に、 タバコ を やめました。 (きっかけ)
+  "n2-reasons/kikkake#fpldfh": ["[契機|けいき]", "[機|き]"],
+  // [地震|じしん] を ＿＿ に、 [建物|たてもの] に[関|かん]する [法律|ほうりつ] が [厳|きび]しく なった。 ([契機|けいき])
+  "n2-reasons/kikkake#smwd13": ["きっかけ", "[機|き]"],
+  // [地震|じしん] を ＿＿ に、 [建物|たてもの] に[関|かん]する [法律|ほうりつ] が [厳|きび]しく なりました。 ([契機|けいき])
+  "n2-reasons/kikkake#16o959b": ["きっかけ", "[機|き]"],
+  // [駅|えき] が できた の を ＿＿ に、 この [町|まち] は [大|おお]きく [変|か]わりました。 ([契機|けいき])
+  "n2-reasons/kikkake#1889pv5": ["きっかけ", "[機|き]"],
+  // [駅|えき] が できた の を ＿＿ に、 この [町|まち] は [大|おお]きく [変|か]わった。 ([契機|けいき])
+  "n2-reasons/kikkake#161s6zd": ["きっかけ", "[機|き]"],
+  // [結婚|けっこん] を ＿＿ に、 [彼|かれ] は [会社|かいしゃ] を [辞|や]めて [店|みせ] を [始|はじ]めた。 ([契機|けいき])
+  "n2-reasons/kikkake#jw89y4": ["きっかけ", "[機|き]"],
+  // [結婚|けっこん] を ＿＿ に、 [彼|かれ] は [会社|かいしゃ] を [辞|や]めて [店|みせ] を [始|はじ]めました。 ([契機|けいき])
+  "n2-reasons/kikkake#173fpyf": ["きっかけ", "[機|き]"],
+  // [事故|じこ] を ＿＿ として、 [会社|かいしゃ] は [運転|うんてん] の ルール を [変|か]えました。 ([契機|けいき])
+  "n2-reasons/kikkake#87m0or": ["きっかけ", "[機|き]"],
+  // [事故|じこ] を ＿＿ として、 [会社|かいしゃ] は [運転|うんてん] の ルール を [変|か]えた。 ([契機|けいき])
+  "n2-reasons/kikkake#xu07fk": ["きっかけ", "[機|き]"],
+  // [雪|ゆき] の [事故|じこ] を ＿＿ に、 [車|くるま] に [乗|の]らなく なった。 (きっかけ)
+  "n2-reasons/kikkake#122sbe9": ["[契機|けいき]", "[機|き]"],
+  // [高|たか]い ＿＿、 おいしい と は [限|かぎ]らない。 (からといって)
+  "n2-reasons/kara-to-itte#eb9y4d": ["から って"],
+  // [高|たか]い ＿＿、 おいしい と は [限|かぎ]りません。 (からといって)
+  "n2-reasons/kara-to-itte#1h6mr38": ["から って"],
+  // [日本人|にほんじん] だ ＿＿、 みんな [敬語|けいご] が [得意|とくい] な わけ で は ありません。 (からといって)
+  "n2-reasons/kara-to-itte#19e7a9c": ["から って"],
+  // [日本人|にほんじん] だ ＿＿、 みんな [敬語|けいご] が [得意|とくい] な わけ じゃ ない。 (からといって)
+  "n2-reasons/kara-to-itte#109a9rj": ["から って"],
+  // [忙|いそが]しい ＿＿、 [朝|あさ]ご[飯|はん] を [食|た]べない の は よくない よ。 (からといって)
+  "n2-reasons/kara-to-itte#kip236": ["から って"],
+  // [忙|いそが]しい ＿＿、 [朝|あさ]ご[飯|はん] を [食|た]べない の は よくない です よ。 (からといって)
+  "n2-reasons/kara-to-itte#e2lnke": ["から って"],
+  // [友達|ともだち] だ ＿＿、 [何|なん] でも [言|い]って いい わけ じゃ ない。 (から って)
+  "n2-reasons/kara-to-itte#19u88us": ["からといって"],
+  // [友達|ともだち] だ ＿＿、 [何|なん] でも [言|い]って いい わけ で は ありません。 (からといって)
+  "n2-reasons/kara-to-itte#wof5mn": ["から って"],
+  // [一度|いちど] [聞|き]いた だけ で は、 [分|わ]かった こと ＿＿。 (に は ならない)
+  "n2-reasons/kara-to-itte#wk1tqz": ["に ならない"],
+  // [一度|いちど] [聞|き]いた だけ で は、 [分|わ]かった こと ＿＿。 (に は なりません)
+  "n2-reasons/kara-to-itte#ui0uoi": ["に なりません", "に は ならない です", "に ならない です"],
+  // [謝|あやま]った からといって、 [許|ゆる]された こと ＿＿。 (に は なりません)
+  "n2-reasons/kara-to-itte#me853n": ["に なりません", "に は ならない です", "に ならない です"],
+  // [謝|あやま]った からといって、 [許|ゆる]された こと ＿＿。 (に は ならない)
+  "n2-reasons/kara-to-itte#10oaods": ["に ならない"],
+  // [机|つくえ] の [前|まえ] に [座|すわ]って いる だけ で は、 [勉強|べんきょう] した こと ＿＿ よ。 (に は なりません)
+  "n2-reasons/kara-to-itte#de3tsa": ["に なりません", "に は ならない です", "に ならない です"],
+  // [机|つくえ] の [前|まえ] に [座|すわ]って いる だけ で は、 [勉強|べんきょう] した こと ＿＿ よ。 (に は ならない)
+  "n2-reasons/kara-to-itte#1a1idij": ["に ならない"],
+  // [誰|だれ] も [見|み]て いなくて も、 ここ に [車|くるま] を [止|と]めて いい と いう こと ＿＿。 (に は ならない)
+  "n2-reasons/kara-to-itte#1bxjarz": ["に ならない"],
+  // [誰|だれ] も [見|み]て いなくて も、 ここ に [車|くるま] を [止|と]めて いい と いう こと ＿＿。 (に は なりません)
+  "n2-reasons/kara-to-itte#13ucuse": ["に なりません", "に は ならない です", "に ならない です"],
+  // [安|やす]い ＿＿、 [買|か]う わけ で は ない。 (からといって)
+  "n2-reasons/kara-to-itte#dung07": ["から って"],
+  // [日曜日|にちようび] だ ＿＿、 [昼|ひる] まで [寝|ね]て いて は だめ だ よ。 (からといって)
+  "n2-reasons/kara-to-itte#z7a0ay": ["から って"],
+  // [教科書|きょうかしょ] を [見|み]て いた だけ で は、 [勉強|べんきょう] した こと ＿＿ よ。 (に は ならない)
+  "n2-reasons/kara-to-itte#1vwlm3t": ["に ならない"],
+  // [一時間|いちじかん] [待|ま]った ＿＿ が ありました。 ここ の ラーメン は [最高|さいこう] です。 (かい)
+  "n2-reasons/kai-ga-aru#ycm2z7": ["[価値|かち]", "[意味|いみ]"],
+  // [一時間|いちじかん] [待|ま]った ＿＿ が あった。 ここ の ラーメン は [最高|さいこう] だ。 (かい)
+  "n2-reasons/kai-ga-aru#14674cl": ["[価値|かち]", "[意味|いみ]"],
+  // ここ まで [登|のぼ]って きた ＿＿ が ある [景色|けしき] だ ね。 (かい)
+  "n2-reasons/kai-ga-aru#evfiep": ["[価値|かち]", "[意味|いみ]"],
+  // ここ まで [登|のぼ]って きた ＿＿ が ある [景色|けしき] です ね。 (かい)
+  "n2-reasons/kai-ga-aru#vwkqb1": ["[価値|かち]", "[意味|いみ]"],
+  // [誰|だれ] も [食|た]べて くれない なら、 [作|つく]った ＿＿ が ない よ。 (かい)
+  "n2-reasons/kai-ga-aru#1p7g5eh": ["[意味|いみ]"],
+  // [誰|だれ] も [食|た]べて くれない なら、 [作|つく]った ＿＿ が ありません よ。 (かい)
+  "n2-reasons/kai-ga-aru#zwg5mp": ["[意味|いみ]"],
+  // ほんと だ。 [頑張|がんば]った ＿＿ が あった ね。 (かい)
+  "n2-reasons/kai-ga-aru#14uyohy": ["[価値|かち]", "[意味|いみ]"],
+  // いろいろ [言|い]いました が、 ＿＿、 お[金|かね] が [足|た]りない の です。 ([要|よう]するに)
+  "n2-reasons/connectors-so#q0kcy6": ["つまり", "[結局|けっきょく]"],
+  // いろいろ [言|い]った けど、 ＿＿、 お[金|かね] が [足|た]りない ん だ。 ([要|よう]するに)
+  "n2-reasons/connectors-so#1105r7x": ["つまり", "[結局|けっきょく]"],
+  // [忙|いそが]しい とか [遠|とお]い とか [言|い]って いる けど、 ＿＿、 [行|い]きたくない ん だ ね。 ([要|よう]するに)
+  "n2-reasons/connectors-so#w99ms7": ["つまり", "[結局|けっきょく]"],
+  // [忙|いそが]しい とか [遠|とお]い とか [言|い]って います けど、 ＿＿、 [行|い]きたくない ん です ね。 ([要|よう]するに)
+  "n2-reasons/connectors-so#18uc2lh": ["つまり", "[結局|けっきょく]"],
+  // [駅|えき] に [近|ちか]い し、 [広|ひろ]い し、 [家賃|やちん] も [安|やす]い。 ＿＿、 とても いい [部屋|へや] だ。 ([要|よう]するに)
+  "n2-reasons/connectors-so#6ofce4": ["つまり"],
+  // [駅|えき] に [近|ちか]い し、 [広|ひろ]い し、 [家賃|やちん] も [安|やす]い です。 ＿＿、 とても いい [部屋|へや] です。 ([要|よう]するに)
+  "n2-reasons/connectors-so#4k6b0c": ["つまり"],
+  // [話|はなし] は [長|なが]かった が、 ＿＿、 [彼|かれ] は [仕事|しごと] を [辞|や]めたい の だ。 ([要|よう]するに)
+  "n2-reasons/connectors-so#1fxgb6": ["つまり", "[結局|けっきょく]"],
+  // [話|はなし] は [長|なが]かった です が、 ＿＿、 [彼|かれ] は [仕事|しごと] を [辞|や]めたい の です。 ([要|よう]するに)
+  "n2-reasons/connectors-so#1aesd0o": ["つまり", "[結局|けっきょく]"],
+  // [車|くるま] が あります ね。 ＿＿、 お[父|とう]さん は もう [帰|かえ]って いる ん です ね。 (と いう こと は)
+  "n2-reasons/connectors-so#7fc2ma": ["って こと は", "つまり", "そう する と", "と する と", "と なる と", "じゃあ", "それ なら", "じゃ", "では", "それ じゃ", "それ では", "なら"],
+  // [車|くるま] が ある ね。 ＿＿、 お[父|とう]さん は もう [帰|かえ]って いる ん だ ね。 (と いう こと は)
+  "n2-reasons/connectors-so#1kcb7b2": ["って こと は", "つまり", "そう する と", "と する と", "と なる と", "じゃあ", "それ なら", "じゃ", "では", "それ じゃ", "それ では", "なら"],
+  // [今日|きょう] は [十日|とおか] です。 ＿＿、 [試験|しけん] は もう [来週|らいしゅう] です ね。 (と いう こと は)
+  "n2-reasons/connectors-so#l2jfrc": ["って こと は", "つまり", "そう する と", "と する と", "と なる と", "じゃあ", "それ なら", "じゃ", "では", "それ じゃ", "それ では", "なら"],
+  // [今日|きょう] は [十日|とおか] だ。 ＿＿、 [試験|しけん] は もう [来週|らいしゅう] だ ね。 (と いう こと は)
+  "n2-reasons/connectors-so#95ud6e": ["って こと は", "つまり", "そう する と", "と する と", "と なる と", "じゃあ", "それ なら", "じゃ", "では", "それ じゃ", "それ では", "なら"],
+  // [兄|あに] も [姉|あね] も [来|こ]られない。 ＿＿、 [私|わたし]たち [二人|ふたり] だけ だ ね。 (と いう こと は)
+  "n2-reasons/connectors-so#hngm30": ["って こと は", "つまり", "そう する と", "と する と", "と なる と", "じゃあ", "それ なら", "じゃ", "では", "それ じゃ", "それ では", "なら"],
+  // [兄|あに] も [姉|あね] も [来|こ]られません。 ＿＿、 [私|わたし]たち [二人|ふたり] だけ です ね。 (と いう こと は)
+  "n2-reasons/connectors-so#1tmq6fi": ["って こと は", "つまり", "そう する と", "と する と", "と なる と", "じゃあ", "それ なら", "じゃ", "では", "それ じゃ", "それ では", "なら"],
+  // この [時計|とけい] は [五分|ごふん] [遅|おく]れて いる。 ＿＿、 バス は もう [出|で]た ん だ。 (と いう こと は)
+  "n2-reasons/connectors-so#19mfwsz": ["って こと は", "つまり", "そう する と", "と する と", "と なる と", "じゃあ", "それ なら", "じゃ", "では", "それ じゃ", "それ では", "なら"],
+  // この [時計|とけい] は [五分|ごふん] [遅|おく]れて います。 ＿＿、 バス は もう [出|で]た ん です。 (と いう こと は)
+  "n2-reasons/connectors-so#1h9ruut": ["って こと は", "つまり", "そう する と", "と する と", "と なる と", "じゃあ", "それ なら", "じゃ", "では", "それ じゃ", "それ では", "なら"],
+  // ＿＿、 [会議|かいぎ] は まだ [始|はじ]まらない の？ (と いう こと は)
+  "n2-reasons/connectors-so#1mw6mx2": ["って こと は", "つまり", "そう する と", "と する と", "と なる と", "じゃあ", "それ なら", "じゃ", "では", "それ じゃ", "それ では", "なら"],
+  // ＿＿、 コーヒー を [飲|の]む [時間|じかん] が ある って こと だ ね。 ([要|よう]するに)
+  "n2-reasons/connectors-so#3bz3kq": ["つまり", "[結局|けっきょく]"],
+  // [毎日|まいにち] [練習|れんしゅう] した ＿＿ が あって、 [大会|たいかい] で [勝|か]てた。 (かい)
+  "n2-reasons/kai-ga-aru#ux3gov": ["[成果|せいか]"],
+  // [毎日|まいにち] [練習|れんしゅう] した ＿＿ が あって、 [大会|たいかい] で [勝|か]てました。 (かい)
+  "n2-reasons/kai-ga-aru#ok1zww": ["[成果|せいか]"],
+  // [努力|どりょく] の ＿＿ が あって、 [夢|ゆめ] だった [会社|かいしゃ] に [入|はい]れました。 (かい)
+  "n2-reasons/kai-ga-aru#rlbblt": ["[成果|せいか]"],
+  // [努力|どりょく] の ＿＿ が あって、 [夢|ゆめ] だった [会社|かいしゃ] に [入|はい]れた。 (かい)
+  "n2-reasons/kai-ga-aru#s9grpy": ["[成果|せいか]"],
+  // [夜|よる] [遅|おそ]く まで [勉強|べんきょう] した ＿＿ が あって、 [合格|ごうかく] できた。 (かい)
+  "n2-reasons/kai-ga-aru#i42qh6": ["[成果|せいか]"],
+  // [薬|くすり] を [飲|の]んだ ＿＿ も なく、 [熱|ねつ] が [下|さ]がりません でした。 (かい)
+  "n2-reasons/kai-ga-aru#17ucwme": ["[効果|こうか]"],
+  // [薬|くすり] を [飲|の]んだ ＿＿ も なく、 [熱|ねつ] が [下|さ]がらなかった。 (かい)
+  "n2-reasons/kai-ga-aru#httacp": ["[効果|こうか]"],
+  // ＿＿ [田中|たなか]-さん、 よく [知|し]って います ね。 (さすが)
+  "n2-reasons/dake-atte#1n3ci74": ["さすが は", "やっぱり", "やはり"],
+  // ＿＿ [田中|たなか]-さん、 よく [知|し]って いる ね。 (さすが)
+  "n2-reasons/dake-atte#t421q0": ["さすが は", "やっぱり", "やはり"],
 };

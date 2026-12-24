@@ -36,11 +36,11 @@ describe("the cloze builder", () => {
     }
     expect({ cards: CARDS.length, ...reasons }).toMatchInlineSnapshot(`
       {
-        "by hand": 642,
-        "cards": 2513,
+        "by hand": 752,
+        "cards": 2659,
         "highlight covers most of the line": 53,
         "kana lesson": 58,
-        "pair line: the other side fits the same gap": 235,
+        "pair line: the other side fits the same gap": 239,
         "several highlights": 25,
       }
     `);

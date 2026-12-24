@@ -112,13 +112,13 @@ export const BATCH_01: Word[] = [
   x("1549660", "[利用|りよう]", "noun", "use, utilisation (する: to use)", "everyday"),
   // moved to the lessons (n4-plans/made-ni-aida): 1338180 [出|だ]す
   x("1577120", "なぜ", "adverb", "why", "language"),
-  x("1587850", "いろいろ", "na-adj", "various, all sorts of", "everyday"),
+  // moved to the lessons (n2-reasons/connectors-so): 1587850 いろいろ
   // moved to the lessons (n5-essentials/naide-kudasai): 1519210 [忘|わす]れる
   x("1313830", "[事件|じけん]", "noun", "incident, case, event", "everyday"),
   x("1497190", "[普通|ふつう]", "noun", "normal, ordinary, regular", "everyday"),
   x("2022640", "[番|ばん]", "noun", "number; turn", "numbers"),
   x("1197390", "[画像|がぞう]", "noun", "image, picture", "hobbies"),
-  x("1293850", "[最高|さいこう]", "noun", "best, the greatest; highest", "feelings"),
+  // moved to the lessons (n2-reasons/kai-ga-aru): 1293850 [最高|さいこう]
   x("1345140", "[女子|じょし]", "noun", "girl, woman (school use)", "people"),
   x("1356730", "[状態|じょうたい]", "noun", "state, condition", "everyday"),
   x("1386840", "[絶対|ぜったい]", "adverb", "absolutely, definitely; absolute", "everyday"),

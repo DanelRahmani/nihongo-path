@@ -20,6 +20,7 @@
 様子 | ようす | (label: no romaji)
 態度 | たいど | (label: no romaji)
 補足 | ほそく | (label: no romaji)
+原因 | げんいん | (label: no romaji)
 
 ## kinds
 基本 | きほん | (label: no romaji)
@@ -7417,6 +7418,497 @@
 引っ越したと同時に冷蔵庫を買った。 | ひっこした と どうじ に れいぞうこ を かった。 | hikkoshita to douji ni reizouko o katta.
 引っ越しをしたと同時に冷蔵庫を買った。 | ひっこし を した と どうじ に れいぞうこ を かった。 | hikkoshi o shita to douji ni reizouko o katta.
 引っ越しをすると同時に冷蔵庫を買った。 | ひっこし を する と どうじ に れいぞうこ を かった。 | hikkoshi o suru to douji ni reizouko o katta.
+
+## n2-reasons/kara-ni-wa
+からには・以上は | からには・いじょうは | (label: no romaji)
+約束したからには | やくそく した から に は | yakusoku shita kara ni wa
+決めた以上は | きめた いじょう は | kimeta ijou wa
+こうなった上は | こう なった うえ は | kou natta ue wa
+学生であるからには | がくせい で ある から に は | gakusei de aru kara ni wa
+プロである以上 | プロ で ある いじょう | puro de aru ijou
+約束したからには、守らなければならない。 | やくそく した から に は、 まもらなければ ならない。 | yakusoku shita kara ni wa, mamoranakereba naranai.
+約束したからには、守らなければなりません。 | やくそく した から に は、 まもらなければ なりません。 | yakusoku shita kara ni wa, mamoranakereba narimasen.
+試合に出るからには、必ず勝ちたいです。 | しあい に でる から に は、 かならず かちたい です。 | shiai ni deru kara ni wa, kanarazu kachitai desu.
+試合に出るからには、必ず勝ちたい。 | しあい に でる から に は、 かならず かちたい。 | shiai ni deru kara ni wa, kanarazu kachitai.
+北海道に来たからには、おいしい魚を食べないといけませんね。 | ほっかいどう に きた から に は、 おいしい さかな を たべない と いけません ね。 | hokkaidou ni kita kara ni wa, oishii sakana o tabenai to ikemasen ne.
+北海道に来たからには、おいしい魚を食べないといけないね。 | ほっかいどう に きた から に は、 おいしい さかな を たべない と いけない ね。 | hokkaidou ni kita kara ni wa, oishii sakana o tabenai to ikenai ne.
+やると言ったからには、最後までやります。 | やる と いった から に は、 さいご まで やります。 | yaru to itta kara ni wa, saigo made yarimasu.
+やると言ったからには、最後までやるよ。 | やる と いった から に は、 さいご まで やる よ。 | yaru to itta kara ni wa, saigo made yaru yo.
+学生であるからには、勉強を一番に考えるべきだ。 | がくせい で ある から に は、 べんきょう を いちばん に かんがえる べき だ。 | gakusei de aru kara ni wa, benkyou o ichiban ni kangaeru beki da.
+学生であるからには、勉強を一番に考えるべきです。 | がくせい で ある から に は、 べんきょう を いちばん に かんがえる べき です。 | gakusei de aru kara ni wa, benkyou o ichiban ni kangaeru beki desu.
+会社のお金を使う以上は、レポートを出さなければなりません。 | かいしゃ の おかね を つかう いじょう は、 レポート を ださなければ なりません。 | kaisha no okane o tsukau ijou wa, repooto o dasanakereba narimasen.
+会社のお金を使う以上は、レポートを出さなければならない。 | かいしゃ の おかね を つかう いじょう は、 レポート を ださなければ ならない。 | kaisha no okane o tsukau ijou wa, repooto o dasanakereba naranai.
+二人で決めた以上は、もう文句は言えない。 | ふたり で きめた いじょう は、 もう もんく は いえない。 | futari de kimeta ijou wa, mou monku wa ienai.
+二人で決めた以上は、もう文句は言えません。 | ふたり で きめた いじょう は、 もう もんく は いえません。 | futari de kimeta ijou wa, mou monku wa iemasen.
+みなさんの意見を聞いた以上は、計画を変えるつもりです。 | みなさん の いけん を きいた いじょう は、 けいかく を かえる つもり です。 | minasan no iken o kiita ijou wa, keikaku o kaeru tsumori desu.
+みんなの意見を聞いた以上は、計画を変えるつもりだ。 | みんな の いけん を きいた いじょう は、 けいかく を かえる つもり だ。 | minna no iken o kiita ijou wa, keikaku o kaeru tsumori da.
+プロである以上、同じ失敗は許されない。 | プロ で ある いじょう、 おなじ しっぱい は ゆるされない。 | puro de aru ijou, onaji shippai wa yurusarenai.
+プロである以上、同じ失敗は許されません。 | プロ で ある いじょう、 おなじ しっぱい は ゆるされません。 | puro de aru ijou, onaji shippai wa yurusaremasen.
+こうなった上は、みんなで頑張るしかない。 | こう なった うえ は、 みんな で がんばる しか ない。 | kou natta ue wa, minna de ganbaru shika nai.
+こうなった上は、みんなで頑張るしかありません。 | こう なった うえ は、 みんな で がんばる しか ありません。 | kou natta ue wa, minna de ganbaru shika arimasen.
+社長が決めた上は、すぐに準備を始めなければなりません。 | しゃちょう が きめた うえ は、 すぐ に じゅんび を はじめなければ なりません。 | shachou ga kimeta ue wa, sugu ni junbi o hajimenakereba narimasen.
+社長が決めた上は、すぐに準備を始めなければならない。 | しゃちょう が きめた うえ は、 すぐ に じゅんび を はじめなければ ならない。 | shachou ga kimeta ue wa, sugu ni junbi o hajimenakereba naranai.
+本当のことを知られた上は、全部話します。 | ほんとう の こと を しられた うえ は、 ぜんぶ はなします。 | hontou no koto o shirareta ue wa, zenbu hanashimasu.
+本当のことを知られた上は、全部話す。 | ほんとう の こと を しられた うえ は、 ぜんぶ はなす。 | hontou no koto o shirareta ue wa, zenbu hanasu.
+代表に選ばれた上は、必ずいい結果を出します。 | だいひょう に えらばれた うえ は、 かならず いい けっか を だします。 | daihyou ni erabareta ue wa, kanarazu ii kekka o dashimasu.
+日本に来たから、日本語が上手になった。 | にほん に きた から、 にほんご が じょうず に なった。 | nihon ni kita kara, nihongo ga jouzu ni natta.
+日本に来たからには、日本語が上手になりたい。 | にほん に きた から に は、 にほんご が じょうず に なりたい。 | nihon ni kita kara ni wa, nihongo ga jouzu ni naritai.
+マラソン、本当に出るの？ | マラソン、 ほんとう に でる の？ | marason, hontou ni deru no?
+うん。もう申し込んだからには、走るしかないよ。 | うん。 もう もうしこんだ から に は、 はしる しか ない よ。 | un. mou moushikonda kara ni wa, hashiru shika nai yo.
+じゃあ、毎朝練習しないとね。 | じゃあ、 まいあさ れんしゅう しない と ね。 | jaa, maiasa renshuu shinai to ne.
+明日からね。 | あした から ね。 | ashita kara ne.
+始めたからには | はじめた から に は | hajimeta kara ni wa
+借りた以上は | かりた いじょう は | karita ijou wa
+借りている以上は | かりて いる いじょう は | karite iru ijou wa
+借りた以上 | かりた いじょう | karita ijou
+借りている以上 | かりて いる いじょう | karite iru ijou
+から | から | kara
+親であるからには | おや で ある から に は | oya de aru kara ni wa
+チームに入った以上は、ルールを守ってください。 | チーム に はいった いじょう は、 ルール を まもって ください。 | chiimu ni haitta ijou wa, ruuru o mamotte kudasai.
+チームに入った以上、ルールを守ってください。 | チーム に はいった いじょう、 ルール を まもって ください。 | chiimu ni haitta ijou, ruuru o mamotte kudasai.
+チームに入っている以上は、ルールを守ってください。 | チーム に はいって いる いじょう は、 ルール を まもって ください。 | chiimu ni haitte iru ijou wa, ruuru o mamotte kudasai.
+チームに入っている以上、ルールを守ってください。 | チーム に はいって いる いじょう、 ルール を まもって ください。 | chiimu ni haitte iru ijou, ruuru o mamotte kudasai.
+
+## n2-reasons/mono-dakara
+ものだから・もん | ものだから・もん | (label: no romaji)
+混んでいたものだから | こんで いた もの だ から | konde ita mono da kara
+知らなかったもん | しらなかった もん | shiranakatta mon
+悪いもので | わるい もの で | warui mono de
+眠いもん | ねむい もん | nemui mon
+好きなものだから | すき な もの だ から | suki na mono da kara
+好きだもん | すき だ もん | suki da mon
+初めてなものですから | はじめて な もの です から | hajimete na mono desu kara
+休みだもん | やすみ だ もん | yasumi da mon
+道が混んでいたものですから、遅れてしまいました。 | みち が こんで いた もの です から、 おくれて しまいました。 | michi ga konde ita mono desu kara, okurete shimaimashita.
+道が混んでいたものだから、遅れてしまった。 | みち が こんで いた もの だ から、 おくれて しまった。 | michi ga konde ita mono da kara, okurete shimatta.
+とても安かったものだから、三つも買ってしまった。 | とても やすかった もの だ から、 みっつ も かって しまった。 | totemo yasukatta mono da kara, mittsu mo katte shimatta.
+とても安かったものですから、三つも買ってしまいました。 | とても やすかった もの です から、 みっつ も かって しまいました。 | totemo yasukatta mono desu kara, mittsu mo katte shimaimashita.
+猫が好きなものだから、また写真を撮ってしまった。 | ねこ が すき な もの だ から、 また しゃしん を とって しまった。 | neko ga suki na mono da kara, mata shashin o totte shimatta.
+猫が好きなものですから、また写真を撮ってしまいました。 | ねこ が すき な もの です から、 また しゃしん を とって しまいました。 | neko ga suki na mono desu kara, mata shashin o totte shimaimashita.
+日本は初めてなものですから、まだ何も分かりません。 | にほん は はじめて な もの です から、 まだ なに も わかりません。 | nihon wa hajimete na mono desu kara, mada nani mo wakarimasen.
+日本は初めてなものだから、まだ何も分からない。 | にほん は はじめて な もの だ から、 まだ なに も わからない。 | nihon wa hajimete na mono da kara, mada nani mo wakaranai.
+風邪を引いていたもので、電話に出られませんでした。 | かぜ を ひいて いた もの で、 でんわ に でられません でした。 | kaze o hiite ita mono de, denwa ni deraremasen deshita.
+風邪を引いていたもので、電話に出られなかった。 | かぜ を ひいて いた もの で、 でんわ に でられなかった。 | kaze o hiite ita mono de, denwa ni derarenakatta.
+急いでいたもので、挨拶もしないで帰ってしまいました。 | いそいで いた もの で、 あいさつ も しないで かえって しまいました。 | isoide ita mono de, aisatsu mo shinaide kaette shimaimashita.
+急いでいたもので、挨拶もしないで帰ってしまった。 | いそいで いた もの で、 あいさつ も しないで かえって しまった。 | isoide ita mono de, aisatsu mo shinaide kaette shimatta.
+すみません、目が悪いもので、よく見えないんです。 | すみません、 め が わるい もの で、 よく みえない ん です。 | sumimasen, me ga warui mono de, yoku mienai n desu.
+ごめん、目が悪いもので、よく見えないんだ。 | ごめん、 め が わるい もの で、 よく みえない ん だ。 | gomen, me ga warui mono de, yoku mienai n da.
+すみません、仕事がなかなか終わらなかったもので… | すみません、 しごと が なかなか おわらなかった もの で… | sumimasen, shigoto ga nakanaka owaranakatta mono de...
+だって、まだ眠いもん。 | だって、 まだ ねむい もん。 | datte, mada nemui mon.
+今日は行かないよ。雨が降っているもん。 | きょう は いかない よ。 あめ が ふって いる もん。 | kyou wa ikanai yo. ame ga futte iru mon.
+だって、誰も教えてくれなかったんだもん。 | だって、 だれ も おしえて くれなかった ん だ もん。 | datte, dare mo oshiete kurenakatta n da mon.
+一人でできるよ。もう子供じゃないもん。 | ひとり で できる よ。 もう こども じゃ ない もん。 | hitori de dekiru yo. mou kodomo ja nai mon.
+彼女は上手だよ。毎日練習しているもの。 | かのじょ は じょうず だ よ。 まいにち れんしゅう して いる もの。 | kanojo wa jouzu da yo. mainichi renshuu shite iru mono.
+子供が熱を出したから、会社を休みました。 | こども が ねつ を だした から、 かいしゃ を やすみました。 | kodomo ga netsu o dashita kara, kaisha o yasumimashita.
+子供が熱を出したものですから、会社を休みました。 | こども が ねつ を だした もの です から、 かいしゃ を やすみました。 | kodomo ga netsu o dashita mono desu kara, kaisha o yasumimashita.
+まだゲームをしているの？宿題は？ | まだ ゲーム を して いる の？ しゅくだい は？ | mada geemu o shite iru no? shukudai wa?
+だって、今日はないもん。 | だって、 きょう は ない もん。 | datte, kyou wa nai mon.
+本当？ | ほんとう？ | hontou?
+あ、一つだけあった。 | あ、 ひとつ だけ あった。 | a, hitotsu dake atta.
+壊れたものですから | こわれた もの です から | kowareta mono desu kara
+壊れてしまったものですから | こわれて しまった もの です から | kowarete shimatta mono desu kara
+壊れていたものですから | こわれて いた もの です から | kowarete ita mono desu kara
+壊れたもんですから | こわれた もん です から | kowareta mon desu kara
+壊れてしまったもんですから | こわれて しまった もん です から | kowarete shimatta mon desu kara
+壊れちゃったものですから | こわれちゃった もの です から | kowarechatta mono desu kara
+遠いもので | とおい もの で | tooi mono de
+遠いもんで | とおい もん で | tooi mon de
+嫌いだもん | きらい だ もん | kirai da mon
+嫌いなんだもん | きらい なん だ もん | kirai nan da mon
+嫌いだもの | きらい だ もの | kirai da mono
+嫌いなんだもの | きらい なん だ もの | kirai nan da mono
+から | から | kara
+初めての発表なもので、緊張しています。 | はじめて の はっぴょう な もの で、 きんちょう して います。 | hajimete no happyou na mono de, kinchou shite imasu.
+初めての発表なもんで、緊張しています。 | はじめて の はっぴょう な もん で、 きんちょう して います。 | hajimete no happyou na mon de, kinchou shite imasu.
+
+## n2-reasons/koto-dakara
+〜のことだから | 〜のことだから | (label: no romaji)
+父のことだから | ちち の こと だ から | chichi no koto da kara
+優しい先生のことですから | やさしい せんせい の こと です から | yasashii sensei no koto desu kara
+あの店のことだから | あの みせ の こと だ から | ano mise no koto da kara
+父のことだから、また傘を忘れたんだろう。 | ちち の こと だ から、 また かさ を わすれた ん だろう。 | chichi no koto da kara, mata kasa o wasureta n darou.
+父のことですから、また傘を忘れたんでしょう。 | ちち の こと です から、 また かさ を わすれた ん でしょう。 | chichi no koto desu kara, mata kasa o wasureta n deshou.
+真面目な彼女のことですから、きっともう終わっているでしょう。 | まじめ な かのじょ の こと です から、 きっと もう おわって いる でしょう。 | majime na kanojo no koto desu kara, kitto mou owatte iru deshou.
+真面目な彼女のことだから、きっともう終わっているだろう。 | まじめ な かのじょ の こと だ から、 きっと もう おわって いる だろう。 | majime na kanojo no koto da kara, kitto mou owatte iru darou.
+優しい森先生のことだから、許してくれると思うよ。 | やさしい もりせんせい の こと だ から、 ゆるして くれる と おもう よ。 | yasashii mori-sensei no koto da kara, yurushite kureru to omou yo.
+優しい森先生のことですから、許してくれると思いますよ。 | やさしい もりせんせい の こと です から、 ゆるして くれる と おもいます よ。 | yasashii mori-sensei no koto desu kara, yurushite kureru to omoimasu yo.
+あの二人のことですから、今もどこかで話しているでしょう。 | あの ふたり の こと です から、 いま も どこ か で はなして いる でしょう。 | ano futari no koto desu kara, ima mo doko ka de hanashite iru deshou.
+あの二人のことだから、今もどこかで話しているだろう。 | あの ふたり の こと だ から、 いま も どこ か で はなして いる だろう。 | ano futari no koto da kara, ima mo doko ka de hanashite iru darou.
+いつも混んでいるあの店のことだから、予約したほうがいいよ。 | いつも こんで いる あの みせ の こと だ から、 よやく した ほう が いい よ。 | itsumo konde iru ano mise no koto da kara, yoyaku shita hou ga ii yo.
+いつも混んでいるあの店のことですから、予約したほうがいいですよ。 | いつも こんで いる あの みせ の こと です から、 よやく した ほう が いい です よ。 | itsumo konde iru ano mise no koto desu kara, yoyaku shita hou ga ii desu yo.
+あの強いチームのことだから、今年も勝つに違いない。 | あの つよい チーム の こと だ から、 ことし も かつ に ちがい ない。 | ano tsuyoi chiimu no koto da kara, kotoshi mo katsu ni chigai nai.
+あの強いチームのことですから、今年も勝つに違いありません。 | あの つよい チーム の こと です から、 ことし も かつ に ちがい ありません。 | ano tsuyoi chiimu no koto desu kara, kotoshi mo katsu ni chigai arimasen.
+彼のことだから、もう駅に着いているだろう。 | かれ の こと だ から、 もう えき に ついて いる だろう。 | kare no koto da kara, mou eki ni tsuite iru darou.
+靴がないことから、もう出かけたと分かった。 | くつ が ない こと から、 もう でかけた と わかった。 | kutsu ga nai koto kara, mou dekaketa to wakatta.
+健太くん、遅いね。 | けんたくん、 おそい ね。 | kenta-kun, osoi ne.
+健太くんのことだから、まだ寝ているんじゃない？ | けんたくん の こと だ から、 まだ ねて いる ん じゃ ない？ | kenta-kun no koto da kara, mada nete iru n ja nai?
+電話してみる？ | でんわ して みる？ | denwa shite miru?
+うん。たぶん出ないけどね。 | うん。 たぶん でない けど ね。 | un. tabun denai kedo ne.
+妹のことだから | いもうと の こと だ から | imouto no koto da kara
+私の妹のことだから | わたし の いもうと の こと だ から | watashi no imouto no koto da kara
+うちの妹のことだから | うち の いもうと の こと だ から | uchi no imouto no koto da kara
+あの人のことですから | あの ひと の こと です から | ano hito no koto desu kara
+ことから | こと から | koto kara
+の | の | no
+祖母のことだから、また作りすぎただろう。 | そぼ の こと だ から、 また つくりすぎた だろう。 | sobo no koto da kara, mata tsukurisugita darou.
+
+## n2-reasons/dake-atte
+さすが・だけあって | さすが・だけあって | (label: no romaji)
+住んでいただけあって | すんで いた だけ あって | sunde ita dake atte
+高いだけのことはある | たかい だけ の こと は ある | takai dake no koto wa aru
+好きなだけあって | すき な だけ あって | suki na dake atte
+医者だけに | いしゃ だけ に | isha dake ni
+さすがプロ | さすが プロ | sasuga puro
+さすがプロですね。歌がとても上手です。 | さすが プロ です ね。 うた が とても じょうず です。 | sasuga puro desu ne. uta ga totemo jouzu desu.
+さすがプロだね。歌がとても上手だ。 | さすが プロ だ ね。 うた が とても じょうず だ。 | sasuga puro da ne. uta ga totemo jouzu da.
+さすが田中さん、よく知っていますね。 | さすが たなかさん、 よく しって います ね。 | sasuga tanaka-san, yoku shitte imasu ne.
+さすが田中さん、よく知っているね。 | さすが たなかさん、 よく しって いる ね。 | sasuga tanaka-san, yoku shitte iru ne.
+速い！さすが日本の電車だね。 | はやい！ さすが にほん の でんしゃ だ ね。 | hayai! sasuga nihon no densha da ne.
+速いですね！さすが日本の電車ですね。 | はやい です ね！ さすが にほん の でんしゃ です ね。 | hayai desu ne! sasuga nihon no densha desu ne.
+十時間も歩いて、さすがに疲れました。 | じゅうじかん も あるいて、 さすが に つかれました。 | juujikan mo aruite, sasuga ni tsukaremashita.
+十時間も歩いて、さすがに疲れた。 | じゅうじかん も あるいて、 さすが に つかれた。 | juujikan mo aruite, sasuga ni tsukareta.
+さすが高いだけあって、このかばんは軽くて使いやすいです。 | さすが たかい だけ あって、 この かばん は かるくて つかいやすい です。 | sasuga takai dake atte, kono kaban wa karukute tsukaiyasui desu.
+さすが高いだけあって、このかばんは軽くて使いやすい。 | さすが たかい だけ あって、 この かばん は かるくて つかいやすい。 | sasuga takai dake atte, kono kaban wa karukute tsukaiyasui.
+さすが十年も日本に住んでいただけあって、彼は日本語が上手だ。 | さすが じゅうねん も にほん に すんで いた だけ あって、 かれ は にほんご が じょうず だ。 | sasuga juunen mo nihon ni sunde ita dake atte, kare wa nihongo ga jouzu da.
+さすが十年も日本に住んでいただけあって、彼は日本語が上手です。 | さすが じゅうねん も にほん に すんで いた だけ あって、 かれ は にほんご が じょうず です。 | sasuga juunen mo nihon ni sunde ita dake atte, kare wa nihongo ga jouzu desu.
+京都で一番有名なお寺だけあって、いつも人がいっぱいです。 | きょうと で いちばん ゆうめい な おてら だけ あって、 いつも ひと が いっぱい です。 | kyouto de ichiban yuumei na otera dake atte, itsumo hito ga ippai desu.
+京都で一番有名なお寺だけあって、いつも人がいっぱいだ。 | きょうと で いちばん ゆうめい な おてら だけ あって、 いつも ひと が いっぱい だ。 | kyouto de ichiban yuumei na otera dake atte, itsumo hito ga ippai da.
+さすが電車が好きなだけあって、弟は駅の名前を全部覚えている。 | さすが でんしゃ が すき な だけ あって、 おとうと は えき の なまえ を ぜんぶ おぼえて いる。 | sasuga densha ga suki na dake atte, otouto wa eki no namae o zenbu oboete iru.
+さすが電車が好きなだけあって、弟は駅の名前を全部覚えています。 | さすが でんしゃ が すき な だけ あって、 おとうと は えき の なまえ を ぜんぶ おぼえて います。 | sasuga densha ga suki na dake atte, otouto wa eki no namae o zenbu oboete imasu.
+静かできれいだし、このホテルは高いだけのことはあるね。 | しずか で きれい だ し、 この ホテル は たかい だけ の こと は ある ね。 | shizuka de kirei da shi, kono hoteru wa takai dake no koto wa aru ne.
+静かできれいですし、このホテルは高いだけのことはありますね。 | しずか で きれい です し、 この ホテル は たかい だけ の こと は あります ね。 | shizuka de kirei desu shi, kono hoteru wa takai dake no koto wa arimasu ne.
+彼女の英語は素晴らしい。イギリスに留学しただけのことはある。 | かのじょ の えいご は すばらしい。 イギリス に りゅうがく した だけ の こと は ある。 | kanojo no eigo wa subarashii. igirisu ni ryuugaku shita dake no koto wa aru.
+彼女の英語は素晴らしいです。イギリスに留学しただけのことはあります。 | かのじょ の えいご は すばらしい です。 イギリス に りゅうがく した だけ の こと は あります。 | kanojo no eigo wa subarashii desu. igirisu ni ryuugaku shita dake no koto wa arimasu.
+きれいな写真ですね。さすがプロだけのことはあります。 | きれい な しゃしん です ね。 さすが プロ だけ の こと は あります。 | kirei na shashin desu ne. sasuga puro dake no koto wa arimasu.
+きれいな写真だね。さすがプロだけのことはある。 | きれい な しゃしん だ ね。 さすが プロ だけ の こと は ある。 | kirei na shashin da ne. sasuga puro dake no koto wa aru.
+ここのラーメン、おいしいね。有名なだけのことはあるよ。 | ここ の ラーメン、 おいしい ね。 ゆうめい な だけ の こと は ある よ。 | koko no raamen, oishii ne. yuumei na dake no koto wa aru yo.
+ここのラーメン、おいしいですね。有名なだけのことはありますよ。 | ここ の ラーメン、 おいしい です ね。 ゆうめい な だけ の こと は あります よ。 | koko no raamen, oishii desu ne. yuumei na dake no koto wa arimasu yo.
+さすが医者だけに、森さんは薬の名前をよく知っています。 | さすが いしゃ だけ に、 もりさん は くすり の なまえ を よく しって います。 | sasuga isha dake ni, mori-san wa kusuri no namae o yoku shitte imasu.
+さすが医者だけに、森さんは薬の名前をよく知っている。 | さすが いしゃ だけ に、 もりさん は くすり の なまえ を よく しって いる。 | sasuga isha dake ni, mori-san wa kusuri no namae o yoku shitte iru.
+さすが冬の北海道だけに、朝はとても寒い。 | さすが ふゆ の ほっかいどう だけ に、 あさ は とても さむい。 | sasuga fuyu no hokkaidou dake ni, asa wa totemo samui.
+さすが冬の北海道だけに、朝はとても寒いです。 | さすが ふゆ の ほっかいどう だけ に、 あさ は とても さむい です。 | sasuga fuyu no hokkaidou dake ni, asa wa totemo samui desu.
+週末だけに、映画館は混んでいた。 | しゅうまつ だけ に、 えいがかん は こんで いた。 | shuumatsu dake ni, eigakan wa konde ita.
+週末だけに、映画館は混んでいました。 | しゅうまつ だけ に、 えいがかん は こんで いました。 | shuumatsu dake ni, eigakan wa konde imashita.
+急な話だけに、みんな困っています。 | きゅう な はなし だけ に、 みんな こまって います。 | kyuu na hanashi dake ni, minna komatte imasu.
+急な話だけに、みんな困っている。 | きゅう な はなし だけ に、 みんな こまって いる。 | kyuu na hanashi dake ni, minna komatte iru.
+期待していただけに、負けたのはとても残念だ。 | きたい して いた だけ に、 まけた の は とても ざんねん だ。 | kitai shite ita dake ni, maketa no wa totemo zannen da.
+期待していただけに、負けたのはとても残念です。 | きたい して いた だけ に、 まけた の は とても ざんねん です。 | kitai shite ita dake ni, maketa no wa totemo zannen desu.
+何度も失敗しただけに、合格できて本当にうれしいです。 | なんど も しっぱい した だけ に、 ごうかく できて ほんとう に うれしい です。 | nando mo shippai shita dake ni, goukaku dekite hontou ni ureshii desu.
+何度も失敗しただけに、合格できて本当にうれしい。 | なんど も しっぱい した だけ に、 ごうかく できて ほんとう に うれしい。 | nando mo shippai shita dake ni, goukaku dekite hontou ni ureshii.
+いつも元気な人だけに、入院したと聞いて驚いた。 | いつも げんき な ひと だけ に、 にゅういん した と きいて おどろいた。 | itsumo genki na hito dake ni, nyuuin shita to kiite odoroita.
+いつも元気な人だけに、入院したと聞いて驚きました。 | いつも げんき な ひと だけ に、 にゅういん した と きいて おどろきました。 | itsumo genki na hito dake ni, nyuuin shita to kiite odorokimashita.
+初めての子供だけに、両親はとても心配しています。 | はじめて の こども だけ に、 りょうしん は とても しんぱい して います。 | hajimete no kodomo dake ni, ryoushin wa totemo shinpai shite imasu.
+初めての子供だけに、両親はとても心配している。 | はじめて の こども だけ に、 りょうしん は とても しんぱい して いる。 | hajimete no kodomo dake ni, ryoushin wa totemo shinpai shite iru.
+有名な店だけあって、とてもおいしかった。 | ゆうめい な みせ だけ あって、 とても おいしかった。 | yuumei na mise dake atte, totemo oishikatta.
+有名な店だけに、おいしくなくてびっくりした。 | ゆうめい な みせ だけ に、 おいしくなくて びっくり した。 | yuumei na mise dake ni, oishikunakute bikkuri shita.
+この店のすし、本当においしい！ | この みせ の すし、 ほんとう に おいしい！ | kono mise no sushi, hontou ni oishii!
+さすが東京で一番高い店だね。 | さすが とうきょう で いちばん たかい みせ だ ね。 | sasuga toukyou de ichiban takai mise da ne.
+え、一番高いの？お金、足りるかな。 | え、 いちばん たかい の？ おかね、 たりる かな。 | e, ichiban takai no? okane, tariru kana.
+歌手だけあって | かしゅ だけ あって | kashu dake atte
+さすが歌手だけあって | さすが かしゅ だけ あって | sasuga kashu dake atte
+練習しただけのことはある | れんしゅう した だけ の こと は ある | renshuu shita dake no koto wa aru
+練習をしただけのことはある | れんしゅう を した だけ の こと は ある | renshuu o shita dake no koto wa aru
+練習していただけのことはある | れんしゅう して いた だけ の こと は ある | renshuu shite ita dake no koto wa aru
+練習してきただけのことはある | れんしゅう して きた だけ の こと は ある | renshuu shite kita dake no koto wa aru
+練習しただけのことはあるね | れんしゅう した だけ の こと は ある ね | renshuu shita dake no koto wa aru ne
+練習しただけのことはあるよ | れんしゅう した だけ の こと は ある よ | renshuu shita dake no koto wa aru yo
+練習をしただけのことはあるね | れんしゅう を した だけ の こと は ある ね | renshuu o shita dake no koto wa aru ne
+練習をしただけのことはあるよ | れんしゅう を した だけ の こと は ある よ | renshuu o shita dake no koto wa aru yo
+練習していただけのことはあるね | れんしゅう して いた だけ の こと は ある ね | renshuu shite ita dake no koto wa aru ne
+練習していただけのことはあるよ | れんしゅう して いた だけ の こと は ある よ | renshuu shite ita dake no koto wa aru yo
+練習してきただけのことはあるね | れんしゅう して きた だけ の こと は ある ね | renshuu shite kita dake no koto wa aru ne
+練習してきただけのことはあるよ | れんしゅう して きた だけ の こと は ある よ | renshuu shite kita dake no koto wa aru yo
+だけに | だけ に | dake ni
+さすが | さすが | sasuga
+さすがは | さすが は | sasuga wa
+新しいだけあって、この建物はきれいだ。 | あたらしい だけ あって、 この たてもの は きれい だ。 | atarashii dake atte, kono tatemono wa kirei da.
+
+## n2-reasons/bakari-ni
+ばかりに・せいか | ばかりに・せいか | (label: no romaji)
+言ったばかりに | いった ばかり に | itta bakari ni
+飲みすぎたせいか | のみすぎた せい か | nomisugita sei ka
+お金がないばかりに | おかね が ない ばかり に | okane ga nai bakari ni
+暑いせいか | あつい せい か | atsui sei ka
+下手なばかりに | へた な ばかり に | heta na bakari ni
+静かなせいか | しずか な せい か | shizuka na sei ka
+外国人であるばかりに | がいこくじん で ある ばかり に | gaikokujin de aru bakari ni
+雨のせいか | あめ の せい か | ame no sei ka
+本当のことを言ったばかりに、友達をなくしてしまった。 | ほんとう の こと を いった ばかり に、 ともだち を なくして しまった。 | hontou no koto o itta bakari ni, tomodachi o nakushite shimatta.
+本当のことを言ったばかりに、友達をなくしてしまいました。 | ほんとう の こと を いった ばかり に、 ともだち を なくして しまいました。 | hontou no koto o itta bakari ni, tomodachi o nakushite shimaimashita.
+五分寝坊したばかりに、飛行機に乗れませんでした。 | ごふん ねぼう した ばかり に、 ひこうき に のれません でした。 | gofun nebou shita bakari ni, hikouki ni noremasen deshita.
+五分寝坊したばかりに、飛行機に乗れなかった。 | ごふん ねぼう した ばかり に、 ひこうき に のれなかった。 | gofun nebou shita bakari ni, hikouki ni norenakatta.
+お金がないばかりに、留学を諦めた。 | おかね が ない ばかり に、 りゅうがく を あきらめた。 | okane ga nai bakari ni, ryuugaku o akirameta.
+お金がないばかりに、留学を諦めました。 | おかね が ない ばかり に、 りゅうがく を あきらめました。 | okane ga nai bakari ni, ryuugaku o akiramemashita.
+字が下手なばかりに、いつも名前を間違えられる。 | じ が へた な ばかり に、 いつも なまえ を まちがえられる。 | ji ga heta na bakari ni, itsumo namae o machigaerareru.
+字が下手なばかりに、いつも名前を間違えられます。 | じ が へた な ばかり に、 いつも なまえ を まちがえられます。 | ji ga heta na bakari ni, itsumo namae o machigaeraremasu.
+外国人であるばかりに、部屋を貸してもらえませんでした。 | がいこくじん で ある ばかり に、 へや を かして もらえません でした。 | gaikokujin de aru bakari ni, heya o kashite moraemasen deshita.
+外国人であるばかりに、部屋を貸してもらえなかった。 | がいこくじん で ある ばかり に、 へや を かして もらえなかった。 | gaikokujin de aru bakari ni, heya o kashite moraenakatta.
+昨日飲みすぎたせいか、頭が痛いです。 | きのう のみすぎた せい か、 あたま が いたい です。 | kinou nomisugita sei ka, atama ga itai desu.
+昨日飲みすぎたせいか、頭が痛い。 | きのう のみすぎた せい か、 あたま が いたい。 | kinou nomisugita sei ka, atama ga itai.
+雨のせいか、今日はお客さんが少ない。 | あめ の せい か、 きょう は おきゃくさん が すくない。 | ame no sei ka, kyou wa okyakusan ga sukunai.
+雨のせいか、今日はお客さんが少ないです。 | あめ の せい か、 きょう は おきゃくさん が すくない です。 | ame no sei ka, kyou wa okyakusan ga sukunai desu.
+暑いせいか、犬がご飯を食べないんです。 | あつい せい か、 いぬ が ごはん を たべない ん です。 | atsui sei ka, inu ga gohan o tabenai n desu.
+暑いせいか、犬がご飯を食べないんだ。 | あつい せい か、 いぬ が ごはん を たべない ん だ。 | atsui sei ka, inu ga gohan o tabenai n da.
+部屋が静かなせいか、よく眠れた。 | へや が しずか な せい か、 よく ねむれた。 | heya ga shizuka na sei ka, yoku nemureta.
+部屋が静かなせいか、よく眠れました。 | へや が しずか な せい か、 よく ねむれました。 | heya ga shizuka na sei ka, yoku nemuremashita.
+気のせいか、誰かの声が聞こえた。 | き の せい か、 だれ か の こえ が きこえた。 | ki no sei ka, dare ka no koe ga kikoeta.
+気のせいか、誰かの声が聞こえました。 | き の せい か、 だれ か の こえ が きこえました。 | ki no sei ka, dare ka no koe ga kikoemashita.
+薬を飲んだせいで、眠い。 | くすり を のんだ せい で、 ねむい。 | kusuri o nonda sei de, nemui.
+薬を飲んだせいか、眠い。 | くすり を のんだ せい か、 ねむい。 | kusuri o nonda sei ka, nemui.
+どうしたの？元気がないね。 | どう した の？ げんき が ない ね。 | dou shita no? genki ga nai ne.
+窓を開けて寝たばかりに、風邪を引いちゃった。 | まど を あけて ねた ばかり に、 かぜ を ひいちゃった。 | mado o akete neta bakari ni, kaze o hiichatta.
+最近急に寒くなったせいか、風邪の人が多いね。 | さいきん きゅう に さむく なった せい か、 かぜ の ひと が おおい ね。 | saikin kyuu ni samuku natta sei ka, kaze no hito ga ooi ne.
+忘れたばかりに | わすれた ばかり に | wasureta bakari ni
+忘れてしまったばかりに | わすれて しまった ばかり に | wasurete shimatta bakari ni
+忘れちゃったばかりに | わすれちゃった ばかり に | wasurechatta bakari ni
+風のせいか | かぜ の せい か | kaze no sei ka
+せいで | せい で | sei de
+おかげで | おかげ で | okage de
+疲れていたせいか、昼まで寝てしまった。 | つかれて いた せい か、 ひる まで ねて しまった。 | tsukarete ita sei ka, hiru made nete shimatta.
+
+## n2-reasons/ni-tsuki
+につき・にて | につき・にて | (label: no romaji)
+工事中につき | こうじちゅう につき | koujichuu nitsuki
+教室にて | きょうしつ にて | kyoushitsu nite
+メールにて | メール にて | meeru nite
+九時にて | くじ にて | kuji nite
+工事中につき、この橋は渡れません。 | こうじちゅう につき、 この はし は わたれません。 | koujichuu nitsuki, kono hashi wa wataremasen.
+本日は定休日につき、お休みさせていただきます。 | ほんじつ は ていきゅうび につき、 おやすみ させて いただきます。 | honjitsu wa teikyuubi nitsuki, oyasumi sasete itadakimasu.
+台風につき、本日の営業は三時までといたします。 | たいふう につき、 ほんじつ の えいぎょう は さんじ まで と いたします。 | taifuu nitsuki, honjitsu no eigyou wa sanji made to itashimasu.
+好評につき、冬のメニューを来月まで続けます。 | こうひょう につき、 ふゆ の メニュー を らいげつ まで つづけます。 | kouhyou nitsuki, fuyu no menyuu o raigetsu made tsuzukemasu.
+発表は二階の教室にて行います。 | はっぴょう は にかい の きょうしつ にて おこないます。 | happyou wa nikai no kyoushitsu nite okonaimasu.
+結果はメールにてご連絡いたします。 | けっか は メール にて ごれんらく いたします。 | kekka wa meeru nite gorenraku itashimasu.
+本日の営業は九時にて終了いたします。 | ほんじつ の えいぎょう は くじ にて しゅうりょう いたします。 | honjitsu no eigyou wa kuji nite shuuryou itashimasu.
+駅の改札前にてお待ちしております。 | えき の かいさつ まえ にて おまち して おります。 | eki no kaisatsu mae nite omachi shite orimasu.
+工事中につき、ご注意ください。 | こうじちゅう につき、 ごちゅうい ください。 | koujichuu nitsuki, gochuui kudasai.
+工事中なので、気をつけてくださいね。 | こうじちゅう な ので、 き を つけて ください ね。 | koujichuu na node, ki o tsukete kudasai ne.
+準備中につき | じゅんびちゅう につき | junbichuu nitsuki
+にて | にて | nite
+について | について | nitsuite
+大雪につき | おおゆき につき | ooyuki nitsuki
+で | で | de
+
+## n2-reasons/kikkake
+きっかけ・契機 | きっかけ・けいき | (label: no romaji)
+旅行をきっかけに | りょこう を きっかけ に | ryokou o kikkake ni
+アニメがきっかけで | アニメ が きっかけ で | anime ga kikkake de
+生まれたのをきっかけに | うまれた の を きっかけ に | umareta no o kikkake ni
+駅ができたのを契機に | えき が できた の を けいき に | eki ga dekita no o keiki ni
+地震を契機に | じしん を けいき に | jishin o keiki ni
+京都旅行をきっかけに、日本語の勉強を始めました。 | きょうと りょこう を きっかけ に、 にほんご の べんきょう を はじめました。 | kyouto ryokou o kikkake ni, nihongo no benkyou o hajimemashita.
+京都旅行をきっかけに、日本語の勉強を始めた。 | きょうと りょこう を きっかけ に、 にほんご の べんきょう を はじめた。 | kyouto ryokou o kikkake ni, nihongo no benkyou o hajimeta.
+アニメがきっかけで、日本が好きになった。 | アニメ が きっかけ で、 にほん が すき に なった。 | anime ga kikkake de, nihon ga suki ni natta.
+アニメがきっかけで、日本が好きになりました。 | アニメ が きっかけ で、 にほん が すき に なりました。 | anime ga kikkake de, nihon ga suki ni narimashita.
+子供が生まれたのをきっかけに、タバコをやめた。 | こども が うまれた の を きっかけ に、 タバコ を やめた。 | kodomo ga umareta no o kikkake ni, tabako o yameta.
+子供が生まれたのをきっかけに、タバコをやめました。 | こども が うまれた の を きっかけ に、 タバコ を やめました。 | kodomo ga umareta no o kikkake ni, tabako o yamemashita.
+お二人が知り合ったきっかけは何ですか？ | おふたり が しりあった きっかけ は なん です か？ | ofutari ga shiriatta kikkake wa nan desu ka?
+二人が知り合ったきっかけは何？ | ふたり が しりあった きっかけ は なに？ | futari ga shiriatta kikkake wa nani?
+友達の一言がきっかけで、毎朝走るようになりました。 | ともだち の ひとこと が きっかけ で、 まいあさ はしる よう に なりました。 | tomodachi no hitokoto ga kikkake de, maiasa hashiru you ni narimashita.
+友達の一言がきっかけで、毎朝走るようになった。 | ともだち の ひとこと が きっかけ で、 まいあさ はしる よう に なった。 | tomodachi no hitokoto ga kikkake de, maiasa hashiru you ni natta.
+地震を契機に、建物に関する法律が厳しくなった。 | じしん を けいき に、 たてもの にかんする ほうりつ が きびしく なった。 | jishin o keiki ni, tatemono nikansuru houritsu ga kibishiku natta.
+地震を契機に、建物に関する法律が厳しくなりました。 | じしん を けいき に、 たてもの にかんする ほうりつ が きびしく なりました。 | jishin o keiki ni, tatemono nikansuru houritsu ga kibishiku narimashita.
+駅ができたのを契機に、この町は大きく変わりました。 | えき が できた の を けいき に、 この まち は おおきく かわりました。 | eki ga dekita no o keiki ni, kono machi wa ookiku kawarimashita.
+駅ができたのを契機に、この町は大きく変わった。 | えき が できた の を けいき に、 この まち は おおきく かわった。 | eki ga dekita no o keiki ni, kono machi wa ookiku kawatta.
+結婚を契機に、彼は会社を辞めて店を始めた。 | けっこん を けいき に、 かれ は かいしゃ を やめて みせ を はじめた。 | kekkon o keiki ni, kare wa kaisha o yamete mise o hajimeta.
+結婚を契機に、彼は会社を辞めて店を始めました。 | けっこん を けいき に、 かれ は かいしゃ を やめて みせ を はじめました。 | kekkon o keiki ni, kare wa kaisha o yamete mise o hajimemashita.
+事故を契機として、会社は運転のルールを変えました。 | じこ を けいき として、 かいしゃ は うんてん の ルール を かえました。 | jiko o keiki toshite, kaisha wa unten no ruuru o kaemashita.
+事故を契機として、会社は運転のルールを変えた。 | じこ を けいき として、 かいしゃ は うんてん の ルール を かえた。 | jiko o keiki toshite, kaisha wa unten no ruuru o kaeta.
+雪の事故によって、電車が止まった。 | ゆき の じこ によって、 でんしゃ が とまった。 | yuki no jiko niyotte, densha ga tomatta.
+雪の事故をきっかけに、車に乗らなくなった。 | ゆき の じこ を きっかけ に、 くるま に のらなく なった。 | yuki no jiko o kikkake ni, kuruma ni noranaku natta.
+山田さんはいつからピアノを習っているんですか？ | やまださん は いつ から ピアノ を ならって いる ん です か？ | yamada-san wa itsu kara piano o naratte iru n desu ka?
+去年からです。娘が習い始めたのがきっかけで、私も始めました。 | きょねん から です。 むすめ が ならいはじめた の が きっかけ で、 わたし も はじめました。 | kyonen kara desu. musume ga naraihajimeta no ga kikkake de, watashi mo hajimemashita.
+一緒に弾けるのはいいですね。 | いっしょ に ひける の は いい です ね。 | issho ni hikeru no wa ii desu ne.
+映画をきっかけに | えいが を きっかけ に | eiga o kikkake ni
+映画をきっかけにして | えいが を きっかけ に して | eiga o kikkake ni shite
+映画をきっかけとして | えいが を きっかけ として | eiga o kikkake toshite
+がきっかけで | が きっかけ で | ga kikkake de
+引っ越したのをきっかけに | ひっこした の を きっかけ に | hikkoshita no o kikkake ni
+引っ越したことをきっかけに | ひっこした こと を きっかけ に | hikkoshita koto o kikkake ni
+引っ越したのをきっかけにして | ひっこした の を きっかけ に して | hikkoshita no o kikkake ni shite
+引っ越したことをきっかけにして | ひっこした こと を きっかけ に して | hikkoshita koto o kikkake ni shite
+引っ越したのをきっかけとして | ひっこした の を きっかけ として | hikkoshita no o kikkake toshite
+を契機に | を けいき に | o keiki ni
+を契機として | を けいき として | o keiki toshite
+を契機にして | を けいき に して | o keiki ni shite
+病気がきっかけで、食事のことを考えるようになった。 | びょうき が きっかけ で、 しょくじ の こと を かんがえる よう に なった。 | byouki ga kikkake de, shokuji no koto o kangaeru you ni natta.
+病気をきっかけに、食事のことを考えるようになった。 | びょうき を きっかけ に、 しょくじ の こと を かんがえる よう に なった。 | byouki o kikkake ni, shokuji no koto o kangaeru you ni natta.
+
+## n2-reasons/kekka-sue-ageku
+結果・末に・あげく | けっか・すえに・あげく | (label: no romaji)
+調べた結果 | しらべた けっか | shirabeta kekka
+悩んだ末に | なやんだ すえ に | nayanda sue ni
+待たされたあげく | またされた あげく | matasareta ageku
+検査の結果 | けんさ の けっか | kensa no kekka
+話し合いの末に | はなしあい の すえ に | hanashiai no sue ni
+けんかのあげく | けんか の あげく | kenka no ageku
+検査の結果、悪いところはありませんでした。 | けんさ の けっか、 わるい ところ は ありません でした。 | kensa no kekka, warui tokoro wa arimasen deshita.
+検査の結果、悪いところはなかった。 | けんさ の けっか、 わるい ところ は なかった。 | kensa no kekka, warui tokoro wa nakatta.
+よく調べた結果、原因が分かった。 | よく しらべた けっか、 げんいん が わかった。 | yoku shirabeta kekka, gen'in ga wakatta.
+よく調べた結果、原因が分かりました。 | よく しらべた けっか、 げんいん が わかりました。 | yoku shirabeta kekka, gen'in ga wakarimashita.
+みんなで話し合った結果、旅行は来年になりました。 | みんな で はなしあった けっか、 りょこう は らいねん に なりました。 | minna de hanashiatta kekka, ryokou wa rainen ni narimashita.
+みんなで話し合った結果、旅行は来年になった。 | みんな で はなしあった けっか、 りょこう は らいねん に なった。 | minna de hanashiatta kekka, ryokou wa rainen ni natta.
+試験の結果、妹は一番上のクラスに入った。 | しけん の けっか、 いもうと は いちばん うえ の クラス に はいった。 | shiken no kekka, imouto wa ichiban ue no kurasu ni haitta.
+試験の結果、妹は一番上のクラスに入りました。 | しけん の けっか、 いもうと は いちばん うえ の クラス に はいりました。 | shiken no kekka, imouto wa ichiban ue no kurasu ni hairimashita.
+一年悩んだ末に、会社を辞めることにした。 | いちねん なやんだ すえ に、 かいしゃ を やめる こと に した。 | ichinen nayanda sue ni, kaisha o yameru koto ni shita.
+一年悩んだ末に、会社を辞めることにしました。 | いちねん なやんだ すえ に、 かいしゃ を やめる こと に しました。 | ichinen nayanda sue ni, kaisha o yameru koto ni shimashita.
+長い話し合いの末に、やっとみんなの意見が同じになりました。 | ながい はなしあい の すえ に、 やっと みんな の いけん が おなじ に なりました。 | nagai hanashiai no sue ni, yatto minna no iken ga onaji ni narimashita.
+長い話し合いの末に、やっとみんなの意見が同じになった。 | ながい はなしあい の すえ に、 やっと みんな の いけん が おなじ に なった。 | nagai hanashiai no sue ni, yatto minna no iken ga onaji ni natta.
+何度も考えた末に、国に帰ることにしました。 | なんど も かんがえた すえ に、 くに に かえる こと に しました。 | nando mo kangaeta sue ni, kuni ni kaeru koto ni shimashita.
+何度も考えた末に、国に帰ることにした。 | なんど も かんがえた すえ に、 くに に かえる こと に した。 | nando mo kangaeta sue ni, kuni ni kaeru koto ni shita.
+三時間の試合の末に、青チームが勝った。 | さんじかん の しあい の すえ に、 あお チーム が かった。 | sanjikan no shiai no sue ni, ao chiimu ga katta.
+三時間の試合の末に、青チームが勝ちました。 | さんじかん の しあい の すえ に、 あお チーム が かちました。 | sanjikan no shiai no sue ni, ao chiimu ga kachimashita.
+さんざん待たされたあげく、チケットは買えなかった。 | さんざん またされた あげく、 チケット は かえなかった。 | sanzan matasareta ageku, chiketto wa kaenakatta.
+さんざん待たされたあげく、チケットは買えませんでした。 | さんざん またされた あげく、 チケット は かえません でした。 | sanzan matasareta ageku, chiketto wa kaemasen deshita.
+一時間も迷ったあげくに、何も買わないで帰った。 | いちじかん も まよった あげく に、 なに も かわないで かえった。 | ichijikan mo mayotta ageku ni, nani mo kawanaide kaetta.
+一時間も迷ったあげくに、何も買わないで帰りました。 | いちじかん も まよった あげく に、 なに も かわないで かえりました。 | ichijikan mo mayotta ageku ni, nani mo kawanaide kaerimashita.
+さんざん文句を言ったあげく、彼はお金を払わないで帰ってしまいました。 | さんざん もんく を いった あげく、 かれ は おかね を はらわないで かえって しまいました。 | sanzan monku o itta ageku, kare wa okane o harawanaide kaette shimaimashita.
+さんざん文句を言ったあげく、彼はお金を払わないで帰ってしまった。 | さんざん もんく を いった あげく、 かれ は おかね を はらわないで かえって しまった。 | sanzan monku o itta ageku, kare wa okane o harawanaide kaette shimatta.
+長いけんかのあげくに、二人は別れてしまいました。 | ながい けんか の あげく に、 ふたり は わかれて しまいました。 | nagai kenka no ageku ni, futari wa wakarete shimaimashita.
+長いけんかのあげくに、二人は別れてしまった。 | ながい けんか の あげく に、 ふたり は わかれて しまった。 | nagai kenka no ageku ni, futari wa wakarete shimatta.
+何日も考えた末に、いい名前を決めた。 | なんにち も かんがえた すえ に、 いい なまえ を きめた。 | nannichi mo kangaeta sue ni, ii namae o kimeta.
+何日も考えたあげく、何も決められなかった。 | なんにち も かんがえた あげく、 なに も きめられなかった。 | nannichi mo kangaeta ageku, nani mo kimerarenakatta.
+新しいパソコン、買った？ | あたらしい パソコン、 かった？ | atarashii pasokon, katta?
+ううん。三時間も迷ったあげくに、買わなかった。 | ううん。 さんじかん も まよった あげく に、 かわなかった。 | uun. sanjikan mo mayotta ageku ni, kawanakatta.
+どうして？ | どうして？ | doushite?
+お店が閉まっちゃったんだ。 | おみせ が しまっちゃった ん だ。 | omise ga shimatchatta n da.
+待ったあげく | まった あげく | matta ageku
+待ったあげくに | まった あげく に | matta ageku ni
+待たされたあげく | またされた あげく | matasareta ageku
+待たされたあげくに | またされた あげく に | matasareta ageku ni
+話し合った末に | はなしあった すえ に | hanashiatta sue ni
+話し合った末 | はなしあった すえ | hanashiatta sue
+結果 | けっか | kekka
+の結果 | の けっか | no kekka
+迷ったあげく、一番高いのを買ってしまった。 | まよった あげく、 いちばん たかい の を かって しまった。 | mayotta ageku, ichiban takai no o katte shimatta.
+迷ったあげくに、一番高いのを買ってしまった。 | まよった あげく に、 いちばん たかい の を かって しまった。 | mayotta ageku ni, ichiban takai no o katte shimatta.
+
+## n2-reasons/kara-to-itte
+からといって | からといって | (label: no romaji)
+謝ったからといって | あやまった からといって | ayamatta karatoitte
+分かったことにはならない | わかった こと に は ならない | wakatta koto ni wa naranai
+高いからといって | たかい からといって | takai karatoitte
+いいということにはならない | いい と いう こと に は ならない | ii to iu koto ni wa naranai
+日本人だからといって | にほんじん だ からといって | nihonjin da karatoitte
+高いからといって、おいしいとは限らない。 | たかい からといって、 おいしい と は かぎらない。 | takai karatoitte, oishii to wa kagiranai.
+高いからといって、おいしいとは限りません。 | たかい からといって、 おいしい と は かぎりません。 | takai karatoitte, oishii to wa kagirimasen.
+日本人だからといって、みんな敬語が得意なわけではありません。 | にほんじん だ からといって、 みんな けいご が とくい な わけ で は ありません。 | nihonjin da karatoitte, minna keigo ga tokui na wake de wa arimasen.
+日本人だからといって、みんな敬語が得意なわけじゃない。 | にほんじん だ からといって、 みんな けいご が とくい な わけ じゃ ない。 | nihonjin da karatoitte, minna keigo ga tokui na wake ja nai.
+忙しいからといって、朝ご飯を食べないのはよくないよ。 | いそがしい からといって、 あさごはん を たべない の は よくない よ。 | isogashii karatoitte, asagohan o tabenai no wa yokunai yo.
+忙しいからといって、朝ご飯を食べないのはよくないですよ。 | いそがしい からといって、 あさごはん を たべない の は よくない です よ。 | isogashii karatoitte, asagohan o tabenai no wa yokunai desu yo.
+友達だからって、何でも言っていいわけじゃない。 | ともだち だ から って、 なん でも いって いい わけ じゃ ない。 | tomodachi da kara tte, nan demo itte ii wake ja nai.
+友達だからといって、何でも言っていいわけではありません。 | ともだち だ からといって、 なん でも いって いい わけ で は ありません。 | tomodachi da karatoitte, nan demo itte ii wake de wa arimasen.
+一人で住むのは寂しい。だからといって、家族と住みたいわけではない。 | ひとり で すむ の は さびしい。 だからといって、 かぞく と すみたい わけ で は ない。 | hitori de sumu no wa sabishii. dakaratoitte, kazoku to sumitai wake de wa nai.
+一人で住むのは寂しいです。だからといって、家族と住みたいわけではありません。 | ひとり で すむ の は さびしい です。 だからといって、 かぞく と すみたい わけ で は ありません。 | hitori de sumu no wa sabishii desu. dakaratoitte, kazoku to sumitai wake de wa arimasen.
+一度聞いただけでは、分かったことにはならない。 | いちど きいた だけ で は、 わかった こと に は ならない。 | ichido kiita dake de wa, wakatta koto ni wa naranai.
+一度聞いただけでは、分かったことにはなりません。 | いちど きいた だけ で は、 わかった こと に は なりません。 | ichido kiita dake de wa, wakatta koto ni wa narimasen.
+謝ったからといって、許されたことにはなりません。 | あやまった からといって、 ゆるされた こと に は なりません。 | ayamatta karatoitte, yurusareta koto ni wa narimasen.
+謝ったからといって、許されたことにはならない。 | あやまった からといって、 ゆるされた こと に は ならない。 | ayamatta karatoitte, yurusareta koto ni wa naranai.
+机の前に座っているだけでは、勉強したことにはなりませんよ。 | つくえ の まえ に すわって いる だけ で は、 べんきょう した こと に は なりません よ。 | tsukue no mae ni suwatte iru dake de wa, benkyou shita koto ni wa narimasen yo.
+机の前に座っているだけでは、勉強したことにはならないよ。 | つくえ の まえ に すわって いる だけ で は、 べんきょう した こと に は ならない よ。 | tsukue no mae ni suwatte iru dake de wa, benkyou shita koto ni wa naranai yo.
+誰も見ていなくても、ここに車を止めていいということにはならない。 | だれ も みて いなくて も、 ここ に くるま を とめて いい と いう こと に は ならない。 | dare mo mite inakute mo, koko ni kuruma o tomete ii to iu koto ni wa naranai.
+誰も見ていなくても、ここに車を止めていいということにはなりません。 | だれ も みて いなくて も、 ここ に くるま を とめて いい と いう こと に は なりません。 | dare mo mite inakute mo, koko ni kuruma o tomete ii to iu koto ni wa narimasen.
+安いから、買う。 | やすい から、 かう。 | yasui kara, kau.
+安いからといって、買うわけではない。 | やすい からといって、 かう わけ で は ない。 | yasui karatoitte, kau wake de wa nai.
+日曜日だからといって、昼まで寝ていてはだめだよ。 | にちようび だ からといって、 ひる まで ねて いて は だめ だ よ。 | nichiyoubi da karatoitte, hiru made nete ite wa dame da yo.
+昨日は夜中まで勉強していたんだ。 | きのう は よなか まで べんきょう して いた ん だ。 | kinou wa yonaka made benkyou shite ita n da.
+教科書を見ていただけでは、勉強したことにはならないよ。 | きょうかしょ を みて いた だけ で は、 べんきょう した こと に は ならない よ。 | kyoukasho o mite ita dake de wa, benkyou shita koto ni wa naranai yo.
+若いからといって | わかい からといって | wakai karatoitte
+若いからって | わかい から って | wakai kara tte
+先生だからといって | せんせい だ からといって | sensei da karatoitte
+先生だからって | せんせい だ から って | sensei da kara tte
+読んだことにはなりません | よんだ こと に は なりません | yonda koto ni wa narimasen
+読んだことになりません | よんだ こと に なりません | yonda koto ni narimasen
+読んだことにはならないです | よんだ こと に は ならない です | yonda koto ni wa naranai desu
+読んだことにならないです | よんだ こと に ならない です | yonda koto ni naranai desu
+から | から | kara
+学生だからといって、毎日暇なわけではない。 | がくせい だ からといって、 まいにち ひま な わけ で は ない。 | gakusei da karatoitte, mainichi hima na wake de wa nai.
+学生だからといって、毎日暇なわけじゃない。 | がくせい だ からといって、 まいにち ひま な わけ じゃ ない。 | gakusei da karatoitte, mainichi hima na wake ja nai.
+
+## n2-reasons/kai-ga-aru
+かいがある | かいがある | (label: no romaji)
+待ったかいがある | まった かい が ある | matta kai ga aru
+急いだかいもなく | いそいだ かい も なく | isoida kai mo naku
+努力のかいがあって | どりょく の かい が あって | doryoku no kai ga atte
+応援のかいもなく | おうえん の かい も なく | ouen no kai mo naku
+一時間待ったかいがありました。ここのラーメンは最高です。 | いちじかん まった かい が ありました。 ここ の ラーメン は さいこう です。 | ichijikan matta kai ga arimashita. koko no raamen wa saikou desu.
+一時間待ったかいがあった。ここのラーメンは最高だ。 | いちじかん まった かい が あった。 ここ の ラーメン は さいこう だ。 | ichijikan matta kai ga atta. koko no raamen wa saikou da.
+毎日練習したかいがあって、大会で勝てた。 | まいにち れんしゅう した かい が あって、 たいかい で かてた。 | mainichi renshuu shita kai ga atte, taikai de kateta.
+毎日練習したかいがあって、大会で勝てました。 | まいにち れんしゅう した かい が あって、 たいかい で かてました。 | mainichi renshuu shita kai ga atte, taikai de katemashita.
+努力のかいがあって、夢だった会社に入れました。 | どりょく の かい が あって、 ゆめ だった かいしゃ に はいれました。 | doryoku no kai ga atte, yume datta kaisha ni hairemashita.
+努力のかいがあって、夢だった会社に入れた。 | どりょく の かい が あって、 ゆめ だった かいしゃ に はいれた。 | doryoku no kai ga atte, yume datta kaisha ni haireta.
+ここまで登ってきたかいがある景色だね。 | ここ まで のぼって きた かい が ある けしき だ ね。 | koko made nobotte kita kai ga aru keshiki da ne.
+ここまで登ってきたかいがある景色ですね。 | ここ まで のぼって きた かい が ある けしき です ね。 | koko made nobotte kita kai ga aru keshiki desu ne.
+急いだかいもなく、電車はもう出ていた。 | いそいだ かい も なく、 でんしゃ は もう でて いた。 | isoida kai mo naku, densha wa mou dete ita.
+急いだかいもなく、電車はもう出ていました。 | いそいだ かい も なく、 でんしゃ は もう でて いました。 | isoida kai mo naku, densha wa mou dete imashita.
+薬を飲んだかいもなく、熱が下がりませんでした。 | くすり を のんだ かい も なく、 ねつ が さがりません でした。 | kusuri o nonda kai mo naku, netsu ga sagarimasen deshita.
+薬を飲んだかいもなく、熱が下がらなかった。 | くすり を のんだ かい も なく、 ねつ が さがらなかった。 | kusuri o nonda kai mo naku, netsu ga sagaranakatta.
+応援のかいもなく、青チームは負けてしまった。 | おうえん の かい も なく、 あお チーム は まけて しまった。 | ouen no kai mo naku, ao chiimu wa makete shimatta.
+応援のかいもなく、青チームは負けてしまいました。 | おうえん の かい も なく、 あお チーム は まけて しまいました。 | ouen no kai mo naku, ao chiimu wa makete shimaimashita.
+誰も食べてくれないなら、作ったかいがないよ。 | だれ も たべて くれない なら、 つくった かい が ない よ。 | dare mo tabete kurenai nara, tsukutta kai ga nai yo.
+誰も食べてくれないなら、作ったかいがありませんよ。 | だれ も たべて くれない なら、 つくった かい が ありません よ。 | dare mo tabete kurenai nara, tsukutta kai ga arimasen yo.
+先生が教えてくれたおかげで、合格できた。 | せんせい が おしえて くれた おかげ で、 ごうかく できた。 | sensei ga oshiete kureta okage de, goukaku dekita.
+夜遅くまで勉強したかいがあって、合格できた。 | よる おそく まで べんきょう した かい が あって、 ごうかく できた。 | yoru osoku made benkyou shita kai ga atte, goukaku dekita.
+山の上まで、三時間もかかったね。 | やま の うえ まで、 さんじかん も かかった ね。 | yama no ue made, sanjikan mo kakatta ne.
+でも、見て。海が見えるよ。 | でも、 みて。 うみ が みえる よ。 | demo, mite. umi ga mieru yo.
+ほんとだ。頑張ったかいがあったね。 | ほんと だ。 がんばった かい が あった ね。 | honto da. ganbatta kai ga atta ne.
+作ったかいがありました | つくった かい が ありました | tsukutta kai ga arimashita
+準備したかいがあって | じゅんび した かい が あって | junbi shita kai ga atte
+準備をしたかいがあって | じゅんび を した かい が あって | junbi o shita kai ga atte
+準備してきたかいがあって | じゅんび して きた かい が あって | junbi shite kita kai ga atte
+準備をしてきたかいがあって | じゅんび を して きた かい が あって | junbi o shite kita kai ga atte
+準備していたかいがあって | じゅんび して いた かい が あって | junbi shite ita kai ga atte
+準備をしていたかいがあって | じゅんび を して いた かい が あって | junbi o shite ita kai ga atte
+走ったかいもなく | はしった かい も なく | hashitta kai mo naku
+走ってきたかいもなく | はしって きた かい も なく | hashitte kita kai mo naku
+走ったかいがなく | はしった かい が なく | hashitta kai ga naku
+走ったかいなく | はしった かい なく | hashitta kai naku
+の | の | no
+調べたかいがあって、いいホテルが見つかった。 | しらべた かい が あって、 いい ホテル が みつかった。 | shirabeta kai ga atte, ii hoteru ga mitsukatta.
+
+## n2-reasons/connectors-so
+したがって・要するに | したがって・ようするに | (label: no romaji)
+したがって | したがって | shitagatte
+人口が減った。したがって、店も減った。 | じんこう が へった。 したがって、 みせ も へった。 | jinkou ga hetta. shitagatte, mise mo hetta.
+要するに | ようするに | yousuruni
+要するに、お金がない。 | ようするに、 おかね が ない。 | yousuruni, okane ga nai.
+ということは | と いう こと は | to iu koto wa
+車がある。ということは、父は家だ。 | くるま が ある。 と いう こと は、 ちち は いえ だ。 | kuruma ga aru. to iu koto wa, chichi wa ie da.
+子供の数が減っている。したがって、学校も少なくなるだろう。 | こども の かず が へって いる。 したがって、 がっこう も すくなく なる だろう。 | kodomo no kazu ga hette iru. shitagatte, gakkou mo sukunaku naru darou.
+子供の数が減っています。したがって、学校も少なくなるでしょう。 | こども の かず が へって います。 したがって、 がっこう も すくなく なる でしょう。 | kodomo no kazu ga hette imasu. shitagatte, gakkou mo sukunaku naru deshou.
+この薬を飲むと、眠くなります。したがって、飲んだ後は運転できません。 | この くすり を のむ と、 ねむく なります。 したがって、 のんだ あと は うんてん できません。 | kono kusuri o nomu to, nemuku narimasu. shitagatte, nonda ato wa unten dekimasen.
+この薬を飲むと、眠くなる。したがって、飲んだ後は運転できない。 | この くすり を のむ と、 ねむく なる。 したがって、 のんだ あと は うんてん できない。 | kono kusuri o nomu to, nemuku naru. shitagatte, nonda ato wa unten dekinai.
+彼はその夜、大阪にいた。したがって、東京で彼を見たという話は正しくない。 | かれ は その よる、 おおさか に いた。 したがって、 とうきょう で かれ を みた と いう はなし は ただしくない。 | kare wa sono yoru, oosaka ni ita. shitagatte, toukyou de kare o mita to iu hanashi wa tadashikunai.
+彼はその夜、大阪にいました。したがって、東京で彼を見たという話は正しくありません。 | かれ は その よる、 おおさか に いました。 したがって、 とうきょう で かれ を みた と いう はなし は ただしく ありません。 | kare wa sono yoru, oosaka ni imashita. shitagatte, toukyou de kare o mita to iu hanashi wa tadashiku arimasen.
+今年の夏は雨が少なかった。したがって、野菜の値段が上がっている。 | ことし の なつ は あめ が すくなかった。 したがって、 やさい の ねだん が あがって いる。 | kotoshi no natsu wa ame ga sukunakatta. shitagatte, yasai no nedan ga agatte iru.
+今年の夏は雨が少なかったです。したがって、野菜の値段が上がっています。 | ことし の なつ は あめ が すくなかった です。 したがって、 やさい の ねだん が あがって います。 | kotoshi no natsu wa ame ga sukunakatta desu. shitagatte, yasai no nedan ga agatte imasu.
+いろいろ言いましたが、要するに、お金が足りないのです。 | いろいろ いいました が、 ようするに、 おかね が たりない の です。 | iroiro iimashita ga, yousuruni, okane ga tarinai no desu.
+いろいろ言ったけど、要するに、お金が足りないんだ。 | いろいろ いった けど、 ようするに、 おかね が たりない ん だ。 | iroiro itta kedo, yousuruni, okane ga tarinai n da.
+忙しいとか遠いとか言っているけど、要するに、行きたくないんだね。 | いそがしい とか とおい とか いって いる けど、 ようするに、 いきたくない ん だ ね。 | isogashii toka tooi toka itte iru kedo, yousuruni, ikitakunai n da ne.
+忙しいとか遠いとか言っていますけど、要するに、行きたくないんですね。 | いそがしい とか とおい とか いって います けど、 ようするに、 いきたくない ん です ね。 | isogashii toka tooi toka itte imasu kedo, yousuruni, ikitakunai n desu ne.
+駅に近いし、広いし、家賃も安い。要するに、とてもいい部屋だ。 | えき に ちかい し、 ひろい し、 やちん も やすい。 ようするに、 とても いい へや だ。 | eki ni chikai shi, hiroi shi, yachin mo yasui. yousuruni, totemo ii heya da.
+駅に近いし、広いし、家賃も安いです。要するに、とてもいい部屋です。 | えき に ちかい し、 ひろい し、 やちん も やすい です。 ようするに、 とても いい へや です。 | eki ni chikai shi, hiroi shi, yachin mo yasui desu. yousuruni, totemo ii heya desu.
+話は長かったが、要するに、彼は仕事を辞めたいのだ。 | はなし は ながかった が、 ようするに、 かれ は しごと を やめたい の だ。 | hanashi wa nagakatta ga, yousuruni, kare wa shigoto o yametai no da.
+話は長かったですが、要するに、彼は仕事を辞めたいのです。 | はなし は ながかった です が、 ようするに、 かれ は しごと を やめたい の です。 | hanashi wa nagakatta desu ga, yousuruni, kare wa shigoto o yametai no desu.
+車がありますね。ということは、お父さんはもう帰っているんですね。 | くるま が あります ね。 と いう こと は、 おとうさん は もう かえって いる ん です ね。 | kuruma ga arimasu ne. to iu koto wa, otousan wa mou kaette iru n desu ne.
+車があるね。ということは、お父さんはもう帰っているんだね。 | くるま が ある ね。 と いう こと は、 おとうさん は もう かえって いる ん だ ね。 | kuruma ga aru ne. to iu koto wa, otousan wa mou kaette iru n da ne.
+今日は十日です。ということは、試験はもう来週ですね。 | きょう は とおか です。 と いう こと は、 しけん は もう らいしゅう です ね。 | kyou wa tooka desu. to iu koto wa, shiken wa mou raishuu desu ne.
+今日は十日だ。ということは、試験はもう来週だね。 | きょう は とおか だ。 と いう こと は、 しけん は もう らいしゅう だ ね。 | kyou wa tooka da. to iu koto wa, shiken wa mou raishuu da ne.
+兄も姉も来られない。ということは、私たち二人だけだね。 | あに も あね も こられない。 と いう こと は、 わたしたち ふたり だけ だ ね。 | ani mo ane mo korarenai. to iu koto wa, watashitachi futari dake da ne.
+兄も姉も来られません。ということは、私たち二人だけですね。 | あに も あね も こられません。 と いう こと は、 わたしたち ふたり だけ です ね。 | ani mo ane mo koraremasen. to iu koto wa, watashitachi futari dake desu ne.
+この時計は五分遅れている。ということは、バスはもう出たんだ。 | この とけい は ごふん おくれて いる。 と いう こと は、 バス は もう でた ん だ。 | kono tokei wa gofun okurete iru. to iu koto wa, basu wa mou deta n da.
+この時計は五分遅れています。ということは、バスはもう出たんです。 | この とけい は ごふん おくれて います。 と いう こと は、 バス は もう でた ん です。 | kono tokei wa gofun okurete imasu. to iu koto wa, basu wa mou deta n desu.
+お客さんが減った。だから、新しいメニューを作ろうよ。 | おきゃくさん が へった。 だから、 あたらしい メニュー を つくろう よ。 | okyakusan ga hetta. dakara, atarashii menyuu o tsukurou yo.
+客の数が減った。したがって、新しい計画が必要である。 | きゃく の かず が へった。 したがって、 あたらしい けいかく が ひつよう で ある。 | kyaku no kazu ga hetta. shitagatte, atarashii keikaku ga hitsuyou de aru.
+田中さんの電車、止まっているんだって。 | たなかさん の でんしゃ、 とまって いる ん だって。 | tanaka-san no densha, tomatte iru n datte.
+ということは、会議はまだ始まらないの？ | と いう こと は、 かいぎ は まだ はじまらない の？ | to iu koto wa, kaigi wa mada hajimaranai no?
+うん、十時からになった。 | うん、 じゅうじ から に なった。 | un, juuji kara ni natta.
+要するに、コーヒーを飲む時間があるってことだね。 | ようするに、 コーヒー を のむ じかん が ある って こと だ ね。 | yousuruni, koohii o nomu jikan ga aru tte koto da ne.
+だから | だから | dakara
+したがって | したがって | shitagatte
+ということは | と いう こと は | to iu koto wa
+ってことは | って こと は | tte koto wa
+要するに | ようするに | yousuruni
+外は寒いよ。だから、上着を着て。 | そと は さむい よ。 だから、 うわぎ を きて。 | soto wa samui yo. dakara, uwagi o kite.
 
 ## read/shop-sign
 本日休業 | ほんじつ きゅうぎょう | honjitsu kyuugyou

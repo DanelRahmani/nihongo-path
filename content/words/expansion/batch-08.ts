@@ -105,7 +105,7 @@ export const BATCH_08: Word[] = [
   x("1583840", "[文書|ぶんしょ]", "noun", "document, written text", "school-work"),
   x("1587070", "[生|い]かす", "verb", "to make good use of; to bring to life", "everyday", "godan"),
   // skipped: 2830705 [身体|しんたい] (near-duplicate of 体 からだ (batch 01); formal written word)
-  x("1575990", "[一言|ひとこと]", "noun", "a single word, a few words", "language"),
+  // moved to the lessons (n2-reasons/kikkake): 1575990 [一言|ひとこと]
   // skipped: 1324950 [主|しゅ] (homograph; 主 しゅ is a formal "master, lord" word)
   // skipped: 1324960 [主|ぬし] (homograph; bare 主 is mostly read おも in 主な; ぬし appears mostly in compounds)
   x("1199350", "[回|まわ]す", "verb", "to turn, to spin; to pass around", "everyday", "godan"),

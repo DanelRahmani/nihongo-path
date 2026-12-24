@@ -169,4 +169,8 @@ export const OTHER: Word[] = [
   w("suffix", "だらけ", "covered in, full of (usually unwelcome): [泥|どろ]だらけ", "language"),
   w("suffix", "[向|む]き", "suited to; facing: [初心者|しょしんしゃ][向|む]き, [南|みなみ][向|む]き", "language"),
   w("suffix", "[向|む]け", "made for, aimed at: [子供|こども][向|む]け", "language"),
+  // Reasons, triggers and results (unit 二十一)
+  w("conjunction", "したがって", "therefore, consequently (formal)", "language"),
+  w("conjunction", "[要|よう]するに", "in short, what it boils down to", "language"),
+  w("expression", "あげく", "after all that (with a bad outcome)", "language"),
 ];

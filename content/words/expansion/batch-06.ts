@@ -121,7 +121,7 @@ export const BATCH_06: Word[] = [
   // moved to the lessons (n4-seeming/sou-hearsay): 1310620 [止|と]まる
   // skipped: 1225940 あり (artefact: あり is the ant noun but also counted from the verb ある)
   // moved to the lessons (n3-time/te-hajimete): 1541560 ありがたい
-  x("1591290", "きっかけ", "noun", "chance, trigger, opportunity", "everyday"),
+  // moved to the lessons (n2-reasons/kikkake): 1591290 きっかけ
   x("1229060", "[救|すく]う", "verb", "to save, to rescue", "everyday", "godan"),
   x("1602360", "[広|ひろ]がる", "verb", "to spread, to extend", "everyday", "godan"),
   x("1012960", "やり[方|かた]", "noun", "way of doing, method", "everyday"),

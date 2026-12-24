@@ -4,6 +4,7 @@ import { katakana } from "@/content/lessons/katakana";
 import { n3Degree } from "@/content/lessons/n3-degree";
 import { n3States } from "@/content/lessons/n3-states";
 import { n3Attitude } from "@/content/lessons/n3-attitude";
+import { n3More } from "@/content/lessons/n3-more";
 import { n3Reasons } from "@/content/lessons/n3-reasons";
 import { n3Relations } from "@/content/lessons/n3-relations";
 import { n3Time } from "@/content/lessons/n3-time";
@@ -181,6 +182,14 @@ export const UNITS: Unit[] = [
     titleJp: "[態度|たいど]",
     description: "Trying to and refusing to, pretending, it must be, ought to and ought not to, that's how it is and how it used to be, the thing to do and no need to, without doing and can't help doing, getting to do it with thanks, the rule and your own rule, a half-hearted yes and not necessarily, just as if, how it looks and a vague feeling, even though with blame, and I don't mind if and whether or not.",
     lessons: n3Attitude,
+  },
+  {
+    slug: "n3-more",
+    kind: "grammar",
+    title: "More N3: linking, places and written style",
+    titleJp: "[補足|ほそく]",
+    description: "Linking sentences with what happened next, what went against expectation and the reason why; exactly as you were told, what was it again, while you're at it, from A through to B, the formal in and at, and reading である; verbs that go into or deep into something, hard to believe, left on or never since, covered in mud, suited to or made for, I say that but it's only a little, from the fact that, and together with or at the same time.",
+    lessons: n3More,
   },
 ];
 

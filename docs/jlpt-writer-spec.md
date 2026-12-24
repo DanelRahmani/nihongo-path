@@ -74,6 +74,9 @@ Same order as the exemplar:
 - Fewer than 4 examples **per word** when one lesson teaches several (six adverbs need four lines each), and a table row or quiz form (たとえ + い-adjective) with no example line.
 - A false "needs a negative" or "belittles" rule: まったく takes positives (まったく同じ), なんか can just suggest.
 - The は-less forms (ずにいられない, ないことない) and ようともしない missing from the answers.
+- A "Fix it" prompt that doesn't keep the taught pattern (から or で also fixes the line): name it ("keeping ことから", "in the same formal style") or list every other fix.
+- A pair line's other side fits the gap in one direction and usually in the other too: exclude it on both cards. The same goes for a look-alike (途中で, とき, なら): check it on every card, not only the ones where it came to mind.
+- A cloze gap whose answer is the same on every card with a printed remainder (＿＿から → こと) tests nothing: exclude the cards and let the quiz drill the point.
 
 ## Japanese rules (STYLE.md has the full text)
 

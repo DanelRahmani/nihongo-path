@@ -231,8 +231,8 @@ export const BATCH_02: Word[] = [
   x("1318340", "[自動|じどう]", "noun", "automatic", "everyday"),
   // moved to the lessons (n5-essentials/comparing): 1341000 [春|はる]
   x("1365520", "[身|み]", "noun", "body, oneself", "body"),
-  x("1399610", "[想像|そうぞう]", "noun", "imagination (する: to imagine)", "feelings"),
-  x("1413180", "[大会|たいかい]", "noun", "tournament, competition; convention", "hobbies"),
+  // moved to the lessons (n3-more/stem-gatai): 1399610 [想像|そうぞう]
+  // moved to the lessons (n3-more/ni-oite): 1413180 [大会|たいかい]
   // moved to the lessons (n3-attitude/kuse-ni): 1413660 [大好|だいす]き
   // moved to the lessons (n3-relations/ni-taishite): 1451470 [動物|どうぶつ]
   x("1478620", "[判断|はんだん]", "noun", "judgement (する: to judge)", "school-work"),
@@ -242,7 +242,7 @@ export const BATCH_02: Word[] = [
   x("1223680", "[起|お]こる", "verb", "to happen, occur", "everyday", "godan"),
   // moved to the lessons (n3-time/te-hajimete): 1365040 [親|おや]
   // moved to the lessons (n3-degree/amari): 1397300 [素晴|すば]らしい
-  x("1446760", "[島|しま]", "noun", "island", "nature"),
+  // moved to the lessons (n3-more/de-aru): 1446760 [島|しま]
   x("1182580", "[沖縄|おきなわ]", "noun", "Okinawa", "places"),
   x("1192700", "[科学|かがく]", "noun", "science", "school-work"),
   x("1254730", "[結局|けっきょく]", "adverb", "after all, in the end", "language"),

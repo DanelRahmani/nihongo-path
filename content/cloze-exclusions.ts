@@ -913,6 +913,343 @@ export const CLOZE_EXCLUSIONS: Record<string, string> = {
   "n3-attitude/koto-ni-natte-iru#9x4gdx": "して いる also fits: the family's own rule.",
   // [夏休|なつやす]み は、 [家族|かぞく] で [北海道|ほっかいどう] に [行|い]く こと に ＿＿ ん です。 (なって いる)
   "n3-attitude/koto-ni-natte-iru#1gwzte3": "して いる also fits: the family's own rule.",
+  // More N3 (unit 二十)
+  // [猫|ねこ] の [名前|なまえ] を [呼|よ]びました。 ＿＿、 [猫|ねこ] は すぐ に [走|はし]って きました。 (すると)
+  "n3-more/connectors-then#6r6y92": "そして also fits: and then it came.",
+  // [猫|ねこ] の [名前|なまえ] を [呼|よ]んだ。 ＿＿、 [猫|ねこ] は すぐ に [走|はし]って きた。 (すると)
+  "n3-more/connectors-then#16v8ygt": "そして also fits: and then it came.",
+  // [会議|かいぎ] は [三時|さんじ] に [終|お]わります。 ＿＿、 [四時|よじ] の [電車|でんしゃ] に [乗|の]れます ね。 (そうすると)
+  "n3-more/connectors-then#shf1p9": "それなら and じゃあ also fit: so in that case.",
+  // [会議|かいぎ] は [三時|さんじ] に [終|お]わる。 ＿＿、 [四時|よじ] の [電車|でんしゃ] に [乗|の]れる ね。 (そうすると)
+  "n3-more/connectors-then#npgh9t": "それなら and じゃあ also fit: so in that case.",
+  // [明日|あした] は [兄|あに] も [来|く]る。 ＿＿、 [全部|ぜんぶ] で [六人|ろくにん] だ ね。 (そうすると)
+  "n3-more/connectors-then#126j3ux": "それなら and じゃあ also fit: so in that case.",
+  // [明日|あした] は [兄|あに] も [来|き]ます。 ＿＿、 [全部|ぜんぶ] で [六人|ろくにん] です ね。 (そうすると)
+  "n3-more/connectors-then#iz40sv": "それなら and じゃあ also fit: so in that case.",
+  // [道|みち] が [分|わ]からなく なった。 ＿＿、 [近|ちか]く の [店|みせ] で [聞|き]いて みた。 (そこで)
+  "n3-more/connectors-then#f5lcht": "だから and それで also fit: so.",
+  // [道|みち] が [分|わ]からなく なりました。 ＿＿、 [近|ちか]く の [店|みせ] で [聞|き]いて みました。 (そこで)
+  "n3-more/connectors-then#a3tt8m": "だから and それで also fit: so.",
+  // [雪|ゆき] で [電車|でんしゃ] が [止|と]まって しまいました。 ＿＿、 タクシー で [会社|かいしゃ] に [向|む]かいました。 (そこで)
+  "n3-more/connectors-then#19o28hu": "だから and それで also fit: so.",
+  // [雪|ゆき] で [電車|でんしゃ] が [止|と]まって しまった。 ＿＿、 タクシー で [会社|かいしゃ] に [向|む]かった。 (そこで)
+  "n3-more/connectors-then#bmz0fi": "だから and それで also fit: so.",
+  // お[客|きゃく]さん が [減|へ]って いた。 ＿＿、 [店長|てんちょう] は [新|あたら]しい メニュー を [考|かんが]えた。 (そこで)
+  "n3-more/connectors-then#dwwq6d": "だから and それで also fit: so.",
+  // お[客|きゃく]さん が [減|へ]って いました。 ＿＿、 [店長|てんちょう] は [新|あたら]しい メニュー を [考|かんが]えました。 (そこで)
+  "n3-more/connectors-then#6yvppp": "だから and それで also fit: so.",
+  // [来月|らいげつ]、 [町|まち] の お[祭|まつ]り が あります。 ＿＿、 みなさん に お[願|ねが]い が あります。 (そこで)
+  "n3-more/connectors-then#1toavqj": "だから and それで also fit: so.",
+  // [妹|いもうと] が [泣|な]き[出|だ]した。 ＿＿、 [犬|いぬ] が [来|き]た。 (すると)
+  "n3-more/connectors-then#1lxa6r4": "そして also fits: and then it came.",
+  // [妹|いもうと] が [泣|な]き[出|だ]した。 ＿＿、 [犬|いぬ] を [連|つ]れて きた。 (そこで)
+  "n3-more/connectors-then#1lxkhj": "だから and それで also fit: so.",
+  // ＿＿、 [七時|しちじ] に は [家|いえ] を [出|で]ない と。 (そうすると)
+  "n3-more/connectors-then#pbjwld": "それなら and じゃあ also fit: so in that case.",
+  // [天気予報|てんきよほう] は [晴|は]れ と [言|い]って いた。 ＿＿、 [朝|あさ] から ずっと [雨|あめ] だった。 (ところが)
+  "n3-more/connectors-but#qj9xgw": "でも also fits: but.",
+  // [天気予報|てんきよほう] は [晴|は]れ と [言|い]って いました。 ＿＿、 [朝|あさ] から ずっと [雨|あめ] でした。 (ところが)
+  "n3-more/connectors-but#1r3mu40": "でも also fits: but.",
+  // いつも より [早|はや]く [家|いえ] を [出|で]ました。 ＿＿、 バス が [来|こ]なくて、 [会議|かいぎ] に [遅|おく]れて しまいました。 (ところが)
+  "n3-more/connectors-but#50niw2": "でも also fits: but.",
+  // いつも より [早|はや]く [家|いえ] を [出|で]た。 ＿＿、 バス が [来|こ]なくて、 [会議|かいぎ] に [遅|おく]れて しまった。 (ところが)
+  "n3-more/connectors-but#1m65ub9": "でも also fits: but.",
+  // [有名|ゆうめい] な [店|みせ] だ から、 [楽|たの]しみ に して いた。 ＿＿、 [全然|ぜんぜん] おいしくなかった。 (ところが)
+  "n3-more/connectors-but#1jsylk9": "でも also fits: but.",
+  // [有名|ゆうめい] な [店|みせ] だ から、 [楽|たの]しみ に して いました。 ＿＿、 [全然|ぜんぜん] おいしくなかった です。 (ところが)
+  "n3-more/connectors-but#ggyeha": "でも also fits: but.",
+  // みんな [青|あお] チーム が [勝|か]つ と [思|おも]って いた。 ＿＿、 [最後|さいご] に [負|ま]けて しまった。 (ところが)
+  "n3-more/connectors-but#pr2rhk": "でも also fits: but.",
+  // みんな [青|あお] チーム が [勝|か]つ と [思|おも]って いました。 ＿＿、 [最後|さいご] に [負|ま]けて しまいました。 (ところが)
+  "n3-more/connectors-but#fm95lr": "でも also fits: but.",
+  // [新|あたら]しい スマホ を [買|か]った ん だ。 ＿＿、 すぐ [壊|こわ]れちゃった。 (ところが)
+  "n3-more/connectors-but#z24qpj": "でも also fits: but.",
+  // [最初|さいしょ] は [勝|か]って いた ん だ。 ＿＿、 [雨|あめ] で [中止|ちゅうし] に なっちゃった。 (ところが)
+  "n3-more/connectors-but#1tk2lu": "でも also fits: but.",
+  // [母|はは] が [教|おし]えて くれた ＿＿ [作|つく]ったら、 おいしく できた。 (とおり に)
+  "n3-more/toori#1qqvr91": "よう に also fits: the way.",
+  // [母|はは] が [教|おし]えて くれた ＿＿ [作|つく]ったら、 おいしく できました。 (とおり に)
+  "n3-more/toori#11oitna": "よう に also fits: the way.",
+  // [私|わたし] が [言|い]う ＿＿ [書|か]いて ください。 (とおり に)
+  "n3-more/toori#8p5zd9": "よう に also fits: the way.",
+  // [私|わたし] が [言|い]う ＿＿ [書|か]いて。 (とおり に)
+  "n3-more/toori#1ji3vnd": "よう に also fits: the way.",
+  // [地図|ちず] の ＿＿ [歩|ある]いた のに、 [道|みち] に [迷|まよ]って しまった。 (とおり に)
+  "n3-more/toori#1jewbpu": "よう に also fits: the way.",
+  // [地図|ちず] の ＿＿ [歩|ある]いた のに、 [道|みち] に [迷|まよ]って しまいました。 (とおり に)
+  "n3-more/toori#1y2jjpc": "よう に also fits: the way.",
+  // [説明書|せつめいしょ] の ＿＿ ボタン を [押|お]しました が、 [音|おと] が [出|で]ません。 (とおり に)
+  "n3-more/toori#ife00g": "よう に also fits: the way.",
+  // [説明書|せつめいしょ] の ＿＿ ボタン を [押|お]した けど、 [音|おと] が [出|で]ない。 (とおり に)
+  "n3-more/toori#1t3idwb": "よう に also fits: the way.",
+  // [休|やす]み の [日|ひ] も、 いつも＿＿ [七時|しちじ] に [起|お]きる。 (どおり)
+  "n3-more/toori#13a5jik": "の よう に also fits: as always.",
+  // [休|やす]み の [日|ひ] も、 いつも＿＿ [七時|しちじ] に [起|お]きます。 (どおり)
+  "n3-more/toori#23n6ya": "の よう に also fits: as always.",
+  // [箱|はこ] に [書|か]いて ある ＿＿ [作|つく]った だけ だ よ。 (とおり に)
+  "n3-more/toori#162o9sy": "よう に also fits: the way.",
+  // あの [歌手|かしゅ] の [名前|なまえ]、 [何|なん] でした ＿＿？ (っけ)
+  "n3-more/kke#1pu9yfs": "か also fits: the plain polite question.",
+  // [次|つぎ] の テスト は いつ でした ＿＿？ (っけ)
+  "n3-more/kke#13nm1a2": "か also fits: the plain polite question.",
+  // [会議|かいぎ] は [何時|なんじ] から でした ＿＿？ (っけ)
+  "n3-more/kke#801f4j": "か also fits: the plain polite question.",
+  // [田中|たなか]-さん の [家|いえ] は どこ でした ＿＿？ (っけ)
+  "n3-more/kke#w9djc4": "か also fits: the plain polite question.",
+  // [部屋|へや] の [鍵|かぎ]、 かけた ＿＿？ (っけ)
+  "n3-more/kke#7fmc8p": "かな also fits: I wonder.",
+  // [部屋|へや] の [鍵|かぎ]、 かけました ＿＿？ (っけ)
+  "n3-more/kke#1cw1oro": "か also fits: the plain polite question.",
+  // [昨日|きのう] の [晩|ばん]ご[飯|はん]、 [何|なに] を [食|た]べた ＿＿？ (っけ)
+  "n3-more/kke#1irv4mq": "かな also fits: I wonder.",
+  // [昨日|きのう] の [晩|ばん]ご[飯|はん]、 [何|なに] を [食|た]べました ＿＿？ (っけ)
+  "n3-more/kke#19h586r": "か also fits: the plain polite question.",
+  // [前|まえ] に どこ か で [会|あ]いました ＿＿？ (っけ)
+  "n3-more/kke#enkd4": "か also fits: the plain polite question.",
+  // [前|まえ] に どこ か で [会|あ]った ＿＿？ (っけ)
+  "n3-more/kke#1xrcvpa": "かな also fits: I wonder.",
+  // この [店|みせ]、 こんなに [高|たか]かった ＿＿？ (っけ)
+  "n3-more/kke#ymtkrf": "かな also fits: I wonder.",
+  // この [漢字|かんじ]、 どう [読|よ]む ん でした ＿＿？ (っけ)
+  "n3-more/kke#15vd689": "か also fits: the plain polite question.",
+  // [明日|あした] は [誰|だれ] が [来|く]る ん でした ＿＿？ (っけ)
+  "n3-more/kke#1pojqdp": "か also fits: the plain polite question.",
+  // [次|つぎ] の [駅|えき] で [降|お]りる ん でした ＿＿？ (っけ)
+  "n3-more/kke#6ncdps": "か also fits: the plain polite question.",
+  // [次|つぎ] の [駅|えき] で [降|お]りる ん だ ＿＿？ (っけ)
+  "n3-more/kke#thqu9f": "よね also fits: that's right, isn't it?",
+  // [彼|かれ] は [納豆|なっとう] が [嫌|きら]い なん だ ＿＿？ (っけ)
+  "n3-more/kke#1ar4ytd": "よね also fits: that's right, isn't it?",
+  // [彼|かれ] は [納豆|なっとう] が [嫌|きら]い なん でした ＿＿？ (っけ)
+  "n3-more/kke#c73wwq": "か also fits: the plain polite question.",
+  // [仕事|しごと] の ＿＿ [寄|よ]った だけ だ から、 すぐ [帰|かえ]る よ。 (ついで に)
+  "n3-more/tsuide-ni#9vp455": "[途中|とちゅう] で also fits: on the way.",
+  // [仕事|しごと] の ＿＿ [寄|よ]った だけ です から、 すぐ [帰|かえ]ります よ。 (ついで に)
+  "n3-more/tsuide-ni#2kugyx": "[途中|とちゅう] で also fits: on the way.",
+  // [買|か]い[物|もの] の ＿＿、 [母|はは] の [家|いえ] に [寄|よ]った。 (ついで に)
+  "n3-more/tsuide-ni#pxpyll": "[途中|とちゅう] で also fits: on the way.",
+  // [週末|しゅうまつ] に＿＿、 もっと [寒|さむ]く なる らしい よ。 (かけて)
+  "n3-more/ni-kakete#vw0dmf": "[向|む]かって also fits: towards.",
+  // [駅|えき] から [公園|こうえん] に＿＿、 [新|あたら]しい [店|みせ] が [増|ふ]えて きた。 (かけて)
+  "n3-more/ni-kakete#7apv8n": "[向|む]かって also fits: towards.",
+  // [駅|えき] から [公園|こうえん] に＿＿、 [新|あたら]しい [店|みせ] が [増|ふ]えて きました。 (かけて)
+  "n3-more/ni-kakete#npi5u0": "[向|む]かって also fits: towards.",
+  // この [山|やま] から [海|うみ] に＿＿、 [昔|むかし] は [緑|みどり] が [多|おお]かった です。 (かけて)
+  "n3-more/ni-kakete#19d17ks": "[向|む]かって also fits: towards.",
+  // この [山|やま] から [海|うみ] に＿＿、 [昔|むかし] は [緑|みどり] が [多|おお]かった。 (かけて)
+  "n3-more/ni-kakete#eli3l4": "[向|む]かって also fits: towards.",
+  // [仕事|しごと] に＿＿ [一番|いちばん] [重要|じゅうよう] な の は、 [約束|やくそく] を [守|まも]る こと です。 (おいて)
+  "n3-more/ni-oite#bxevuy": "とって also fits: for.",
+  // [今|いま] の [社会|しゃかい] に＿＿、 ネット は [必要|ひつよう] な もの だ。 (おいて)
+  "n3-more/ni-oite#1p707p7": "とって also fits: for.",
+  // [朝|あさ] [六時|ろくじ] に ＿＿、 [駅|えき] まで [歩|ある]いた。 ([起|お]き)
+  "n3-more/de-aru#1o2xcjg": "The て form also fits.",
+  // [町|まち] の [人口|じんこう] は ＿＿、 [店|みせ] も [少|すく]なく なった。 ([減|へ]り)
+  "n3-more/de-aru#1vusppz": "The て form also fits.",
+  // [学生|がくせい] は この [本|ほん] を ＿＿、 レポート を [書|か]く。 ([読|よ]み)
+  "n3-more/de-aru#1hkiqee": "The て form also fits.",
+  // この [島|しま] は、 [冬|ふゆ] は ＿＿、 [夏|なつ] は とても [暑|あつ]い。 ([寒|さむ]く)
+  "n3-more/de-aru#forie1": "The て form also fits.",
+  // [彼女|かのじょ] は [医者|いしゃ] で ＿＿、 [有名|ゆうめい] な [作家|さっか] で も ある。 (あり)
+  "n3-more/de-aru#2tp2h7": "The て form also fits.",
+  // [駅|えき] で [昔|むかし] の [友達|ともだち] に [会|あ]って、 [二時間|にじかん] も [話|はな]し＿＿ しまいました。 ([込|こ]んで)
+  "n3-more/stem-komu#148kaw8": "The plain て form also fits.",
+  // [駅|えき] で [昔|むかし] の [友達|ともだち] に [会|あ]って、 [二時間|にじかん] も [話|はな]し＿＿ しまった。 ([込|こ]んで)
+  "n3-more/stem-komu#7qav1m": "The plain て form also fits.",
+  // [彼|かれ] は [窓|まど] の [前|まえ] で [何|なに]か [考|かんが]え＿＿ いる。 ([込|こ]んで)
+  "n3-more/stem-komu#1vzf5ln": "The plain て form also fits.",
+  // [彼|かれ] は [窓|まど] の [前|まえ] で [何|なに]か [考|かんが]え＿＿ います。 ([込|こ]んで)
+  "n3-more/stem-komu#1ow3kvz": "The plain て form also fits.",
+  // [祖母|そぼ] は その うそ を [本当|ほんとう] だ と [信|しん]じ＿＿ います。 ([込|こ]んで)
+  "n3-more/stem-komu#o3wfjw": "The plain て form also fits.",
+  // [祖母|そぼ] は その うそ を [本当|ほんとう] だ と [信|しん]じ＿＿ いる。 ([込|こ]んで)
+  "n3-more/stem-komu#s1jzj6": "The plain て form also fits.",
+  // それ は [信|しん]じ＿＿ [話|はなし] です。 (がたい)
+  "n3-more/stem-gatai#1oib05a": "られない also fits: can't believe, can't forget, can't throw away.",
+  // それ は [信|しん]じ＿＿ [話|はなし] だ。 (がたい)
+  "n3-more/stem-gatai#1w85u1u": "られない also fits: can't believe, can't forget, can't throw away.",
+  // あの [夏|なつ] の [旅行|りょこう] は、 [忘|わす]れ＿＿ [思|おも]い[出|で] に なりました。 (がたい)
+  "n3-more/stem-gatai#rsvzrx": "られない also fits: can't believe, can't forget, can't throw away.",
+  // あの [夏|なつ] の [旅行|りょこう] は、 [忘|わす]れ＿＿ [思|おも]い[出|で] に なった。 (がたい)
+  "n3-more/stem-gatai#bv16g5": "られない also fits: can't believe, can't forget, can't throw away.",
+  // [古|ふる]い [時計|とけい] だ が、 [祖母|そぼ] に もらった [物|もの] な ので [捨|す]て＿＿。 (がたい)
+  "n3-more/stem-gatai#1vimsjf": "られない also fits: can't believe, can't forget, can't throw away.",
+  // [電気|でんき] の ない [生活|せいかつ] は、 [想像|そうぞう] し＿＿。 (がたい)
+  "n3-more/stem-gatai#fynxaz": "にくい also fits: hard to.",
+  // [電気|でんき] の ない [生活|せいかつ] は、 [想像|そうぞう] し＿＿ です。 (がたい)
+  "n3-more/stem-gatai#13oletl": "にくい also fits: hard to.",
+  // [彼|かれ] の [説明|せつめい] は [理解|りかい] し＿＿。 (がたい)
+  "n3-more/stem-gatai#1189fnv": "にくい also fits: hard to.",
+  // ドア を [開|あ]け＿＿ に しないで ください。 (っぱなし)
+  "n3-more/ppanashi#84zd8m": "た まま also fits: left that way.",
+  // ドア を [開|あ]け＿＿ に しないで。 (っぱなし)
+  "n3-more/ppanashi#cfg61k": "た まま also fits: left that way.",
+  // [昨日|きのう] は テレビ を つけ＿＿ で [寝|ね]て しまった。 (っぱなし)
+  "n3-more/ppanashi#1aruvdn": "た まま also fits: left that way.",
+  // [昨日|きのう] は テレビ を つけ＿＿ で [寝|ね]て しまいました。 (っぱなし)
+  "n3-more/ppanashi#5b60k1": "た まま also fits: left that way.",
+  // [借|か]り＿＿ だった [本|ほん] を、 やっと [返|かえ]しました。 (っぱなし)
+  "n3-more/ppanashi#17mfjma": "た まま also fits: left that way.",
+  // [借|か]り＿＿ だった [本|ほん] を、 やっと [返|かえ]した。 (っぱなし)
+  "n3-more/ppanashi#8epu9": "た まま also fits: left that way.",
+  // [台所|だいどころ] の [電気|でんき]、 また つけ＿＿ だった よ。 (っぱなし)
+  "n3-more/ppanashi#aixr27": "た まま also fits: left that way.",
+  // [冷蔵庫|れいぞうこ] も [開|あ]け＿＿ だった し… (っぱなし)
+  "n3-more/ppanashi#1mofiw1": "た まま also fits: left that way.",
+  // うち の チーム は、 [今年|ことし] ずっと [負|ま]け＿＿ だ。 (っぱなし)
+  "n3-more/ppanashi#1lyk0ey": "て ばかり also fits: nothing but.",
+  // うち の チーム は、 [今年|ことし] ずっと [負|ま]け＿＿ です。 (っぱなし)
+  "n3-more/ppanashi#1vfet5i": "て ばかり also fits: nothing but.",
+  // [二人|ふたり]＿＿ で [話|はな]したい こと が あります。 (きり)
+  "n3-more/ppanashi#1k928hv": "だけ also fits: only, just.",
+  // [二人|ふたり]＿＿ で [話|はな]したい こと が ある ん だ。 (きり)
+  "n3-more/ppanashi#1uizqv2": "だけ also fits: only, just.",
+  // [子供|こども]たち が [出|で]かけて、 [家|いえ] に [一人|ひとり]＿＿ に なった。 (きり)
+  "n3-more/ppanashi#14z7pm5": "だけ also fits: only, just.",
+  // [子供|こども]たち が [出|で]かけて、 [家|いえ] に [一人|ひとり]＿＿ に なりました。 (きり)
+  "n3-more/ppanashi#18337r9": "だけ also fits: only, just.",
+  // [彼|かれ] と [話|はな]した の は、 [一度|いちど]＿＿ です。 (きり)
+  "n3-more/ppanashi#5ja05f": "だけ also fits: only, just.",
+  // [彼|かれ] と [話|はな]した の は、 [一度|いちど]＿＿ だ。 (きり)
+  "n3-more/ppanashi#1iudabx": "だけ also fits: only, just.",
+  // [残|のこ]って いる お[金|かね] は、 これ＿＿ だ。 (きり)
+  "n3-more/ppanashi#9nfcl4": "だけ also fits: only, just.",
+  // [残|のこ]って いる お[金|かね] は、 これ＿＿ です。 (きり)
+  "n3-more/ppanashi#9c4la4": "だけ also fits: only, just.",
+  // [昨日|きのう] は [二人|ふたり] ＿＿ で [食事|しょくじ] を した。 (だけ)
+  "n3-more/ppanashi#d7qpc1": "だけ also fits: only, just.",
+  // [昨日|きのう] は [二人|ふたり]＿＿ で [食事|しょくじ] を した。 (きり)
+  "n3-more/ppanashi#191wl9": "だけ also fits: only, just.",
+  // [兄|あに] は [朝|あさ] [出|で]かけた ＿＿、 まだ [帰|かえ]って きません。 (きり)
+  "n3-more/ppanashi#xt861y": "まま also fits: went out, and still not back.",
+  // [兄|あに] は [朝|あさ] [出|で]かけた ＿＿、 まだ [帰|かえ]って こない。 (きり)
+  "n3-more/ppanashi#aitunu": "まま also fits: went out, and still not back.",
+  // [彼女|かのじょ] は 「ごめん」 と [言|い]った ＿＿、 [何|なに] も [話|はな]さなかった。 (きり)
+  "n3-more/ppanashi#116ke5m": "まま also fits: went out, and still not back.",
+  // [彼女|かのじょ] は 「ごめん」 と [言|い]った ＿＿、 [何|なに] も [話|はな]しません でした。 (きり)
+  "n3-more/ppanashi#r4d20g": "まま also fits: went out, and still not back.",
+  // この レポート は [間違|まちが]い＿＿ です。 (だらけ)
+  "n3-more/darake#1x819f5": "ばかり also fits: nothing but.",
+  // この レポート は [間違|まちが]い＿＿ だ。 (だらけ)
+  "n3-more/darake#51mmh7": "ばかり also fits: nothing but.",
+  // [祭|まつ]り の [後|あと]、 [公園|こうえん] は ごみ＿＿ だった。 (だらけ)
+  "n3-more/darake#5v7scx": "ばかり also fits: nothing but.",
+  // [祭|まつ]り の [後|あと]、 [公園|こうえん] は ごみ＿＿ でした。 (だらけ)
+  "n3-more/darake#1eumdca": "ばかり also fits: nothing but.",
+  // [彼|かれ] の [話|はなし] は うそ＿＿ だ から、 [信|しん]じない ほう が いい よ。 (だらけ)
+  "n3-more/darake#1gzt7fu": "ばかり also fits: nothing but.",
+  // [彼|かれ] の [部屋|へや] は [本|ほん] ＿＿ だ。 (ばかり)
+  "n3-more/darake#1ftlwyn": "だけ also fits: only books.",
+  // この ゲーム は ルール が [簡単|かんたん] で、 [初心者|しょしんしゃ]＿＿ です。 ([向|む]き)
+  "n3-more/muki-muke#1ng6jyd": "[向|む]け and [用|よう] also fit: for them.",
+  // この ゲーム は ルール が [簡単|かんたん] で、 [初心者|しょしんしゃ]＿＿ だ よ。 ([向|む]き)
+  "n3-more/muki-muke#1t29hrz": "[向|む]け and [用|よう] also fit: for them.",
+  // もう [少|すこ]し [夏|なつ]＿＿ の [服|ふく] は ありません か？ ([向|む]き)
+  "n3-more/muki-muke#bde72w": "[向|む]け and [用|よう] also fit: for them.",
+  // もう [少|すこ]し [夏|なつ]＿＿ の [服|ふく] は ない？ ([向|む]き)
+  "n3-more/muki-muke#4uo43p": "[向|む]け and [用|よう] also fit: for them.",
+  // これ は [軽|かる]くて [乗|の]りやすい ので、 [初|はじ]めて の [人|ひと]＿＿ です よ。 ([向|む]き)
+  "n3-more/muki-muke#xq84lq": "[向|む]け and [用|よう] also fit: for them.",
+  // これ は [小学生|しょうがくせい]＿＿ の [辞書|じしょ] です。 ([向|む]け)
+  "n3-more/muki-muke#q8egg1": "の ため and [用|よう] also fit: for them.",
+  // これ は [小学生|しょうがくせい]＿＿ の [辞書|じしょ] だ よ。 ([向|む]け)
+  "n3-more/muki-muke#1rgeb3f": "の ため and [用|よう] also fit: for them.",
+  // この [大学|だいがく] に は、 [留学生|りゅうがくせい]＿＿ の クラス が たくさん ある。 ([向|む]け)
+  "n3-more/muki-muke#1q1itao": "の ため and [用|よう] also fit: for them.",
+  // この [大学|だいがく] に は、 [留学生|りゅうがくせい]＿＿ の クラス が たくさん あります。 ([向|む]け)
+  "n3-more/muki-muke#58bfxa": "の ため and [用|よう] also fit: for them.",
+  // この [小説|しょうせつ] は、 [若|わか]い [人|ひと]＿＿ に [書|か]かれた。 ([向|む]け)
+  "n3-more/muki-muke#x90x5d": "の ため and [用|よう] also fit: for them.",
+  // この [小説|しょうせつ] は、 [若|わか]い [人|ひと]＿＿ に [書|か]かれました。 ([向|む]け)
+  "n3-more/muki-muke#8o9xg2": "の ため and [用|よう] also fit: for them.",
+  // すみません、 [子供|こども]＿＿ の [自転車|じてんしゃ] は あります か？ ([向|む]け)
+  "n3-more/muki-muke#1m4rtu0": "の ため and [用|よう] also fit: for them.",
+  // [雨|あめ] が [降|ふ]った ＿＿、 [道|みち] が ぬれて いる。 (から)
+  "n3-more/koto-kara#jkin0h": "ので and ため also fit: because.",
+  // [寒|さむ]く なる ＿＿、 [風邪|かぜ] を [引|ひ]く [人|ひと] が [増|ふ]えて います。 (とともに)
+  "n3-more/to-tomo-ni#1fhpprs": "につれて also fits: as one thing changes.",
+  // [寒|さむ]く なる ＿＿、 [風邪|かぜ] を [引|ひ]く [人|ひと] が [増|ふ]えて いる。 (とともに)
+  "n3-more/to-tomo-ni#1j018f2": "につれて also fits: as one thing changes.",
+  // [町|まち] の [人口|じんこう] が [増|ふ]える ＿＿、 [新|あたら]しい [店|みせ] も [増|ふ]えて きた。 (とともに)
+  "n3-more/to-tomo-ni#1kub0iy": "につれて also fits: as one thing changes.",
+  // [町|まち] の [人口|じんこう] が [増|ふ]える ＿＿、 [新|あたら]しい [店|みせ] も [増|ふ]えて きました。 (とともに)
+  "n3-more/to-tomo-ni#1j73eth": "につれて also fits: as one thing changes.",
+  // ドア が [開|あ]いた ＿＿、 [犬|いぬ] が [外|そと] に [走|はし]って いった。 (と [同時|どうじ] に)
+  "n3-more/to-tomo-ni#17p326u": "とたん also fits: the moment it opened.",
+  // ドア が [開|あ]いた ＿＿、 [犬|いぬ] が [外|そと] に [走|はし]って いきました。 (と [同時|どうじ] に)
+  "n3-more/to-tomo-ni#19rxeb": "とたん also fits: the moment it opened.",
+  // [彼|かれ] の [部屋|へや] は [本|ほん]＿＿ だ。 (だらけ)
+  "n3-more/darake#1hnjliw": "pair line: the other side fits the same gap",
+  // この [島|しま] は、 [猫|ねこ] が [多|おお]い ＿＿ から 「[猫|ねこ] の [島|しま]」 と [呼|よ]ばれて います。 (こと)
+  "n3-more/koto-kara#c5zbi3": "こと alone is the only possible answer; with から in the gap, から and ので fit.",
+  // この [島|しま] は、 [猫|ねこ] が [多|おお]い ＿＿ から 「[猫|ねこ] の [島|しま]」 と [呼|よ]ばれて いる。 (こと)
+  "n3-more/koto-kara#1xureyf": "こと alone is the only possible answer; with から in the gap, から and ので fit.",
+  // [花火|はなび] が よく [見|み]える ＿＿ から、 この [橋|はし] は 「[花火|はなび] の [橋|はし]」 と [呼|よ]ばれる よう に なった。 (こと)
+  "n3-more/koto-kara#1meme8s": "こと alone is the only possible answer; with から in the gap, から and ので fit.",
+  // [花火|はなび] が よく [見|み]える ＿＿ から、 この [橋|はし] は 「[花火|はなび] の [橋|はし]」 と [呼|よ]ばれる よう に なりました。 (こと)
+  "n3-more/koto-kara#1bpmrqo": "こと alone is the only possible answer; with から in the gap, から and ので fit.",
+  // [同|おな]じ [大学|だいがく] だった ＿＿ から、 [二人|ふたり] は よく [話|はな]す よう に なりました。 (こと)
+  "n3-more/koto-kara#rf1l17": "こと alone is the only possible answer; with から in the gap, から and ので fit.",
+  // [同|おな]じ [大学|だいがく] だった ＿＿ から、 [二人|ふたり] は よく [話|はな]す よう に なった。 (こと)
+  "n3-more/koto-kara#qq8mur": "こと alone is the only possible answer; with から in the gap, から and ので fit.",
+  // [駅|えき] に [近|ちか]くて [便利|べんり] な ＿＿ から、 この [町|まち] は [若|わか]い [人|ひと] に [人気|にんき] が ある。 (こと)
+  "n3-more/koto-kara#8wuvfo": "こと alone is the only possible answer; with から in the gap, から and ので fit.",
+  // [駅|えき] に [近|ちか]くて [便利|べんり] な ＿＿ から、 この [町|まち] は [若|わか]い [人|ひと] に [人気|にんき] が あります。 (こと)
+  "n3-more/koto-kara#acybmi": "こと alone is the only possible answer; with から in the gap, から and ので fit.",
+  // [声|こえ] が よく [似|に]て いる ＿＿ から、 [二人|ふたり] は [兄弟|きょうだい] だ と [分|わ]かりました。 (こと)
+  "n3-more/koto-kara#z7vxf5": "こと alone is the only possible answer; with から in the gap, から and ので fit.",
+  // [声|こえ] が よく [似|に]て いる ＿＿ から、 [二人|ふたり] は [兄弟|きょうだい] だ と [分|わ]かった。 (こと)
+  "n3-more/koto-kara#k0vdsp": "こと alone is the only possible answer; with から in the gap, から and ので fit.",
+  // [古|ふる]い [皿|さら] が たくさん [見|み]つかった ＿＿ から、 [昔|むかし] ここ に [町|まち] が あった と [考|かんが]えられて います。 (こと)
+  "n3-more/koto-kara#fdjn58": "こと alone is the only possible answer; with から in the gap, から and ので fit.",
+  // [古|ふる]い [皿|さら] が たくさん [見|み]つかった ＿＿ から、 [昔|むかし] ここ に [町|まち] が あった と [考|かんが]えられて いる。 (こと)
+  "n3-more/koto-kara#1vkxgaa": "こと alone is the only possible answer; with から in the gap, から and ので fit.",
+  // [窓|まど] が [割|わ]られて いた ＿＿ から、 [誰|だれ]か が [入|はい]った と [分|わ]かった。 (こと)
+  "n3-more/koto-kara#kcpobf": "こと alone is the only possible answer; with から in the gap, から and ので fit.",
+  // [窓|まど] が [割|わ]られて いた ＿＿ から、 [誰|だれ]か が [入|はい]った と [分|わ]かりました。 (こと)
+  "n3-more/koto-kara#rmk08z": "こと alone is the only possible answer; with から in the gap, から and ので fit.",
+  // [店|みせ] の [前|まえ] に いつも [人|ひと] が [並|なら]んで いる ＿＿ から、 [人気|にんき] が ある こと が [分|わ]かります。 (こと)
+  "n3-more/koto-kara#16nlu57": "こと alone is the only possible answer; with から in the gap, から and ので fit.",
+  // [店|みせ] の [前|まえ] に いつも [人|ひと] が [並|なら]んで いる ＿＿ から、 [人気|にんき] が ある こと が [分|わ]かる。 (こと)
+  "n3-more/koto-kara#1w6s9yh": "こと alone is the only possible answer; with から in the gap, から and ので fit.",
+  // [道|みち] が ぬれて いる ＿＿ から、 [雨|あめ] が [降|ふ]った と [分|わ]かる。 (こと)
+  "n3-more/koto-kara#zyyi9z": "こと alone is the only possible answer; with から in the gap, から and ので fit.",
+  // [昔|むかし]、 [山|やま] の [猿|さる] が よく [渡|わた]って いた ＿＿ から、 この [名前|なまえ] に なりました。 (こと)
+  "n3-more/koto-kara#r7s6m": "こと alone is the only possible answer; with から in the gap, から and ので fit.",
+  // [思|おも]った ＿＿、 あの [映画|えいが] は [面白|おもしろ]くなかった。 (とおり)
+  "n3-more/toori#1xabbrm": "よう に also fits: as I thought.",
+  // [思|おも]った ＿＿、 あの [映画|えいが] は [面白|おもしろ]くなかった です。 (とおり)
+  "n3-more/toori#vjxfbi": "よう に also fits: as I thought.",
+  // コンビニ に [行|い]く ＿＿、 この [手紙|てがみ] を [出|だ]して くれます か？ (ついで に)
+  "n3-more/tsuide-ni#ih2vvx": "[途中|とちゅう] で also fits: on the way.",
+  // コンビニ に [行|い]く ＿＿、 この [手紙|てがみ] を [出|だ]して くれる？ (ついで に)
+  "n3-more/tsuide-ni#fvrra2": "[途中|とちゅう] で also fits: on the way.",
+  // [買|か]い[物|もの] の ＿＿、 [図書館|としょかん] で [本|ほん] を [借|か]りて きました。 (ついで に)
+  "n3-more/tsuide-ni#zr71xe": "[途中|とちゅう] で also fits: on the way.",
+  // [買|か]い[物|もの] の ＿＿、 [図書館|としょかん] で [本|ほん] を [借|か]りて きた。 (ついで に)
+  "n3-more/tsuide-ni#1j00ibl": "[途中|とちゅう] で also fits: on the way.",
+  // [旅行|りょこう] の ＿＿、 [大学|だいがく] の [友達|ともだち] に [会|あ]って きた。 (ついで に)
+  "n3-more/tsuide-ni#w7nnk5": "[途中|とちゅう] で also fits: on the way.",
+  // [旅行|りょこう] の ＿＿、 [大学|だいがく] の [友達|ともだち] に [会|あ]って きました。 (ついで に)
+  "n3-more/tsuide-ni#ewu0py": "[途中|とちゅう] で also fits: on the way.",
+  // [散歩|さんぽ] の ＿＿、 ごみ を [出|だ]して きて。 (ついで に)
+  "n3-more/tsuide-ni#184nua0": "[途中|とちゅう] で also fits: on the way.",
+  // [散歩|さんぽ] の ＿＿、 ごみ を [出|だ]して きて ください。 (ついで に)
+  "n3-more/tsuide-ni#bvdvue": "[途中|とちゅう] で also fits: on the way.",
+  // [出張|しゅっちょう] で [京都|きょうと] に [行|い]った ＿＿、 [有名|ゆうめい] な お[寺|てら] を [見|み]て きた。 (ついで に)
+  "n3-more/tsuide-ni#40gsdt": "ときに also fits: when I went.",
+  // [出張|しゅっちょう] で [京都|きょうと] に [行|い]った ＿＿、 [有名|ゆうめい] な お[寺|てら] を [見|み]て きました。 (ついで に)
+  "n3-more/tsuide-ni#ds9kxe": "ときに also fits: when I went.",
+  // お[茶|ちゃ] を [入|い]れる ＿＿、 [私|わたし] の も [入|い]れて。 (ついで に)
+  "n3-more/tsuide-ni#1dq3bhv": "なら also fits: if you're making some.",
+  // お[茶|ちゃ] を [入|い]れる ＿＿、 [私|わたし] の も [入|い]れて ください。 (ついで に)
+  "n3-more/tsuide-ni#u26d8v": "なら also fits: if you're making some.",
+  // [言葉|ことば] は [時代|じだい] ＿＿ [変|か]わる。 (とともに)
+  "n3-more/to-tomo-ni#wj0t2k": "につれて also fits: with the times.",
+  // [言葉|ことば] は [時代|じだい] ＿＿ [変|か]わります。 (とともに)
+  "n3-more/to-tomo-ni#15wqtk2": "につれて also fits: with the times.",
+  // いつ の [時代|じだい] に＿＿ も、 [健康|けんこう] は [大切|たいせつ] な もの だ。 (おいて)
+  "n3-more/ni-oite#dub8c6": "なって and あって also fit: in any age.",
 };
 
 /**
@@ -2260,4 +2597,193 @@ export const CLOZE_ALSO: Record<string, string[]> = {
   "n3-attitude/marude#1bighh9": ["ちょうど"],
   // [彼女|かのじょ] の [歌|うた] は、 ＿＿ プロ の よう でした。 (まるで)
   "n3-attitude/marude#b9g906": ["ちょうど"],
+  // More N3 (unit 二十)
+  // [朝|あさ]、 カーテン を [開|あ]けた。 ＿＿、 [外|そと] は [雪|ゆき] だった。 (すると)
+  "n3-more/connectors-then#1c2kwup": ["そう したら", "そしたら"],
+  // [朝|あさ]、 カーテン を [開|あ]けました。 ＿＿、 [外|そと] は [雪|ゆき] でした。 (すると)
+  "n3-more/connectors-then#14u015p": ["そう したら", "そしたら"],
+  // [古|ふる]い [箱|はこ] を [開|あ]けました。 ＿＿、 [中|なか] に [祖母|そぼ] の [写真|しゃしん] が ありました。 (すると)
+  "n3-more/connectors-then#1z11qyg": ["そう したら", "そしたら"],
+  // [古|ふる]い [箱|はこ] を [開|あ]けた。 ＿＿、 [中|なか] に [祖母|そぼ] の [写真|しゃしん] が あった。 (すると)
+  "n3-more/connectors-then#33q4ql": ["そう したら", "そしたら"],
+  // [電気|でんき] を [消|け]した。 ＿＿、 [隣|となり] の [部屋|へや] から [変|へん] な [音|おと] が [聞|き]こえて きた。 (すると)
+  "n3-more/connectors-then#llq549": ["そう したら", "そしたら"],
+  // [電気|でんき] を [消|け]しました。 ＿＿、 [隣|となり] の [部屋|へや] から [変|へん] な [音|おと] が [聞|き]こえて きました。 (すると)
+  "n3-more/connectors-then#15vpmhz": ["そう したら", "そしたら"],
+  // [毎日|まいにち] [一時間|いちじかん] [歩|ある]いて ください。 ＿＿、 [夜|よる] よく [眠|ねむ]れます よ。 (そうすると)
+  "n3-more/connectors-then#xifwp6": ["そう すれば", "そう したら", "そしたら", "すると"],
+  // [毎日|まいにち] [一時間|いちじかん] [歩|ある]いて。 ＿＿、 [夜|よる] よく [眠|ねむ]れる よ。 (そうすると)
+  "n3-more/connectors-then#vv1kwu": ["そう すれば", "そう したら", "そしたら", "すると"],
+  // [次|つぎ] の [角|かど] を [右|みぎ] に [曲|ま]がって ください。 ＿＿、 [橋|はし] が [見|み]えます よ。 (そうすると)
+  "n3-more/connectors-then#1lra6y4": ["そう すれば", "そう したら", "そしたら", "すると"],
+  // [次|つぎ] の [角|かど] を [右|みぎ] に [曲|ま]がって。 ＿＿、 [橋|はし] が [見|み]える よ。 (そうすると)
+  "n3-more/connectors-then#rauhw8": ["そう すれば", "そう したら", "そしたら", "すると"],
+  // [今日|きょう] は [寒|さむ]い です ね。 ＿＿、 [冬休|ふゆやす]み は どこ か に [行|い]きます か？ (ところで)
+  "n3-more/connectors-but#1ot62m8": ["そう いえば"],
+  // [今日|きょう] は [寒|さむ]い ね。 ＿＿、 [冬休|ふゆやす]み は どこ か に [行|い]く？ (ところで)
+  "n3-more/connectors-but#1q86m8u": ["そう いえば"],
+  // この ケーキ、 おいしい ね。 ＿＿、 [新|あたら]しい [仕事|しごと] は どう？ (ところで)
+  "n3-more/connectors-but#1te4izs": ["そう いえば"],
+  // この ケーキ、 おいしい です ね。 ＿＿、 [新|あたら]しい [仕事|しごと] は どう です か？ (ところで)
+  "n3-more/connectors-but#xulvl9": ["そう いえば"],
+  // [会議|かいぎ] の [準備|じゅんび] は [終|お]わりました よ。 ＿＿、 [山田|やまだ]-さん は [今日|きょう] お[休|やす]み です か？ (ところで)
+  "n3-more/connectors-but#1f4mx0f": ["そう いえば"],
+  // [会議|かいぎ] の [準備|じゅんび] は [終|お]わった よ。 ＿＿、 [山田|やまだ]-さん は [今日|きょう] お[休|やす]み？ (ところで)
+  "n3-more/connectors-but#70h6ri": ["そう いえば"],
+  // レポート、 [読|よ]んだ よ。 よく できて いた。 ＿＿、 [来週|らいしゅう] の [金曜日|きんようび] は [暇|ひま]？ (ところで)
+  "n3-more/connectors-but#1edgnva": ["そう いえば"],
+  // レポート、 [読|よ]みました よ。 よく できて いました。 ＿＿、 [来週|らいしゅう] の [金曜日|きんようび] は [暇|ひま] です か？ (ところで)
+  "n3-more/connectors-but#comxb0": ["そう いえば"],
+  // [私|わたし] は この [町|まち] が [好|す]き です。 ＿＿、 [人|ひと] が みんな [優|やさ]しい から です。 (なぜなら)
+  "n3-more/connectors-but#bek1ch": ["なぜなら ば", "なぜか と いう と", "と いう の は", "と いう の も"],
+  // [私|わたし] は この [町|まち] が [好|す]き だ。 ＿＿、 [人|ひと] が みんな [優|やさ]しい から だ。 (なぜなら)
+  "n3-more/connectors-but#1yzbli5": ["なぜなら ば", "なぜか と いう と", "と いう の は", "と いう の も", "だって"],
+  // [今年|ことし] は [旅行|りょこう] に [行|い]かない。 ＿＿、 [貯金|ちょきん] を [始|はじ]めた から だ。 (なぜなら)
+  "n3-more/connectors-but#10xi0fz": ["なぜなら ば", "なぜか と いう と", "と いう の は", "と いう の も", "だって"],
+  // [今年|ことし] は [旅行|りょこう] に [行|い]きません。 ＿＿、 [貯金|ちょきん] を [始|はじ]めた から です。 (なぜなら)
+  "n3-more/connectors-but#u8gmrv": ["なぜなら ば", "なぜか と いう と", "と いう の は", "と いう の も"],
+  // [外国|がいこく] の [言葉|ことば] を [習|なら]う の は [大切|たいせつ] だ。 ＿＿、 [違|ちが]う [考|かんが]え[方|かた] が [分|わ]かる から だ。 (なぜなら)
+  "n3-more/connectors-but#1tsk8n5": ["なぜなら ば", "なぜか と いう と", "と いう の は", "と いう の も", "だって"],
+  // [外国|がいこく] の [言葉|ことば] を [習|なら]う の は [大切|たいせつ] です。 ＿＿、 [違|ちが]う [考|かんが]え[方|かた] が [分|わ]かる から です。 (なぜなら)
+  "n3-more/connectors-but#1pug4oj": ["なぜなら ば", "なぜか と いう と", "と いう の は", "と いう の も"],
+  // [彼|かれ] の [話|はなし] は [信|しん]じられません。 ＿＿、 [前|まえ] に も うそ を [言|い]った から です。 (なぜなら)
+  "n3-more/connectors-but#hcobd7": ["なぜなら ば", "なぜか と いう と", "と いう の は", "と いう の も"],
+  // [彼|かれ] の [話|はなし] は [信|しん]じられない。 ＿＿、 [前|まえ] に も うそ を [言|い]った から だ。 (なぜなら)
+  "n3-more/connectors-but#1repe1v": ["なぜなら ば", "なぜか と いう と", "と いう の は", "と いう の も", "だって"],
+  // [新|あたら]しい スマホ を [買|か]った ん だ。 ＿＿、 [明日|あした]、 [暇|ひま]？ (ところで)
+  "n3-more/connectors-but#11m0gb5": ["そう いえば"],
+  // それ は [残念|ざんねん] だった ね。 ＿＿、 [宿題|しゅくだい] は もう [出|だ]した？ (ところで)
+  "n3-more/connectors-but#3c7nv": ["そう いえば"],
+  // [約束|やくそく]＿＿、 [父|ちち] は [日曜日|にちようび] に [公園|こうえん] に [連|つ]れて いって くれた。 (どおり)
+  "n3-more/toori#n95aln": ["どおり に", "の とおり", "の とおり に"],
+  // [約束|やくそく]＿＿、 [父|ちち] は [日曜日|にちようび] に [公園|こうえん] に [連|つ]れて いって くれました。 (どおり)
+  "n3-more/toori#1ckgl0s": ["どおり に", "の とおり", "の とおり に"],
+  // [会議|かいぎ] は [予定|よてい]＿＿ [三時|さんじ] に [始|はじ]まります。 (どおり)
+  "n3-more/toori#y1ldnh": ["どおり に", "の とおり", "の とおり に"],
+  // [会議|かいぎ] は [予定|よてい]＿＿ [三時|さんじ] に [始|はじ]まる。 (どおり)
+  "n3-more/toori#1sw9047": ["どおり に", "の とおり", "の とおり に"],
+  // ここ に お[名前|なまえ] と ご[住所|じゅうしょ] を [書|か]き＿＿ ください。 ([込|こ]んで)
+  "n3-more/stem-komu#c0xcmd": ["[入|い]れて"],
+  // この [部屋|へや] は [広|ひろ]い と は [言|い]い＿＿ です。 (がたい)
+  "n3-more/stem-gatai#10wpqse": ["にくい"],
+  // この [部屋|へや] は [広|ひろ]い と は [言|い]い＿＿。 (がたい)
+  "n3-more/stem-gatai#1yp9c6a": ["にくい"],
+  // [今|いま] の [計画|けいかく] は、 [十分|じゅうぶん] だ と は [言|い]い＿＿。 (がたい)
+  "n3-more/stem-gatai#1eridhu": ["にくい"],
+  // [今|いま] の [計画|けいかく] は、 [十分|じゅうぶん] だ と は [言|い]い＿＿ です。 (がたい)
+  "n3-more/stem-gatai#h059hq": ["にくい"],
+  // [彼|かれ] の [説明|せつめい] は [分|わ]かり＿＿。 (にくい)
+  "n3-more/stem-gatai#1h7j1ip": ["づらい"],
+  // [電車|でんしゃ] が [混|こ]んで いて、 [大阪|おおさか] まで [立|た]ち＿＿ でした。 (っぱなし)
+  "n3-more/ppanashi#5cu9y2": ["[続|つづ]け"],
+  // [電車|でんしゃ] が [混|こ]んで いて、 [大阪|おおさか] まで [立|た]ち＿＿ だった。 (っぱなし)
+  "n3-more/ppanashi#1ijzp8h": ["[続|つづ]け"],
+  // [今日|きょう] は [朝|あさ] から [電話|でんわ] が [鳴|な]り＿＿ だ。 (っぱなし)
+  "n3-more/ppanashi#1wbcqh": ["[続|つづ]け"],
+  // [今日|きょう] は [朝|あさ] から [電話|でんわ] が [鳴|な]り＿＿ です。 (っぱなし)
+  "n3-more/ppanashi#rweijz": ["[続|つづ]け"],
+  // [先輩|せんぱい] と は、 [去年|きょねん] の [夏|なつ] に [会|あ]った ＿＿ だ。 (きり)
+  "n3-more/ppanashi#bkwpcp": ["っきり"],
+  // [先輩|せんぱい] と は、 [去年|きょねん] の [夏|なつ] に [会|あ]った ＿＿ です。 (きり)
+  "n3-more/ppanashi#w1h6j3": ["っきり"],
+  // あの [喫茶店|きっさてん] に は、 [学生|がくせい] の とき に [行|い]った ＿＿ です。 (きり)
+  "n3-more/ppanashi#af22qk": ["っきり"],
+  // あの [喫茶店|きっさてん] に は、 [学生|がくせい] の とき に [行|い]った ＿＿ だ。 (きり)
+  "n3-more/ppanashi#15r52zc": ["っきり"],
+  // [雨|あめ] の [中|なか] で サッカー を して、 [靴|くつ] が [泥|どろ]＿＿ に なりました。 (だらけ)
+  "n3-more/darake#a267kn": ["まみれ"],
+  // [雨|あめ] の [中|なか] で サッカー を して、 [靴|くつ] が [泥|どろ]＿＿ に なった。 (だらけ)
+  "n3-more/darake#192kzdb": ["まみれ"],
+  // このごろ [掃除|そうじ] を して いない ので、 [本|ほん] が ほこり＿＿ です。 (だらけ)
+  "n3-more/darake#1vqj27a": ["まみれ"],
+  // このごろ [掃除|そうじ] を して いない から、 [本|ほん] が ほこり＿＿ だ。 (だらけ)
+  "n3-more/darake#1csz5g5": ["まみれ"],
+  // どう した の？ [服|ふく] が [泥|どろ]＿＿ だ よ。 (だらけ)
+  "n3-more/darake#1c38tdh": ["まみれ"],
+  // その まま [入|はい]らないで。 [廊下|ろうか] も [泥|どろ]＿＿ に なっちゃう。 (だらけ)
+  "n3-more/darake#o78zgo": ["まみれ"],
+  // しわ＿＿ の シャツ を [着|き]て、 [会社|かいしゃ] に [行|い]って しまった。 (だらけ)
+  "n3-more/darake#tqm3h5": ["くちゃ"],
+  // しわ＿＿ の シャツ を [着|き]て、 [会社|かいしゃ] に [行|い]って しまいました。 (だらけ)
+  "n3-more/darake#ykrftv": ["くちゃ"],
+  // [料理|りょうり] が できる ＿＿、 カレー と ラーメン だけ です。 (と いっても)
+  "n3-more/to-ittemo#1qos54b": ["と は いっても", "って いっても"],
+  // [料理|りょうり] が できる ＿＿、 カレー と ラーメン だけ だ よ。 (と いっても)
+  "n3-more/to-ittemo#1hzqikl": ["と は いっても", "って いっても"],
+  // [庭|にわ] が ある ＿＿、 [花|はな] が [少|すこ]し ある だけ だ。 (と いっても)
+  "n3-more/to-ittemo#6e296p": ["と は いっても", "って いっても"],
+  // [庭|にわ] が ある ＿＿、 [花|はな] が [少|すこ]し ある だけ です。 (と いっても)
+  "n3-more/to-ittemo#1g1n4k7": ["と は いっても", "って いっても"],
+  // [休|やす]み ＿＿、 [今日|きょう] は [家|いえ] で [仕事|しごと] を します。 (と いっても)
+  "n3-more/to-ittemo#7z7ygc": ["と は いっても", "って いっても"],
+  // [休|やす]み ＿＿、 [今日|きょう] は [家|いえ] で [仕事|しごと] を する。 (と いっても)
+  "n3-more/to-ittemo#1ajc7rg": ["と は いっても", "って いっても"],
+  // [安|やす]い ＿＿、 [三万円|さんまんえん] は する よ。 (と いっても)
+  "n3-more/to-ittemo#1o3rvfa": ["と は いっても", "って いっても"],
+  // [安|やす]い ＿＿、 [三万円|さんまんえん] は します よ。 (と いっても)
+  "n3-more/to-ittemo#1x3vq32": ["と は いっても", "って いっても"],
+  // [韓国|かんこく] に [住|す]んで いた ＿＿、 [三週間|さんしゅうかん] だけ なん です。 (と いっても)
+  "n3-more/to-ittemo#1dnlure": ["と は いっても", "って いっても"],
+  // [春|はる] に [会社|かいしゃ] を [作|つく]りました。 ＿＿、 [働|はたら]いて いる の は [私|わたし] [一人|ひとり] です。 (と いっても)
+  "n3-more/to-ittemo#1vx3obr": ["と は いっても", "って いっても"],
+  // [春|はる] に [会社|かいしゃ] を [作|つく]った。 ＿＿、 [働|はたら]いて いる の は [私|わたし] [一人|ひとり] だ。 (と いっても)
+  "n3-more/to-ittemo#ttdb6h": ["と は いっても", "って いっても"],
+  // ピアノ が [弾|ひ]ける よ。 ＿＿、 [簡単|かんたん] な [曲|きょく] だけ だ けど。 (と いっても)
+  "n3-more/to-ittemo#w98e0w": ["と は いっても", "って いっても"],
+  // ピアノ が [弾|ひ]けます よ。 ＿＿、 [簡単|かんたん] な [曲|きょく] だけ です けど。 (と いっても)
+  "n3-more/to-ittemo#1vbsl3g": ["と は いっても", "って いっても"],
+  // [来週|らいしゅう] から [旅行|りょこう] です。 ＿＿、 [隣|となり] の [町|まち] に [一晩|ひとばん] [泊|と]まる だけ です。 (と いっても)
+  "n3-more/to-ittemo#8wqpmy": ["と は いっても", "って いっても"],
+  // [来週|らいしゅう] から [旅行|りょこう] なん だ。 ＿＿、 [隣|となり] の [町|まち] に [一晩|ひとばん] [泊|と]まる だけ だ よ。 (と いっても)
+  "n3-more/to-ittemo#1y7behh": ["と は いっても", "って いっても"],
+  // [毎日|まいにち] [日記|にっき] を [書|か]いて いる。 ＿＿、 [短|みじか]い メモ だ。 (と いっても)
+  "n3-more/to-ittemo#kiloy6": ["と は いっても", "って いっても"],
+  // [毎日|まいにち] [日記|にっき] を [書|か]いて います。 ＿＿、 [短|みじか]い メモ です。 (と いっても)
+  "n3-more/to-ittemo#1pmpcdo": ["と は いっても", "って いっても"],
+  // [引|ひ]っ[越|こ]した ＿＿、 [前|まえ] の [家|いえ] の [隣|となり] だ けど ね。 (と いっても)
+  "n3-more/to-ittemo#ug8csv": ["と は いっても", "って いっても"],
+  // [彼|かれ] は [家族|かぞく] ＿＿ [北海道|ほっかいどう] に [引|ひ]っ[越|こ]しました。 (とともに)
+  "n3-more/to-tomo-ni#sq4pdh": ["と [一緒|いっしょ] に"],
+  // [彼|かれ] は [家族|かぞく] ＿＿ [北海道|ほっかいどう] に [引|ひ]っ[越|こ]した。 (とともに)
+  "n3-more/to-tomo-ni#86lh3u": ["と [一緒|いっしょ] に"],
+  // [音楽|おんがく] ＿＿ [花火|はなび] が [上|あ]がった。 (とともに)
+  "n3-more/to-tomo-ni#14irkak": ["と [一緒|いっしょ] に", "と [同時|どうじ] に"],
+  // [音楽|おんがく] ＿＿ [花火|はなび] が [上|あ]がりました。 (とともに)
+  "n3-more/to-tomo-ni#1qr8ez4": ["と [一緒|いっしょ] に", "と [同時|どうじ] に"],
+  // この [写真|しゃしん] は、 [昔|むかし] の [手紙|てがみ] ＿＿ [箱|はこ] に [入|はい]って いました。 (とともに)
+  "n3-more/to-tomo-ni#1jio92f": ["と [一緒|いっしょ] に"],
+  // この [写真|しゃしん] は、 [昔|むかし] の [手紙|てがみ] ＿＿ [箱|はこ] に [入|はい]って いた。 (とともに)
+  "n3-more/to-tomo-ni#1ttk464": ["と [一緒|いっしょ] に"],
+  // ええ。 [今|いま] は、 [季節|きせつ] ＿＿ [生活|せいかつ] して います。 (とともに)
+  "n3-more/to-tomo-ni#1ssc8n1": ["と [一緒|いっしょ] に"],
+  // [姉|あね] は [結婚|けっこん] ＿＿ [仕事|しごと] を [辞|や]めました。 (と [同時|どうじ] に)
+  "n3-more/to-tomo-ni#1m1ddtk": ["とともに"],
+  // [姉|あね] は [結婚|けっこん] ＿＿ [仕事|しごと] を [辞|や]めた。 (と [同時|どうじ] に)
+  "n3-more/to-tomo-ni#1ymnlnb": ["とともに"],
+  // [父|ちち] は [私|わたし] の [先生|せんせい] で ある ＿＿、 [一番|いちばん] の [友達|ともだち] で も ある。 (と [同時|どうじ] に)
+  "n3-more/to-tomo-ni#11lyxwp": ["とともに"],
+  // [父|ちち] は [私|わたし] の [先生|せんせい] で ある ＿＿、 [一番|いちばん] の [友達|ともだち] で も あります。 (と [同時|どうじ] に)
+  "n3-more/to-tomo-ni#1du8m1n": ["とともに"],
+  // [外国|がいこく] で の [生活|せいかつ] は、 [大変|たいへん] で ある ＿＿、 とても [楽|たの]しい です。 (と [同時|どうじ] に)
+  "n3-more/to-tomo-ni#1hq5tr": ["とともに"],
+  // [外国|がいこく] で の [生活|せいかつ] は、 [大変|たいへん] で ある ＿＿、 とても [楽|たの]しい。 (と [同時|どうじ] に)
+  "n3-more/to-tomo-ni#ov3pht": ["とともに"],
+  // [会社|かいしゃ] を [辞|や]める ＿＿、 こちら に [来|き]ました。 (と [同時|どうじ] に)
+  "n3-more/to-tomo-ni#nbor51": ["とともに"],
+  // [彼女|かのじょ] は [医者|いしゃ] で ある ＿＿、 [研究者|けんきゅうしゃ] で も あります。 (とともに)
+  "n3-more/to-tomo-ni#1iln9aq": ["と [同時|どうじ] に"],
+  // [彼女|かのじょ] は [医者|いしゃ] で ある ＿＿、 [研究者|けんきゅうしゃ] で も ある。 (とともに)
+  "n3-more/to-tomo-ni#1g3rhi4": ["と [同時|どうじ] に"],
+  // [電車|でんしゃ] は [時間|じかん]＿＿ に [着|つ]きました。 (どおり)
+  "n3-more/toori#1fyw8s9": ["ちょうど"],
+  // [電車|でんしゃ] は [時間|じかん]＿＿ に [着|つ]いた。 (どおり)
+  "n3-more/toori#1y31rfl": ["ちょうど"],
+  // [猫|ねこ] が [傷|きず]＿＿ で [帰|かえ]って きた。 (だらけ)
+  "n3-more/darake#xep53h": ["まみれ"],
+  // [猫|ねこ] が [傷|きず]＿＿ で [帰|かえ]って きました。 (だらけ)
+  "n3-more/darake#uoyz9a": ["まみれ"],
+  // [座|すわ]り＿＿ の [仕事|しごと] は、 [体|からだ] に よくない です よ。 (っぱなし)
+  "n3-more/ppanashi#ort2fl": ["[続|つづ]け"],
+  // [座|すわ]り＿＿ の [仕事|しごと] は、 [体|からだ] に よくない よ。 (っぱなし)
+  "n3-more/ppanashi#2bv4hf": ["[続|つづ]け"],
 };

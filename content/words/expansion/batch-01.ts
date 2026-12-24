@@ -41,7 +41,7 @@ export const BATCH_01: Word[] = [
   // moved to the lessons (n4-giving-voice/ageru-kureru-morau): 1535910 もらう
   x("1009500", "なんか", "adverb", "things like, such as; something like (casual)", "language"),
   x("1344930", "[女|おんな]", "noun", "woman, female (blunt when said of a person)", "people"),
-  x("1366770", "[人間|にんげん]", "noun", "human being, person", "people"),
+  // moved to the lessons (n3-more/de-aru): 1366770 [人間|にんげん]
   x("1531330", "[名|な]", "noun", "name (formal, written)", "people"),
   // moved to the lessons (n5-essentials/sugiru): 1316380 [次|つぎ]
   x("1595730", "すべて", "noun", "everything, all", "everyday"),
@@ -64,7 +64,7 @@ export const BATCH_01: Word[] = [
   x("1546200", "[用|よう]", "noun", "business, errand, task", "everyday"),
   x("2036870", "お[願|ねが]い", "noun", "request, favour; wish (する: to ask)", "everyday"),
   x("2643970", "だって", "conjunction", "but, because (casual); even", "language"),
-  x("1316300", "[時代|じだい]", "noun", "period, era, the times", "time"),
+  // moved to the lessons (n3-more/ni-oite): 1316300 [時代|じだい]
   x("1002290", "お[前|まえ]", "pronoun", "you (rough, to equals or juniors)", "people"),
   // moved to the lessons (n3-attitude/furi-wo-suru): 1310680 やめる
   // skipped: 1633260 [高|たか] (rare reading (amount); small sense for a learner)
@@ -92,7 +92,7 @@ export const BATCH_01: Word[] = [
   // moved to the lessons (n4-plans/te-shimau): 1326980 [取|と]る
   x("1441390", "[点|てん]", "noun", "point, dot; score", "school-work"),
   x("1310460", "うまい", "i-adj", "good at; delicious (casual)", "food"),
-  x("1322700", "[社会|しゃかい]", "noun", "society, community; the world of work", "school-work"),
+  // moved to the lessons (n3-more/ni-oite): 1322700 [社会|しゃかい]
   // skipped: 1308080 [市|いち] (rare reading (market, fair); the common word is し)
   x("1308090", "[市|し]", "noun", "city", "places"),
   // moved to the lessons (n3-degree/tatoe-temo): 1401000 [相手|あいて]
@@ -105,7 +105,7 @@ export const BATCH_01: Word[] = [
   x("1451290", "[動画|どうが]", "noun", "video, video clip", "hobbies"),
   x("1218190", "[企業|きぎょう]", "noun", "company, business, enterprise", "school-work"),
   // moved to the lessons (n3-degree/dake-de-naku): 1239700 [曲|きょく]
-  x("1263650", "[現在|げんざい]", "noun", "the present, now, as of now", "time"),
+  // moved to the lessons (n3-more/ni-oite): 1263650 [現在|げんざい]
   x("1406150", "[存在|そんざい]", "noun", "existence, presence (する: to exist)", "everyday"),
   x("1526920", "[漫画|まんが]", "noun", "manga, comic", "hobbies"),
   // moved to the lessons (n3-states/gachi-gimi): 1530970 [無理|むり]
@@ -150,7 +150,7 @@ export const BATCH_01: Word[] = [
   // moved to the lessons (n3-relations/tte): 1009330 どんな
   x("1273370", "[公開|こうかい]", "noun", "release, opening to the public (する: to release)", "everyday"),
   // skipped: 1342530 [初|はつ] (prefix (first, new))
-  x("1549910", "[理解|りかい]", "noun", "understanding (する: to understand)", "school-work"),
+  // moved to the lessons (n3-more/stem-gatai): 1549910 [理解|りかい]
   x("1344970", "[女|おんな]の[子|こ]", "noun", "girl", "people"),
   x("1356700", "[状況|じょうきょう]", "noun", "situation, circumstances", "everyday"),
   x("1208360", "[活動|かつどう]", "noun", "activity (する: to be active)", "everyday"),
@@ -193,11 +193,11 @@ export const BATCH_01: Word[] = [
   x("1394840", "[全員|ぜんいん]", "noun", "all members, everyone", "people"),
   x("1444810", "[登録|とうろく]", "noun", "registration (する: to register)", "everyday"),
   // moved to the lessons (n4-plans/you-to-omou): 1543240 [予定|よてい]
-  x("1304510", "[残|のこ]る", "verb", "to remain, to be left", "everyday", "godan"),
+  // moved to the lessons (n3-more/ppanashi): 1304510 [残|のこ]る
   // skipped: 1284220 [号|ごう] (mostly a suffix)
   x("1221130", "[機能|きのう]", "noun", "function (する: to function)", "everyday"),
   // moved to the lessons (n3-relations/ni-tsuite): 1252090 [計画|けいかく]
-  x("1336820", "[重要|じゅうよう]", "na-adj", "important, essential", "everyday"),
+  // moved to the lessons (n3-more/ni-oite): 1336820 [重要|じゅうよう]
   x("1386060", "[設定|せってい]", "noun", "setting, settings (する: to set up)", "everyday"),
   x("1429120", "[調査|ちょうさ]", "noun", "survey, investigation (する: to investigate)", "school-work"),
   x("1250220", "[形|かたち]", "noun", "shape, form", "everyday"),

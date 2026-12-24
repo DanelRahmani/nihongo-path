@@ -99,7 +99,7 @@ export const BATCH_07: Word[] = [
   x("1251900", "つなぐ", "verb", "to connect, to tie together; to hold hands", "everyday", "godan"),
   x("1589580", "[下|お]ろす", "verb", "to take down, to lower; to withdraw (money)", "everyday", "godan"),
   x("1601030", "はまる", "verb", "to fit into; to get hooked on", "everyday", "godan"),
-  x("1329670", "[受|う]け[入|い]れる", "verb", "to accept, to take in", "everyday", "ichidan"),
+  // moved to the lessons (n3-more/stem-gatai): 1329670 [受|う]け[入|い]れる
   x("1179830", "[応|おう]じる", "verb", "to respond to, to meet (a request); to accept", "everyday", "ichidan"),
   x("1596090", "せっかく", "adverb", "with much effort, specially; long-awaited (chance)", "everyday"),
   x("1437780", "[鉄|てつ]", "noun", "iron; steel", "nature"),

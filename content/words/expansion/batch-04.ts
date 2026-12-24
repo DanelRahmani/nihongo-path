@@ -7,7 +7,7 @@ export const BATCH_04: Word[] = [
   x("1317110", "[示|しめ]す", "verb", "to show, to point out", "everyday", "godan"),
   x("1358760", "[尻|しり]", "noun", "buttocks, bottom (blunt)", "body"),
   x("1312260", "[試|ため]す", "verb", "to try out, to test", "everyday", "godan"),
-  x("1056700", "サッカー", "noun", "soccer", "hobbies"),
+  // moved to the lessons (n3-more/darake): 1056700 サッカー
   x("1208980", "[株式会社|かぶしきがいしゃ]", "noun", "corporation, company limited", "school-work"),
   x("1342510", "[処理|しょり]", "noun", "processing, dealing with (する: to deal with)", "school-work"),
   x("1355970", "[常|つね]に", "adverb", "always, constantly", "time"),
@@ -107,7 +107,7 @@ export const BATCH_04: Word[] = [
   x("1386020", "[設計|せっけい]", "noun", "design, plan (する: to design)", "school-work"),
   // moved to the lessons (n4-conditions/advice): 1401210 [相談|そうだん]
   x("1401240", "[相当|そうとう]", "noun", "considerably, quite; equivalent (する: to equal)", "everyday"),
-  x("1406090", "そこで", "conjunction", "so, therefore, and then", "language"),
+  // moved to the lessons (n3-more/connectors-then): 1406090 そこで
   x("1440800", "[店舗|てんぽ]", "noun", "shop, store (formal)", "shopping"),
   x("1477350", "[発言|はつげん]", "noun", "remark, statement (する: to speak up)", "language"),
   x("1479890", "[半分|はんぶん]", "noun", "half", "numbers"), // pos: was adverb
@@ -118,7 +118,7 @@ export const BATCH_04: Word[] = [
   // skipped: 2029030 ものの (grammar ending)
   // skipped: 1593410 [込|こ]む (mostly the compound suffix 〜込む; crowded is 混む)
   x("1591210", "[基準|きじゅん]", "noun", "standard, criterion", "everyday"),
-  x("1004890", "こんなに", "adverb", "this much, like this", "language"),
+  // moved to the lessons (n3-more/kke): 1004890 こんなに
   x("1032990", "オープン", "noun", "(a shop) opening; open, frank (する: to open)", "shopping"),
   x("1069210", "スター", "noun", "star, celebrity", "people"),
   x("1076010", "タイム", "noun", "time (race time); time out", "hobbies"),

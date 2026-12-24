@@ -252,5 +252,5 @@ export const BATCH_05: Word[] = [
   x("1448800", "[当|あ]たり[前|まえ]", "noun", "natural, obvious, ordinary", "everyday"),
   x("1552120", "[流|なが]す", "verb", "to pour, to flush; to play (music)", "home", "godan"),
   // moved to the lessons (n4-plans/koto-ga-dekiru): 1228260 [吸|す]う
-  x("1580260", "[傷|きず]", "noun", "wound, injury; scratch", "body"),
+  // moved to the lessons (n3-more/darake): 1580260 [傷|きず]
 ];

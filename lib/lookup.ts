@@ -116,13 +116,16 @@ const FORM_LABELS: Record<string, string> = {
   ageru: "stem + あげる (complete, get finished)",
   naosu: "stem + なおす (do over again)",
   au: "stem + あう (do to each other)",
+  komu: "stem + こむ (into; deeply)",
+  gatai: "stem + がたい (next to impossible to …)",
+  ppanashi: "stem + っぱなし (left that way; non-stop)",
   yasui: "stem + やすい (easy to …)",
   nikui: "stem + にくい (hard to …)",
   garu: "がる (someone else shows a feeling)",
 };
 
 /** Forms read as stem + another verb ([見|み] + [上|あ]げる). */
-const COMPOUND = /^(hajimeru|owaru|tsuzukeru|dasu|kakeru|kake|kiru|kireru|ageru|naosu|au)(\+|$)/;
+const COMPOUND = /^(hajimeru|owaru|tsuzukeru|dasu|kakeru|kake|kiru|kireru|ageru|naosu|au|komu|ppanashi)(\+|$)/;
 
 type Indexes = { lesson: ReturnType<typeof buildIndex>; all: ReturnType<typeof buildIndex> };
 const indexes = new WeakMap<DictionaryData, Indexes>();

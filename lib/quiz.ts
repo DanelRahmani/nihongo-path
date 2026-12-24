@@ -40,6 +40,8 @@ export const KANA_WORDS: [string, string][] = [
   ["何て", "なんて"],
   ["勿論", "もちろん"],
   ["幾ら", "いくら"],
+  // [聞|き]きながら with music (n3-more): a keyboard offers 聴き.
+  ["聴き", "きき"],
   // かける and つける (n3-states: [飲|の]みかけ, つけた まま): a keyboard offers 掛ける, 付ける (after を only: 片付ける keeps its kanji) and 点ける.
   ["掛け", "かけ"],
   ["を付け", "をつけ"],
@@ -96,6 +98,10 @@ const FORMAL_NOUNS: Record<string, string> = {
   ふり: "振り",
   // くせ (くせに) and まるで (just as if): a keyboard offers 癖 and 丸で.
   くせ: "癖", まるで: "丸で",
+  // ついで (ついでに): a keyboard offers 序で.
+  ついで: "序で",
+  // きり (たきり, not since): a keyboard offers 切り.
+  きり: "切り",
 };
 
 /** Helper verbs after a て form, by the kana their forms start with: [食|た]べて みる may be typed 食べて見る. */
@@ -113,6 +119,19 @@ function kanaOptions(text: string, whole: boolean, afterTe: boolean, afterWake: 
   // ごと / おき after a number or noun (一時間ごとに, 一日おきに): a keyboard offers 毎 and 置き.
   if (suffix && text === "ごと") out.push("毎");
   if (suffix && text === "おき") out.push("置き");
+  // どおり after a noun (予定どおり): a keyboard offers 通り.
+  if (suffix && text === "どおり") out.push("通り");
+  // きり after a number of people or times (一人きり): a keyboard offers 切り.
+  if (suffix && text === "きり") out.push("切り");
+  // っぱなし and がたい after a stem (置きっぱなし, 信じがたい): a keyboard offers っ放し and 難い.
+  if (text.includes("っぱなし")) out.push(text.replace("っぱなし", "っ放し"));
+  if (/がた[いくか]/.test(text)) out.push(text.replace("がた", "難"));
+  // いっても as one word is only in といっても and とはいっても: a keyboard offers 言っても.
+  if (whole && text === "いっても") out.push("言っても");
+  // とともに (together with): a keyboard offers と共に.
+  if (whole && text === "とともに") out.push("と共に");
+  // において / における, whole or after its に: a keyboard offers に於いて and に置いて.
+  if (whole && /^に?お(いて|ける)$/.test(text)) out.push(text.replace("お", "於"), ...(text.endsWith("いて") ? [text.replace("お", "置")] : []));
   const [, core, punct] = /^(.*?)([。、？！…」]*)$/u.exec(text)!;
   if (whole && FORMAL_NOUNS[core]) out.push(FORMAL_NOUNS[core] + punct);
   // すぎる after a stem ([食|た]べすぎた → 食べ過ぎた), and ほしい (欲しい) in any form.

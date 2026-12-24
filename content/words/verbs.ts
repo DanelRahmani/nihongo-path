@@ -243,4 +243,12 @@ export const VERBS: Word[] = [
   verb("[似|に]る", "ichidan", "to look like, to be alike (にている)", "everyday"),
   verb("[隠|かく]す", "godan", "to hide (something)", "everyday"),
   verb("[止|と]める", "ichidan", "to stop (something), to park", "travel"),
+  // More N3 (unit 二十)
+  verb("[飛|と]ぶ", "godan", "to fly; to jump", "everyday"),
+  verb("[申|もう]し[込|こ]む", "godan", "to apply for, to sign up for", "school-work"),
+  verb("[思|おも]い[込|こ]む", "godan", "to be convinced (usually wrongly)", "feelings"),
+  verb("[落|お]ち[込|こ]む", "godan", "to feel down", "feelings"),
+  verb("[受|う]け[入|い]れる", "ichidan", "to accept, to take in", "everyday"),
+  verb("[残|のこ]る", "godan", "to be left, to remain", "everyday"),
+  verb("[泊|と]まる", "godan", "to stay the night", "travel"),
 ];

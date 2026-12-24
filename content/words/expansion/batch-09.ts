@@ -121,7 +121,7 @@ export const BATCH_09: Word[] = [
   x("1397340", "[素直|すなお]", "na-adj", "honest, frank; obedient, gentle", "feelings"),
   // skipped: 1397740 [訴訟|そしょう] (lawsuit; specialised legal term)
   x("1436050", "[底|そこ]", "noun", "bottom, sole; depths", "everyday"),
-  x("1452500", "[同時|どうじ]", "noun", "same time; simultaneous", "time"),
+  // moved to the lessons (n3-more/to-tomo-ni): 1452500 [同時|どうじ]
   x("1454180", "[道具|どうぐ]", "noun", "tool, equipment", "everyday"),
   x("1473190", "[配布|はいふ]", "noun", "handing out, distribution (する: to hand out)", "everyday"),
   // skipped: 1475870 [爆弾|ばくだん] (bomb; violent)

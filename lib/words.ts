@@ -30,6 +30,12 @@ export const FUNCTION_WORDS = new Set([
   ..."さえ こそ ほど なんか なんて".split(" "),
   // もん (もの in speech: そう いう もん だ), べき (ought to) after a plain verb, and すべき, する's shorter form of するべき.
   ..."もん べき すべき".split(" "),
+  // っけ (what was it again?), にかけて (from A through to B), and において / における (formal in, at, on).
+  ..."っけ にかけて において における".split(" "),
+  // とともに (together with; as …) and いっても in といっても (I say that, but …; いって alone would show [行|い]く).
+  ..."とともに いっても".split(" "),
+  // あろう (であろう, the written だろう): ある's old volitional, which the engine doesn't build.
+  "あろう",
 ]);
 
 /**
@@ -149,8 +155,8 @@ function stemVerbForms(stem: Jp): [Jp, string][] {
 }
 
 /**
- * More verbs that follow a stem (unit 十八): [食|た]べかける, [使|つか]い[切|き]る, [食|た]べ[切|き]れない, [書|か]き[上|あ]げる,
- * [書|か]き[直|なお]す, [助|たす]け[合|あ]う. Matched by their endings when a word is looked up (resolveKey) instead of indexed for
+ * More verbs that follow a stem (units 十八 and 二十): [食|た]べかける, [使|つか]い[切|き]る, [食|た]べ[切|き]れない, [書|か]き[上|あ]げる,
+ * [書|か]き[直|なお]す, [助|たす]け[合|あ]う, [飛|と]び[込|こ]む. Matched by their endings when a word is looked up (resolveKey) instead of indexed for
  * every verb as above, which would add tens of thousands of keys. [切|き]れる is [切|き]る's potential, listed on its own
  * because [切|き]れない (can't finish) is a pattern of its own.
  */
@@ -161,6 +167,7 @@ const STEM_HELPERS: [Jp, VerbClass, string][] = [
   ["[上|あ]げる", "ichidan", "ageru"],
   ["[直|なお]す", "godan", "naosu"],
   ["[合|あ]う", "godan", "au"],
+  ["[込|こ]む", "godan", "komu"],
 ];
 
 type Ending = { written: string; reading: string; form: string };
@@ -186,6 +193,12 @@ function stemHelperEndings(): Ending[] {
       }
     }
   }
+  // がたい (next to impossible to …), an い-adjective, and っぱなし (left that way; non-stop), a noun: [信|しん]じがたい, つけっぱなし.
+  for (const af of ADJECTIVE_FORMS) {
+    const a = conjugateAdjective("がたい", "i", af);
+    if (a.ok) out.push([firstWord(a.jp), `gatai+${af}`]);
+  }
+  out.push(["っぱなし", "ppanashi"]);
   return endings(out);
 }
 
@@ -398,6 +411,7 @@ export const KANA_CHOICES: Record<string, Jp> = {
   きて: "[来|く]る",
   きます: "[来|く]る",
   きました: "[来|く]る",
+  きません: "[来|く]る",
   かぜ: "[風|かぜ]",
   // とき is also the stem of [解|と]く.
   とき: "[時|とき]",
@@ -482,12 +496,14 @@ function resolveKey(key: string, ix: WordIndex, depth: number, opts: ResolveOpti
     if (word) return { how: "affix", word, affix: ppoi! };
   }
   // An entry with a suffix: [会議|かいぎ][中|ちゅう], お[客|きゃく][様|さま], [何名|なんめい][様|さま].
-  for (const s of ix.suffixes) {
+  for (const s of ix.suffixes.flatMap((x) => (x.jp === "きり" ? [{ ...x, jp: "っきり" }, x] : [x]))) {
     const [sw, sr] = split(keyOf(s.jp));
     if (written.length > sw.length && written.endsWith(sw) && reading.endsWith(sr)) {
       const core = resolveKey(`${written.slice(0, -sw.length)}|${reading.slice(0, -sr.length)}`, ix, depth + 1, opts);
       if (core?.how === "entry" || core?.how === "affix") return { how: "affix", word: core.word, affix: s };
       if (core?.how === "form" && isStemForm(core.form) && STEM_SUFFIXES.has(keyOf(s.jp))) return { how: "affix", word: core.word, affix: s };
+      // っきり, きり in speech, is written onto a た form too: [食|た]べたっきり.
+      if (core?.how === "form" && s.jp === "っきり" && core.form === "plainPast") return { how: "affix", word: core.word, affix: s };
       if (core?.how === "counter") return core;
     }
   }

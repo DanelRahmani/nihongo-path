@@ -157,4 +157,16 @@ export const OTHER: Word[] = [
   w("suffix", "っぽい", "-ish, -like; (after a verb stem) easily …s: [子供|こども]っぽい, [忘|わす]れっぽい", "language"),
   w("suffix", "がち", "tend to, often (usually unwelcome): [忘|わす]れがち", "language"),
   w("suffix", "[気味|ぎみ]", "a bit, a touch of: [風邪|かぜ][気味|ぎみ]", "language"),
+  // More N3 (unit 二十)
+  w("conjunction", "すると", "and then, just then (what happened next)", "language"),
+  w("conjunction", "そうすると", "do that and …; in that case, so that means", "language"),
+  w("conjunction", "そこで", "so, therefore (what someone did about it)", "language"),
+  w("conjunction", "ところが", "but then, and yet (against what you'd expect)", "language"),
+  w("conjunction", "ところで", "by the way", "language"),
+  w("conjunction", "なぜなら", "the reason is, because (with から at the end)", "language"),
+  w("suffix", "どおり", "as, according to: [予定|よてい]どおり (as planned)", "language"),
+  w("suffix", "きり", "just, only: [二人|ふたり]きり (just the two of us); after a た form: not since", "language"),
+  w("suffix", "だらけ", "covered in, full of (usually unwelcome): [泥|どろ]だらけ", "language"),
+  w("suffix", "[向|む]き", "suited to; facing: [初心者|しょしんしゃ][向|む]き, [南|みなみ][向|む]き", "language"),
+  w("suffix", "[向|む]け", "made for, aimed at: [子供|こども][向|む]け", "language"),
 ];

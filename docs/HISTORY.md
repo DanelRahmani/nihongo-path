@@ -420,6 +420,13 @@ Content rules: `content/STYLE.md`. Before changing the reading engine (`lib/roma
   - The word card's lesson links in `/dictionary-data.json` are an array in the order of `words`, each lesson a step from the one before: 63,983 → 33,008 bytes, the 64 KB cap unchanged. All 1,109 words show the same links as the build before.
   - A copy of the file cached before the change still gives a working card (meaning, reading, kanji), without "In other lessons" until the new file loads; the old code with the new file does the same. Checked in a browser with the old format served.
   - `KANJI_NUMERALS` goes to 二十七. The writer spec has a section on N2 points.
+- **JLPT Phase 3, unit 二十 `n3-more` (2026-12-24):** 16 lessons, 27 topics, all N3 on Bunpro: すると/そこで, ところが/ところで/なぜなら, とおり, っけ, ついでに, から〜にかけて, において, である and the joining stem, 込む, がたい, っぱなし/きり, だらけ, 向き/向け, といっても, ことから, とともに/と同時に.
+  - Two Opus writers, eight lessons each; one Sonnet review (6 errors, 11 should-fix, 12 polish), all applied by a Sonnet fixer.
+  - Little or no cloze practice, because another pattern fits the gap: ことから (から, ので), そこで, ところが, the joining stem, number + きり. Their quizzes cover them. `de-aru` has no `alt` lines; the spoken forms are in notes.
+  - Sensei's levels are taken from its saved lists, not from the inventory's S column for this unit, which was wrong for すると, そこで and である (no entry) and right for と同時に only (N2; と共に is N3).
+  - `lib/words.ts`: 込む, がたい and っぱなし resolve by ending; っきり joins a た form. New keyboard spellings folded in `lib/quiz.ts` are listed in STYLE §5.
+  - Checked: 1,058 tests, typecheck, lint, build; all 16 lessons, the home page, /grammar, /placement, /cloze and /register at 375 px; the accessibility sweep on two lessons, no findings. Word index 36.7 KB.
+  - For a native speaker: ですっけ beside でしたっけ (`needsReview`), 何ていうんだっけ, テストあるっけ; だらけな before a noun; 歩き込む never meaning "walk into"; そういえば for ところで where nothing prompts the new subject.
 - **JLPT Phase 2, unit 十七 `n3-degree` (2026-12-22):** 12 lessons, 24 topics; checkpoint 56c28dd. (Units 十四–十六: under Next above.)
   - Written by Opus in October. The first review's findings file was lost with its session, so a fresh Sonnet reviewer read the unit again (8 errors, 18 should-fix, 9 polish); the orchestrating session applied them.
   - Four examples for each of the six adverbs, for いくら and for number + ほど; たとえ + い-adjective shown; the では and ばっかり forms accepted; a "Fix it" line that was good Japanese (歩きしかない) replaced; まったく no longer said to need a negative.

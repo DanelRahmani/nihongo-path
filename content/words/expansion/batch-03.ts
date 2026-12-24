@@ -100,7 +100,7 @@ export const BATCH_03: Word[] = [
   x("1206530", "[学|まな]ぶ", "verb", "to learn, to study (a little formal)", "school-work", "godan"),
   // moved to the lessons (n4-giving-voice/causative): 1218760 [喜|よろこ]ぶ
   // moved to the lessons (n3-degree/kurai-extent): 1238680 [驚|おどろ]く
-  x("1429700", "[飛|と]ぶ", "verb", "to fly; to jump", "everyday", "godan"),
+  // moved to the lessons (n3-more/stem-komu): 1429700 [飛|と]ぶ
   x("1219960", "いくつ", "question", "how many; how old", "numbers"), // pos: was adverb
   // skipped: 1590440 [傍|かたわ]ら (literary; the lessons use そば for 'beside')
   x("2145240", "つぐ", "verb", "to pour (a drink), to fill", "food", "godan"),

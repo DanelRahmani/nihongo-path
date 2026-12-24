@@ -81,7 +81,7 @@ export const BATCH_08: Word[] = [
   x("1193280", "[歌詞|かし]", "noun", "song lyrics", "hobbies"),
   x("1199030", "[解除|かいじょ]", "noun", "cancellation, release (する: to cancel, to lift)", "everyday"),
   x("1208460", "[活用|かつよう]", "noun", "practical use; conjugation (する: to make use of)", "school-work"),
-  x("1243710", "[九州|きゅうしゅう]", "noun", "Kyushu (a main island of Japan)", "places"),
+  // moved to the lessons (n3-more/ni-kakete): 1243710 [九州|きゅうしゅう]
   x("1284030", "[高齢|こうれい]", "noun", "old age, advanced age", "people"),
   x("1298260", "[策|さく]", "noun", "plan, measure, policy", "school-work"),
   x("1320900", "[実家|じっか]", "noun", "parents' home, family home", "home"),
@@ -178,7 +178,7 @@ export const BATCH_08: Word[] = [
   x("1004480", "こだわる", "verb", "to be particular about, to fuss over", "feelings", "godan"),
   x("1588060", "[受付|うけつけ]", "noun", "reception desk; accepting (applications)", "school-work"),
   x("1533000", "めちゃくちゃ", "na-adj", "extremely (casual); absurd, messy", "everyday"),
-  x("1291500", "[砂|すな]", "noun", "sand", "nature"),
+  // moved to the lessons (n3-more/darake): 1291500 [砂|すな]
   x("1358870", "[伸|の]びる", "verb", "to stretch, to grow longer, to improve", "everyday", "ichidan"),
   // moved to the lessons (n3-relations/kawari-ni): 1511790 [片付|かたづ]ける
   x("1254670", "[結|むす]ぶ", "verb", "to tie, to link; to bear (fruit)", "everyday", "godan"),

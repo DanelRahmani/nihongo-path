@@ -168,4 +168,6 @@ export const DESCRIBING: Word[] = [
   w("adverb", "まるで", "just like, just as if (with ようだ, みたいだ)", "language"),
   w("adverb", "[必|かなら]ずしも", "(not) necessarily", "language"),
   w("adverb", "[必|かなら]ず", "without fail, for certain", "everyday"),
+  naAdj("[重要|じゅうよう]", "important, essential", "everyday"),
+  w("adverb", "こんなに", "this much, so (much)", "language"),
 ];

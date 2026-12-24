@@ -19,4 +19,3 @@ Things noticed while working on something else, left for later.
   const walk=(d,base,pre)=>{for(const e of fs.readdirSync(d,{withFileTypes:true})){const p=path.join(d,e.name);if(e.isDirectory()){if(pre)walk(p,base,pre+"."+e.name);else if(e.name.startsWith("__next."))walk(p,d,e.name);else if(e.name!=="_next")walk(p,null,null)}else if(pre){const t=path.join(base,pre+"."+e.name);if(!fs.existsSync(t)){fs.copyFileSync(p,t);n++}}}};
   walk(process.argv[2],null,null);console.log("copied",n);
   ```
-- **The font trim is off on Vercel** (2026-12-24): since Next 16.5, Vercel's adapter copies the stylesheets and fonts during `next build`, before `scripts/fonts/run.ts` renames the trimmed ones, so the live site lost its styles until the trim was skipped there. Pages now load all 729 `@font-face` rules (about 350 KB more CSS, uncompressed). To bring it back, trim before the adapter collects the files, and check the result on a Vercel preview, not only in the local `out/`.

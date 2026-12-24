@@ -8,7 +8,7 @@
  * slice with the app's text shows in the app's font too), and lists the font files no rule names any more. Fonts stay
  * sliced, so a page still fetches only the slices its text needs.
  *
- * Pure; scripts/fonts/run.ts applies it to out/ (`npm run build` runs it after `next build`).
+ * Pure; scripts/fonts/run.ts applies it to out/ (the build adapter runs it at the end of `next build`).
  */
 
 const ESCAPES = /\\u\{([0-9a-fA-F]{1,6})\}|\\u([0-9a-fA-F]{4})|&#x([0-9a-fA-F]{1,6});|&#(\d{1,7});/g;

@@ -7,6 +7,7 @@ Personal Japanese study app: a static Next.js export, no backend, progress in `l
 ## Workflow
 - Work on branch `features`. Push to `main` only when the owner asks: Vercel deploys the live site from it. No other deploys; leave hosting and protection settings alone.
 - Before committing: `npm test`, `npm run typecheck`, `npm run lint`, `npm run build`, and `npm run a11y -- --route …` on the pages touched (needs a build). The full `npm run a11y` runs before `main`; try a sample route first.
+- Before pushing to `main`, and again after, open a page of the Vercel deployment and check that its stylesheets load: the checks here only see the local `out/`, which differs (the font trim is skipped on Vercel; see `BACKLOG.md`).
 - On Windows, `npm run a11y` needs extra steps after the build: see `BACKLOG.md`.
 - JLPT phases: a checkpoint commit per finished unit, pushed to `features`, then a report and a stop at the end of the phase. Keep new tests to an absolute minimum.
 - New lessons: writers on Opus, one at a time, following `docs/jlpt-writer-spec.md`; then one fresh reviewer per unit and a fixer, both on Sonnet; Haiku only for mechanical passes. Writers don't commit, push or edit this file.

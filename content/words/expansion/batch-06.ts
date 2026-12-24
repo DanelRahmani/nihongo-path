@@ -43,7 +43,7 @@ export const BATCH_06: Word[] = [
   x("1351270", "[章|しょう]", "noun", "chapter", "school-work"),
   x("1351400", "[笑顔|えがお]", "noun", "smiling face, smile", "feelings"),
   x("1361000", "[心理|しんり]", "noun", "state of mind, psychology", "feelings"),
-  x("1403160", "[増加|ぞうか]", "noun", "increase, rise (する: to increase)", "everyday"),
+  // moved to the lessons (n2-time/ni-shitagatte): 1403160 [増加|ぞうか]
   x("1417040", "[単位|たんい]", "noun", "unit (of measure); school credit", "school-work"),
   x("1486530", "[美人|びじん]", "noun", "beautiful woman", "people"),
   x("1499430", "[部隊|ぶたい]", "noun", "military unit, squad, troop", "everyday"),
@@ -162,7 +162,7 @@ export const BATCH_06: Word[] = [
   x("1411070", "[袋|ふくろ]", "noun", "bag, sack", "shopping"),
   x("1199640", "[回転|かいてん]", "noun", "rotation, turning (する: to rotate, to turn)", "everyday"),
   x("1021360", "イタリア", "noun", "Italy", "places"),
-  x("1066680", "スーツ", "noun", "suit (clothing)", "shopping"),
+  // moved to the lessons (n2-time/ni-atatte): 1066680 スーツ
   // moved to the lessons (n5-essentials/naide-kudasai): 1087820 ドア
   x("1148850", "ワイン", "noun", "wine", "food"),
   x("1213060", "[汗|あせ]", "noun", "sweat", "body"),
@@ -173,7 +173,7 @@ export const BATCH_06: Word[] = [
   // skipped: 1245020 [具体|ぐたい] (counted from 具体的; rare as a bare word)
   x("1257590", "[憲法|けんぽう]", "noun", "constitution (of a country)", "school-work"),
   x("1263860", "[現地|げんち]", "noun", "the local place, on the spot", "places"),
-  x("1309800", "[指示|しじ]", "noun", "instructions (する: to instruct, to point out)", "school-work"),
+  // moved to the lessons (n2-time/ni-shitagatte): 1309800 [指示|しじ]
   // skipped: 1340780 [術|じゅつ] (rare as a bare word; mostly a suffix, as in 技術)
   x("1347680", "[将軍|しょうぐん]", "noun", "shogun; general", "people"),
   x("1357490", "[職員|しょくいん]", "noun", "staff member, employee", "school-work"),

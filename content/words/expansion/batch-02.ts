@@ -35,7 +35,7 @@ export const BATCH_02: Word[] = [
   x("1252390", "[警察|けいさつ]", "noun", "police", "people"),
   x("1293940", "[最終|さいしゅう]", "noun", "last, final", "time"),
   x("1320830", "[実|じつ]は", "adverb", "actually, to tell the truth", "language"),
-  x("1392250", "[選手|せんしゅ]", "noun", "athlete, player", "people"),
+  // moved to the lessons (n2-time/ni-atatte): 1392250 [選手|せんしゅ]
   x("1412560", "[台|だい]", "noun", "stand, base; (counter for vehicles and machines)", "everyday"),
   x("1432460", "[追加|ついか]", "noun", "addition (する: to add)", "everyday"),
   x("1490010", "[評価|ひょうか]", "noun", "evaluation (する: to evaluate)", "school-work"),
@@ -169,7 +169,7 @@ export const BATCH_02: Word[] = [
   // moved to the lessons (n3-time/ue-de): 1327120 [守|まも]る
   x("1004320", "こういう", "pre-noun", "this kind of, like this", "language"),
   // moved to the lessons (n3-time/saichuu-ni): 1222590 [気分|きぶん]
-  x("1283500", "[高校|こうこう]", "noun", "high school", "school-work"),
+  // moved to the lessons (n2-time/irai-buri): 1283500 [高校|こうこう]
   x("1316040", "[時期|じき]", "noun", "time, season, period", "time"),
   // moved to the lessons (n3-degree/koso): 1320140 [失敗|しっぱい]
   x("1379950", "[精神|せいしん]", "noun", "mind, spirit", "feelings"),

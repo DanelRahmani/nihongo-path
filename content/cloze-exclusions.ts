@@ -1471,6 +1471,245 @@ export const CLOZE_EXCLUSIONS: Record<string, string> = {
   "n2-reasons/dake-atte#1r08jh3": "わけだ also fits: no wonder.",
   // [静|しず]か で きれい です し、 この ホテル は [高|たか]い ＿＿ ね。 (だけ の こと は あります)
   "n2-reasons/dake-atte#14wsa69": "わけだ also fits: no wonder.",
+  // Occasions, order and change (unit 二十二)
+  // この カード は、 [本|ほん] を [借|か]りる ＿＿ [必要|ひつよう] です。 ([際|さい] に)
+  "n2-time/sai-ni#7icwiu": "とき also fits; only the formality differs.",
+  // この カード は、 [本|ほん] を [借|か]りる ＿＿ [必要|ひつよう] だ。 ([際|さい] に)
+  "n2-time/sai-ni#o3brxm": "とき also fits; only the formality differs.",
+  // お[降|お]り の ＿＿、 お[忘|わす]れ[物|もの] に ご[注意|ちゅうい] ください。 ([際|さい] は)
+  "n2-time/sai-ni#ud8gc5": "とき also fits; only the formality differs.",
+  // [地震|じしん] の ＿＿ は、 エレベーター を [使|つか]わないで ください。 ([際|さい] に)
+  "n2-time/sai-ni#1wny30j": "とき also fits; only the formality differs.",
+  // [先月|せんげつ] [大阪|おおさか] に [出張|しゅっちょう] した ＿＿、 [大学|だいがく] の [先輩|せんぱい] に [会|あ]いました。 ([際|さい] に)
+  "n2-time/sai-ni#8rvmh8": "とき also fits; only the formality differs.",
+  // [先月|せんげつ] [大阪|おおさか] に [出張|しゅっちょう] した ＿＿、 [大学|だいがく] の [先輩|せんぱい] に [会|あ]った。 ([際|さい] に)
+  "n2-time/sai-ni#cw902e": "とき also fits; only the formality differs.",
+  // [出発|しゅっぱつ] に＿＿、 [大切|たいせつ] な こと を [二|ふた]つ お[話|はな]し します。 ([際|さい]して)
+  "n2-time/sai-ni#t62fa0": "[先立|さきだ]って also fits: ahead of our departure.",
+  // [再来週|さらいしゅう] の [金曜日|きんようび] です。 お[返|かえ]し の ＿＿ も、 この カード を お[持|も]ち ください。 ([際|さい] に)
+  "n2-time/sai-ni#dnlrtw": "とき also fits; only the formality differs.",
+  // [会議|かいぎ] に＿＿、 [資料|しりょう] を メール で [送|おく]りました。 ([先立|さきだ]って)
+  "n2-time/ni-atatte#1k6d6eb": "[向|む]けて also fits: working towards the event.",
+  // [会議|かいぎ] に＿＿、 [資料|しりょう] を メール で [送|おく]った。 ([先立|さきだ]って)
+  "n2-time/ni-atatte#14x64b": "[向|む]けて also fits: working towards the event.",
+  // [順調|じゅんちょう] です。 [開会|かいかい] に＿＿、 [選手|せんしゅ] に ルール を [説明|せつめい] する [予定|よてい] です。 ([先立|さきだ]って)
+  "n2-time/ni-atatte#4zj251": "[向|む]けて also fits: working towards the event.",
+  // [日本|にほん] に [来|き]て ＿＿、 [毎日|まいにち] [日記|にっき] を [書|か]いて いる。 ([以来|いらい])
+  "n2-time/irai-buri#8jcwo3": "から also fits: since.",
+  // [日本|にほん] に [来|き]て ＿＿、 [毎日|まいにち] [日記|にっき] を [書|か]いて います。 ([以来|いらい])
+  "n2-time/irai-buri#1l5ax1j": "から also fits: since.",
+  // [大学|だいがく] を [卒業|そつぎょう] して ＿＿、 [彼|かれ] に は [一度|いちど] も [会|あ]って いません。 ([以来|いらい])
+  "n2-time/irai-buri#q1c4nf": "から also fits: since.",
+  // [大学|だいがく] を [卒業|そつぎょう] して ＿＿、 [彼|かれ] に は [一度|いちど] も [会|あ]って いない。 ([以来|いらい])
+  "n2-time/irai-buri#11zly5r": "から also fits: since.",
+  // [父|ちち] は [病気|びょうき] を して ＿＿、 お[酒|さけ] を [飲|の]まなく なった。 ([以来|いらい])
+  "n2-time/irai-buri#1f30j03": "から also fits: since.",
+  // [父|ちち] は [病気|びょうき] を して ＿＿、 お[酒|さけ] を [飲|の]まなく なりました。 ([以来|いらい])
+  "n2-time/irai-buri#heikvv": "から also fits: since.",
+  // [去年|きょねん] の [冬|ふゆ] ＿＿、 [一度|いちど] も スキー に [行|い]って いない。 ([以来|いらい])
+  "n2-time/irai-buri#1jzlg2t": "から also fits: since.",
+  // [去年|きょねん] の [冬|ふゆ] ＿＿、 [一度|いちど] も スキー に [行|い]って いません。 ([以来|いらい])
+  "n2-time/irai-buri#17cl9bx": "から also fits: since.",
+  // [一年|いちねん] ＿＿ [髪|かみ] を [切|き]った。 ([前|まえ] に)
+  "n2-time/irai-buri#19ysh5y": "The pair's other side: まえに belongs to another lesson.",
+  // [家|いえ] に [着|つ]いた ＿＿、 [電話|でんわ] が [鳴|な]った。 (とたん)
+  "n2-time/shidai#jzcmsv": "The pair's other side: たとたん belongs to another lesson, and ら and とき also fit.",
+  // [空|そら] が [暗|くら]く なった ＿＿、 [大雨|おおあめ] に なった。 (か と [思|おも]ったら)
+  "n2-time/ka-nai-ka#e8uup8": "とたん and けど also fit; only the surprise differs.",
+  // [空|そら] が [暗|くら]く なった ＿＿、 [大雨|おおあめ] に なりました。 (か と [思|おも]ったら)
+  "n2-time/ka-nai-ka#14klg00": "とたん and けど also fit; only the surprise differs.",
+  // [娘|むすめ] は [泣|な]いて いた ＿＿、 もう [笑|わら]って いる。 (か と [思|おも]ったら)
+  "n2-time/ka-nai-ka#17cwdi7": "けど and のに also fit; only the quick turn differs.",
+  // [娘|むすめ] は [泣|な]いて いた ＿＿、 もう [笑|わら]って います。 (か と [思|おも]ったら)
+  "n2-time/ka-nai-ka#1yg97wj": "けど and のに also fit; only the quick turn differs.",
+  // [息子|むすこ] は [帰|かえ]って きた ＿＿、 すぐ [遊|あそ]び に [行|い]って しまいました。 (か と [思|おも]う と)
+  "n2-time/ka-nai-ka#192mmsg": "とたん and けど also fit; only the surprise differs.",
+  // [息子|むすこ] は [帰|かえ]って きた ＿＿、 すぐ [遊|あそ]び に [行|い]って しまった。 (か と [思|おも]う と)
+  "n2-time/ka-nai-ka#1y4ir02": "とたん and けど also fit; only the surprise differs.",
+  // やっと [静|しず]か に なった ＿＿、 また [工事|こうじ] の [音|おと] が [始|はじ]まった。 (か と [思|おも]えば)
+  "n2-time/ka-nai-ka#1fj297a": "けど and のに also fit; only the quick turn differs.",
+  // やっと [静|しず]か に なった ＿＿、 また [工事|こうじ] の [音|おと] が [始|はじ]まりました。 (か と [思|おも]えば)
+  "n2-time/ka-nai-ka#57j7ay": "けど and のに also fit; only the quick turn differs.",
+  // [駅|えき] に [着|つ]いた ＿＿、 [電車|でんしゃ] が [来|き]た。 (とたん)
+  "n2-time/ka-nai-ka#9jw9p0": "The pair's other side: たとたん belongs to another lesson, and ら and とき also fit.",
+  // うん。 でも、 [起|お]きた ＿＿、 もう ソファー で [寝|ね]てる。 (か と [思|おも]ったら)
+  "n2-time/ka-nai-ka#1swxbk4": "けど and のに also fit; only the quick turn differs.",
+  // [出|で]かけよう と した ＿＿、 [友達|ともだち] が [来|き]た。 (ところ に)
+  "n2-time/tokoro-ni#ypju01": "とき and ときに also fit; only the feeling of someone turning up differs.",
+  // [出|で]かけよう と した ＿＿、 [友達|ともだち] が [来|き]ました。 (ところ に)
+  "n2-time/tokoro-ni#1x97482": "とき and ときに also fit; only the feeling of someone turning up differs.",
+  // [道|みち] が [分|わ]からなくて [困|こま]って いた ＿＿、 [駅員|えきいん] が [来|き]て くれました。 (ところ に)
+  "n2-time/tokoro-ni#jrw068": "とき and ときに also fit; only the feeling of someone turning up differs.",
+  // [道|みち] が [分|わ]からなくて [困|こま]って いた ＿＿、 [駅員|えきいん] が [来|き]て くれた。 (ところ に)
+  "n2-time/tokoro-ni#4oitvz": "とき and ときに also fit; only the feeling of someone turning up differs.",
+  // [昼|ひる]ご[飯|はん] を [食|た]べ[始|はじ]めた ＿＿、 [社長|しゃちょう] から [電話|でんわ] が かかって きた。 (ところ に)
+  "n2-time/tokoro-ni#1nbhmev": "とき and ときに also fit; only the feeling of someone turning up differs.",
+  // [昼|ひる]ご[飯|はん] を [食|た]べ[始|はじ]めた ＿＿、 [社長|しゃちょう] から [電話|でんわ] が かかって きました。 (ところ に)
+  "n2-time/tokoro-ni#1p52r88": "とき and ときに also fit; only the feeling of someone turning up differs.",
+  // ちょうど いい ＿＿ [来|き]た ね。 [今|いま] ケーキ を [切|き]る よ。 (ところ に)
+  "n2-time/tokoro-ni#li18w2": "とき and ときに also fit; only the feeling of someone turning up differs.",
+  // ちょうど いい ＿＿ [来|き]ました ね。 [今|いま] ケーキ を [切|き]ります よ。 (ところ に)
+  "n2-time/tokoro-ni#1soykq1": "とき and ときに also fit; only the feeling of someone turning up differs.",
+  // [晩|ばん]ご[飯|はん] を [作|つく]って いる ＿＿、 [夫|おっと] が [帰|かえ]って きた。 (ところ へ)
+  "n2-time/tokoro-ni#1rvn16y": "とき and ときに also fit; only the feeling of someone turning up differs.",
+  // [晩|ばん]ご[飯|はん] を [作|つく]って いる ＿＿、 [夫|おっと] が [帰|かえ]って きました。 (ところ へ)
+  "n2-time/tokoro-ni#1jysnol": "とき and ときに also fit; only the feeling of someone turning up differs.",
+  // [駅|えき] に [着|つ]いた ＿＿、 ちょうど [急行|きゅうこう] が [入|はい]って きました。 (ところ へ)
+  "n2-time/tokoro-ni#u1hjbt": "とき and ときに also fit; only the feeling of someone turning up differs.",
+  // [駅|えき] に [着|つ]いた ＿＿、 ちょうど [急行|きゅうこう] が [入|はい]って きた。 (ところ へ)
+  "n2-time/tokoro-ni#f0w8da": "とき and ときに also fit; only the feeling of someone turning up differs.",
+  // やっと [仕事|しごと] が [終|お]わった ＿＿、 また [新|あたら]しい [仕事|しごと] が [来|き]た。 (ところ へ)
+  "n2-time/tokoro-ni#1fmcfl5": "とき and ときに also fit; only the feeling of someone turning up differs.",
+  // やっと [仕事|しごと] が [終|お]わった ＿＿、 また [新|あたら]しい [仕事|しごと] が [来|き]ました。 (ところ へ)
+  "n2-time/tokoro-ni#zumed6": "とき and ときに also fit; only the feeling of someone turning up differs.",
+  // みんな で [彼|かれ] の [話|はなし] を して いる ＿＿、 [彼|かれ] が [部屋|へや] に [入|はい]って きた。 (ところ へ)
+  "n2-time/tokoro-ni#rgtoi5": "とき and ときに also fit; only the feeling of someone turning up differs.",
+  // みんな で [彼|かれ] の [話|はなし] を して いる ＿＿、 [彼|かれ] が [部屋|へや] に [入|はい]って きました。 (ところ へ)
+  "n2-time/tokoro-ni#byyrem": "とき and ときに also fit; only the feeling of someone turning up differs.",
+  // [家|いえ] を [出|で]よう と した ＿＿、 [忘|わす]れ[物|もの] に [気|き]づいた。 (とき)
+  "n2-time/tokoro-ni#kw23o8": "The pair's other side: とき belongs to another lesson, and ところ and ら also fit.",
+  // [家|いえ] を [出|で]よう と した ＿＿、 [母|はは] から [電話|でんわ] が あった。 (ところ に)
+  "n2-time/tokoro-ni#o3ohys": "とき and ときに also fit; only the feeling of someone turning up differs.",
+  // あ、 [健太|けんた]-くん。 いい ＿＿ [来|き]た！ (ところ に)
+  "n2-time/tokoro-ni#t45lbq": "とき and ときに also fit; only the feeling of someone turning up differs.",
+  // [会社|かいしゃ] の [帰|かえ]り＿＿、 スーパー に [寄|よ]った。 (がけ に)
+  "n2-time/tochuu-de#17ur8vb": "に alone also fits: [帰|かえ]りに, [行|い]きに.",
+  // [会社|かいしゃ] の [帰|かえ]り＿＿、 スーパー に [寄|よ]りました。 (がけ に)
+  "n2-time/tochuu-de#hftgzz": "に alone also fits: [帰|かえ]りに, [行|い]きに.",
+  // [出|で]＿＿ [電話|でんわ] が かかって きて、 バス に [遅|おく]れて しまいました。 (がけ に)
+  "n2-time/tochuu-de#9cnal7": "る ときに also fits after the kanji.",
+  // [出|で]＿＿ [電話|でんわ] が かかって きて、 バス に [遅|おく]れて しまった。 (がけ に)
+  "n2-time/tochuu-de#3fy0td": "る ときに also fits after the kanji.",
+  // [通|とお]り＿＿ [店|みせ] の [中|なか] を [見|み]たら、 [友達|ともだち] が [働|はたら]いて いた。 (がけ に)
+  "n2-time/tochuu-de#1dyig9o": "ながら and がかりに also fit: in passing.",
+  // [通|とお]り＿＿ [店|みせ] の [中|なか] を [見|み]たら、 [友達|ともだち] が [働|はたら]いて いました。 (がけ に)
+  "n2-time/tochuu-de#hjp1uv": "ながら and がかりに also fit: in passing.",
+  // [行|い]き＿＿、 この [手紙|てがみ] を [出|だ]して くれない？ (がけ に)
+  "n2-time/tochuu-de#17hfcw2": "に alone also fits: [帰|かえ]りに, [行|い]きに.",
+  // [行|い]き＿＿、 この [手紙|てがみ] を [出|だ]して くれません か？ (がけ に)
+  "n2-time/tochuu-de#8zln2l": "に alone also fits: [帰|かえ]りに, [行|い]きに.",
+  // そっち に [行|い]く ＿＿ だ よ。 ([途中|とちゅう])
+  "n2-time/tochuu-de#15xcmn1": "ところ also fits: about to come.",
+  // じゃあ、 [来|き]＿＿ [牛乳|ぎゅうにゅう] を [買|か]って きて くれない？ (がけ に)
+  "n2-time/tochuu-de#ufqut8": "る ときに also fits after the kanji.",
+  // この [部屋|へや] は [狭|せま]い ＿＿、 とても [明|あか]るい。 (ながら も)
+  "n2-time/tsutsu#1c9doum": "けど, が or のに (after a noun, だけど or なのに) also fits; only the style differs.",
+  // この [部屋|へや] は [狭|せま]い ＿＿、 とても [明|あか]るい です。 (ながら も)
+  "n2-time/tsutsu#1i9s0fe": "けど, が or のに (after a noun, だけど or なのに) also fits; only the style differs.",
+  // [残念|ざんねん] ＿＿、 [明日|あした] の パーティー に は [行|い]けません。 (ながら)
+  "n2-time/tsutsu#edk0w6": "だけど and ですが also fit.",
+  // [残念|ざんねん] ＿＿、 [明日|あした] の パーティー に は [行|い]けない。 (ながら)
+  "n2-time/tsutsu#nrm1ic": "だけど and ですが also fit.",
+  // [火|ひ] が [消|き]えて ＿＿。 (いる)
+  "n2-time/tsutsu#1ef6xo2": "The pair's other side: ている belongs to another lesson.",
+  // [残念|ざんねん] ＿＿、 [明日|あした] は [雨|あめ] だ よ。 (ながら)
+  "n2-time/tsutsu#w0y7ct": "だけど and ですが also fit.",
+  // [社会|しゃかい] の [変化|へんか] に＿＿、 [言葉|ことば] も [変|か]わって いく。 (したがって)
+  "n2-time/ni-shitagatte#bo0pyx": "[合|あ]わせて also fits: in step with the change.",
+  // [社会|しゃかい] の [変化|へんか] に＿＿、 [言葉|ことば] も [変|か]わって いきます。 (したがって)
+  "n2-time/ni-shitagatte#gm2n74": "[合|あ]わせて also fits: in step with the change.",
+  // [医者|いしゃ] の [指示|しじ] に ＿＿、 [毎朝|まいあさ] [薬|くすり] を [飲|の]んで います。 ([従|したが]って)
+  "n2-time/ni-shitagatte#h0y0da": "より and [基|もと]づいて also fit: on the basis of.",
+  // [医者|いしゃ] の [指示|しじ] に ＿＿、 [毎朝|まいあさ] [薬|くすり] を [飲|の]んで いる。 ([従|したが]って)
+  "n2-time/ni-shitagatte#1q73ijc": "より and [基|もと]づいて also fit: on the basis of.",
+  // [会社|かいしゃ] の ルール に ＿＿、 [全員|ぜんいん] が ヘルメット を かぶって いる。 ([従|したが]って)
+  "n2-time/ni-shitagatte#1y36qz9": "より and [基|もと]づいて also fit: on the basis of.",
+  // [会社|かいしゃ] の ルール に ＿＿、 [全員|ぜんいん] が ヘルメット を かぶって います。 ([従|したが]って)
+  "n2-time/ni-shitagatte#1v0epr1": "より and [基|もと]づいて also fit: on the basis of.",
+  // [人口|じんこう] の [増加|ぞうか] に＿＿、 [新|あたら]しい [家|いえ] が たくさん [建|た]てられた。 ([伴|ともな]って)
+  "n2-time/ni-shitagatte#bpvze5": "より and よって also fit: because of.",
+  // [人口|じんこう] の [増加|ぞうか] に＿＿、 [新|あたら]しい [家|いえ] が たくさん [建|た]てられました。 ([伴|ともな]って)
+  "n2-time/ni-shitagatte#2irzq6": "より and よって also fit: because of.",
+  // [引|ひ]っ[越|こ]し に＿＿、 [電話|でんわ] [番号|ばんごう] が [変|か]わりました。 ([伴|ともな]って)
+  "n2-time/ni-shitagatte#12j27wi": "より and よって also fit: because of.",
+  // [引|ひ]っ[越|こ]し に＿＿、 [電話|でんわ] [番号|ばんごう] が [変|か]わった。 ([伴|ともな]って)
+  "n2-time/ni-shitagatte#15kqb3y": "より and よって also fit: because of.",
+  // [工事|こうじ] に＿＿、 [駅|えき] の [北|きた] [改札|かいさつ] は [使|つか]えません。 ([伴|ともな]い)
+  "n2-time/ni-shitagatte#1ez0wcg": "より and よって also fit: because of.",
+  // [客|きゃく] が [増|ふ]える に＿＿、 [店|みせ] を [大|おお]きく して いった。 (したがって)
+  "n2-time/ni-shitagatte#2nh0cr": "つれて is hard to rule out; only the intention differs.",
+  // この [歌|うた] を [聞|き]く ＿＿、 [一緒|いっしょ] に [歌|うた]う。 (たび に)
+  "n2-time/ni-tsuke#1w37bbg": "と also fits, and たびに belongs to another lesson.",
+  // [留学|りゅうがく] に＿＿、 [両親|りょうしん] から [時計|とけい] を もらった。 ([際|さい]して)
+  "n2-time/sai-ni#3brbab": "[先立|さきだ]って also fits.",
+  // [留学|りゅうがく] に＿＿、 [両親|りょうしん] から [時計|とけい] を もらいました。 ([際|さい]して)
+  "n2-time/sai-ni#qka38p": "[先立|さきだ]って also fits.",
+  // [計画|けいかく] を [変|か]える に＿＿、 みんな の [意見|いけん] を [聞|き]いた。 ([際|さい]して)
+  "n2-time/sai-ni#use379": "[先立|さきだ]って also fits.",
+  // [計画|けいかく] を [変|か]える に＿＿、 みんな の [意見|いけん] を [聞|き]きました。 ([際|さい]して)
+  "n2-time/sai-ni#1g0e5sd": "[先立|さきだ]って also fits.",
+  // [新|あたら]しい [店|みせ] を [始|はじ]める に＿＿、 [銀行|ぎんこう] から お[金|かね] を [借|か]りました。 ([際|さい]して)
+  "n2-time/sai-ni#1ksr5vx": "[先立|さきだ]って also fits.",
+  // [新|あたら]しい [店|みせ] を [始|はじ]める に＿＿、 [銀行|ぎんこう] から お[金|かね] を [借|か]りた。 ([際|さい]して)
+  "n2-time/sai-ni#1655z0i": "[先立|さきだ]って also fits.",
+  // [新|あたら]しい [仕事|しごと] を [始|はじ]める に＿＿、 スーツ を [買|か]いました。 (あたって)
+  "n2-time/ni-atatte#epyir2": "[先立|さきだ]って also fits.",
+  // [新|あたら]しい [仕事|しごと] を [始|はじ]める に＿＿、 スーツ を [買|か]った。 (あたって)
+  "n2-time/ni-atatte#13mjdhg": "[先立|さきだ]って also fits.",
+  // [家|いえ] を [建|た]てる に＿＿、 [家族|かぞく] で [何度|なんど] も [話|はな]し[合|あ]った。 (あたって)
+  "n2-time/ni-atatte#184trp7": "[先立|さきだ]って also fits.",
+  // [家|いえ] を [建|た]てる に＿＿、 [家族|かぞく] で [何度|なんど] も [話|はな]し[合|あ]いました。 (あたって)
+  "n2-time/ni-atatte#1mu4mp": "[先立|さきだ]って also fits.",
+  // [試験|しけん] を [受|う]ける に＿＿、 [次|つぎ] の こと に [注意|ちゅうい] して ください。 (あたって)
+  "n2-time/ni-atatte#1qshnix": "[先立|さきだ]って also fits.",
+  // [留学|りゅうがく] に＿＿、 [必要|ひつよう] な [物|もの] を [全部|ぜんぶ] メモ に [書|か]いた。 (あたって)
+  "n2-time/ni-atatte#4xaubs": "[先立|さきだ]って also fits.",
+  // [留学|りゅうがく] に＿＿、 [必要|ひつよう] な [物|もの] を [全部|ぜんぶ] メモ に [書|か]きました。 (あたって)
+  "n2-time/ni-atatte#19jv7zg": "[先立|さきだ]って also fits.",
+  // [開会|かいかい] に＿＿、 [一言|ひとこと] ご[挨拶|あいさつ] [申|もう]し[上|あ]げます。 (あたり)
+  "n2-time/ni-atatte#9ttp0q": "[先立|さきだ]って also fits.",
+  // [工事|こうじ] に＿＿、 [近所|きんじょ] の [人|ひと]たち に [説明|せつめい] が [行|おこな]われた。 ([先立|さきだ]って)
+  "n2-time/ni-atatte#imiduc": "あたって and [際|さい]して also fit.",
+  // [工事|こうじ] に＿＿、 [近所|きんじょ] の [人|ひと]たち に [説明|せつめい] が [行|おこな]われました。 ([先立|さきだ]って)
+  "n2-time/ni-atatte#176smof": "あたって and [際|さい]して also fit.",
+  // [試合|しあい] に＿＿、 [選手|せんしゅ] の [代表|だいひょう] が [挨拶|あいさつ] を しました。 ([先立|さきだ]ち)
+  "n2-time/ni-atatte#h9hj3": "あたって and [際|さい]して also fit.",
+  // [試合|しあい] に＿＿、 [選手|せんしゅ] の [代表|だいひょう] が [挨拶|あいさつ] を した。 ([先立|さきだ]ち)
+  "n2-time/ni-atatte#pa5fyc": "あたって and [際|さい]して also fit.",
+  // [新|あたら]しい [計画|けいかく] を [発表|はっぴょう] する に＿＿、 [社長|しゃちょう] の [意見|いけん] を [聞|き]いた。 ([先立|さきだ]って)
+  "n2-time/ni-atatte#26floo": "あたって and [際|さい]して also fit.",
+  // [新|あたら]しい [計画|けいかく] を [発表|はっぴょう] する に＿＿、 [社長|しゃちょう] の [意見|いけん] を [聞|き]きました。 ([先立|さきだ]って)
+  "n2-time/ni-atatte#1recvqk": "あたって and [際|さい]して also fit.",
+  // [火|ひ] が [消|き]え ＿＿。 (つつ ある)
+  "n2-time/tsutsu#dj51a4": "The pair's other side: ている also fits, with another meaning.",
+  // [一年|いちねん]＿＿ [髪|かみ] を [切|き]った。 (ぶり に)
+  "n2-time/irai-buri#10ccyp5": "The pair's other side: [前|まえ] に also fits.",
+  // わあ、 [高校|こうこう] を [卒業|そつぎょう] して ＿＿ だ ね。 ([以来|いらい])
+  "n2-time/irai-buri#z14i2y": "から also fits: since.",
+  // [準備|じゅんび] が でき ＿＿、 [出発|しゅっぱつ] しましょう。 ([次第|しだい])
+  "n2-time/shidai#9xeyfx": "たら also fits after this stem.",
+  // [準備|じゅんび] が でき ＿＿、 [出発|しゅっぱつ] しよう。 ([次第|しだい])
+  "n2-time/shidai#1wzvwnt": "たら also fits after this stem.",
+  // [今|いま]、 [作|つく]って いる ところ です。 でき ＿＿、 お[送|おく]り します。 ([次第|しだい])
+  "n2-time/shidai#1in372o": "たら also fits after this stem.",
+  // [健康|けんこう] に [気|き] を つけ ＿＿、 [楽|たの]しく お[酒|さけ] を [飲|の]みたい。 (つつ)
+  "n2-time/tsutsu#6dx2jp": "て also fits after this stem.",
+  // [健康|けんこう] に [気|き] を つけ ＿＿、 [楽|たの]しく お[酒|さけ] を [飲|の]みたい です。 (つつ)
+  "n2-time/tsutsu#184zcoj": "て also fits after this stem.",
+  // [古|ふる]い [写真|しゃしん] を [見|み] ＿＿、 [祖母|そぼ] の こと を [思|おも]い[出|だ]した。 (つつ)
+  "n2-time/tsutsu#11x010s": "て also fits after this stem.",
+  // [古|ふる]い [写真|しゃしん] を [見|み] ＿＿、 [祖母|そぼ] の こと を [思|おも]い[出|だ]しました。 (つつ)
+  "n2-time/tsutsu#1d5s1h3": "て also fits after this stem.",
+  // [将来|しょうらい] の こと を [考|かんが]え ＿＿、 [毎日|まいにち] [働|はたら]いて いる。 (つつ)
+  "n2-time/tsutsu#1bk5vfw": "て also fits after this stem.",
+  // [将来|しょうらい] の こと を [考|かんが]え ＿＿、 [毎日|まいにち] [働|はたら]いて います。 (つつ)
+  "n2-time/tsutsu#1qv84b6": "て also fits after this stem.",
+  // [緊張|きんちょう] し ＿＿、 [最後|さいご] まで [上手|じょうず] に [話|はな]せました。 (ながら も)
+  "n2-time/tsutsu#1be7c39": "たけど and たが also fit after this stem.",
+  // [緊張|きんちょう] し ＿＿、 [最後|さいご] まで [上手|じょうず] に [話|はな]せた。 (ながら も)
+  "n2-time/tsutsu#bj5n4q": "たけど and たが also fit after this stem.",
+  // [島|しま] の [古|ふる]い [文化|ぶんか] が [消|き]え ＿＿。 (つつ ある)
+  "n2-time/tsutsu#16y7fkh": "ていく also fits.",
+  // [島|しま] の [古|ふる]い [文化|ぶんか] が [消|き]え ＿＿。 (つつ あります)
+  "n2-time/tsutsu#1glt7er": "ていく also fits.",
+  // [映画|えいが] の ＿＿、 [眠|ねむ]って しまった。 ([途中|とちゅう] で)
+  "n2-time/tochuu-de#1hermdm": "[最中|さいちゅう] に also fits; only the degree differs.",
+  // [映画|えいが] の ＿＿、 [眠|ねむ]って しまいました。 ([途中|とちゅう] で)
+  "n2-time/tochuu-de#ns5e2w": "[最中|さいちゅう] に also fits; only the degree differs.",
+  // [不便|ふべん] ＿＿、 [田舎|いなか] の [生活|せいかつ] は [楽|たの]しい。 (ながら も)
+  "n2-time/tsutsu#1mj43zl": "けど, が or のに (after a な-adjective, だけど or なのに) also fits; only the style differs.",
+  // [不便|ふべん] ＿＿、 [田舎|いなか] の [生活|せいかつ] は [楽|たの]しい です。 (ながら も)
+  "n2-time/tsutsu#8tr5en": "けど, が or のに (after a な-adjective, だけど or なのに) also fits; only the style differs.",
 };
 
 /**
@@ -3270,4 +3509,135 @@ export const CLOZE_ALSO: Record<string, string[]> = {
   "n2-reasons/dake-atte#1n3ci74": ["さすが は", "やっぱり", "やはり"],
   // ＿＿ [田中|たなか]-さん、 よく [知|し]って いる ね。 (さすが)
   "n2-reasons/dake-atte#t421q0": ["さすが は", "やっぱり", "やはり"],
+  // Occasions, order and change (unit 二十二)
+  // [昨日|きのう]、 [五年|ごねん]＿＿ [兄|あに] に [会|あ]った。 (ぶり に)
+  "n2-time/irai-buri#18x1wtd": ["ぶり で"],
+  // [昨日|きのう]、 [五年|ごねん]＿＿ [兄|あに] に [会|あ]いました。 (ぶり に)
+  "n2-time/irai-buri#1dekavv": ["ぶり で"],
+  // [三日|みっか]＿＿ [晴|は]れて、 [洗濯物|せんたくもの] が よく [乾|かわ]いた。 (ぶり に)
+  "n2-time/irai-buri#gaa266": ["ぶり で"],
+  // [三日|みっか]＿＿ [晴|は]れて、 [洗濯物|せんたくもの] が よく [乾|かわ]きました。 (ぶり に)
+  "n2-time/irai-buri#774mua": ["ぶり で"],
+  // [週末|しゅうまつ] は、 ＿＿ [家族|かぞく] みんな で ご[飯|はん] を [食|た]べました。 ([久|ひさ]しぶり に)
+  "n2-time/irai-buri#18mgvqr": ["[久々|ひさびさ] に"],
+  // [週末|しゅうまつ] は、 ＿＿ [家族|かぞく] みんな で ご[飯|はん] を [食|た]べた。 ([久|ひさ]しぶり に)
+  "n2-time/irai-buri#1qlp1c8": ["[久々|ひさびさ] に"],
+  // [十年|じゅうねん]＿＿ [北海道|ほっかいどう] へ [帰|かえ]ったら、 [町|まち] が [全然|ぜんぜん] [違|ちが]って いた。 (ぶり に)
+  "n2-time/irai-buri#msgn6t": ["ぶり で"],
+  // [十年|じゅうねん]＿＿ [北海道|ほっかいどう] へ [帰|かえ]ったら、 [町|まち] が [全然|ぜんぜん] [違|ちが]って いました。 (ぶり に)
+  "n2-time/irai-buri#z0x5mu": ["ぶり で"],
+  // [健太|けんた]-くん！ ＿＿！ ([久|ひさ]しぶり)
+  "n2-time/irai-buri#zq8bi9": ["お[久|ひさ]しぶり", "[久々|ひさびさ]"],
+  // ベル が [鳴|な]る か [鳴|な]らない ＿＿、 [学生|がくせい]たち は [教室|きょうしつ] を [出|で]て いった。 (か の うち に)
+  "n2-time/ka-nai-ka#16jrmrr": ["うち に"],
+  // ベル が [鳴|な]る か [鳴|な]らない ＿＿、 [学生|がくせい]たち は [教室|きょうしつ] を [出|で]て いきました。 (か の うち に)
+  "n2-time/ka-nai-ka#behvpa": ["うち に"],
+  // 「いただきます」 と [言|い]う か [言|い]わない ＿＿、 [子供|こども]たち は [食|た]べ[始|はじ]めました。 (か の うち に)
+  "n2-time/ka-nai-ka#1ab7157": ["うち に"],
+  // 「いただきます」 と [言|い]う か [言|い]わない ＿＿、 [子供|こども]たち は [食|た]べ[始|はじ]めた。 (か の うち に)
+  "n2-time/ka-nai-ka#pjh4xc": ["うち に"],
+  // [映画|えいが] が [終|お]わる か [終|お]わらない ＿＿、 [前|まえ] の [人|ひと] が [立|た]った。 (か の うち に)
+  "n2-time/ka-nai-ka#1er9g0e": ["うち に"],
+  // [映画|えいが] が [終|お]わる か [終|お]わらない ＿＿、 [前|まえ] の [人|ひと] が [立|た]ちました。 (か の うち に)
+  "n2-time/ka-nai-ka#13g3ek7": ["うち に"],
+  // [電話|でんわ] を [切|き]った か [切|き]らない ＿＿、 また [電話|でんわ] が かかって きた。 (か の うち に)
+  "n2-time/ka-nai-ka#7fm4xl": ["うち に"],
+  // [電話|でんわ] を [切|き]った か [切|き]らない ＿＿、 また [電話|でんわ] が かかって きました。 (か の うち に)
+  "n2-time/ka-nai-ka#18kmdje": ["うち に"],
+  // [駅|えき] に [着|つ]く か [着|つ]かない ＿＿、 [電車|でんしゃ] が [来|き]た。 (か の うち に)
+  "n2-time/ka-nai-ka#120v4a7": ["うち に"],
+  // [学校|がっこう] に [行|い]く ＿＿、 [雨|あめ] が [降|ふ]って きた。 ([途中|とちゅう] で)
+  "n2-time/tochuu-de#19ca21p": ["[途中|とちゅう] に", "[道|みち] で"],
+  // [学校|がっこう] に [行|い]く ＿＿、 [雨|あめ] が [降|ふ]って きました。 ([途中|とちゅう] で)
+  "n2-time/tochuu-de#11dcyfi": ["[途中|とちゅう] に", "[道|みち] で"],
+  // [駅|えき] へ [向|む]かう ＿＿、 [忘|わす]れ[物|もの] に [気|き]づきました。 ([途中|とちゅう] で)
+  "n2-time/tochuu-de#1tb7bbw": ["[途中|とちゅう] に", "[道|みち] で"],
+  // [駅|えき] へ [向|む]かう ＿＿、 [忘|わす]れ[物|もの] に [気|き]づいた。 ([途中|とちゅう] で)
+  "n2-time/tochuu-de#psy9dk": ["[途中|とちゅう] に", "[道|みち] で"],
+  // [家|いえ] に [帰|かえ]る ＿＿、 [新|あたら]しい [喫茶店|きっさてん] が ある。 ([途中|とちゅう] に)
+  "n2-time/tochuu-de#m6yq3l": ["[道|みち] に"],
+  // [家|いえ] に [帰|かえ]る ＿＿、 [新|あたら]しい [喫茶店|きっさてん] が あります。 ([途中|とちゅう] に)
+  "n2-time/tochuu-de#j3472r": ["[道|みち] に"],
+  // みなさん の [意見|いけん] を [聞|き]き ＿＿、 [計画|けいかく] を [進|すす]めます。 (つつ)
+  "n2-time/tsutsu#1l6gaaj": ["ながら"],
+  // みんな の [意見|いけん] を [聞|き]き ＿＿、 [計画|けいかく] を [進|すす]める。 (つつ)
+  "n2-time/tsutsu#1ff7xu8": ["ながら"],
+  // [体|からだ] に [悪|わる]い と [知|し]り ＿＿、 [毎晩|まいばん] ラーメン を [食|た]べて しまう。 (つつ も)
+  "n2-time/tsutsu#1vmw2nr": ["つつ", "ながら も", "ながら"],
+  // [体|からだ] に [悪|わる]い と [知|し]り ＿＿、 [毎晩|まいばん] ラーメン を [食|た]べて しまいます。 (つつ も)
+  "n2-time/tsutsu#jf3age": ["つつ", "ながら も", "ながら"],
+  // [悪|わる]い と [思|おも]い ＿＿、 [妹|いもうと] の [日記|にっき] を [読|よ]んで しまいました。 (つつ も)
+  "n2-time/tsutsu#1r9zlhm": ["つつ", "ながら も", "ながら"],
+  // [悪|わる]い と [思|おも]い ＿＿、 [妹|いもうと] の [日記|にっき] を [読|よ]んで しまった。 (つつ も)
+  "n2-time/tsutsu#ku0ac8": ["つつ", "ながら も", "ながら"],
+  // [早|はや]く [寝|ね]よう と [思|おも]い ＿＿、 [三時|さんじ] まで [映画|えいが] を [見|み]て しまった。 (つつ)
+  "n2-time/tsutsu#fq7kwy": ["つつ も", "ながら も", "ながら"],
+  // [早|はや]く [寝|ね]よう と [思|おも]い ＿＿、 [三時|さんじ] まで [映画|えいが] を [見|み]て しまいました。 (つつ)
+  "n2-time/tsutsu#188ww9c": ["つつ も", "ながら も", "ながら"],
+  // [大変|たいへん] だ と [言|い]い ＿＿、 [彼女|かのじょ] は [楽|たの]しそう だ。 (つつ も)
+  "n2-time/tsutsu#eyu54g": ["つつ", "ながら も", "ながら"],
+  // [大変|たいへん] だ と [言|い]い ＿＿、 [彼女|かのじょ] は [楽|たの]しそう です。 (つつ も)
+  "n2-time/tsutsu#1542g7o": ["つつ", "ながら も", "ながら"],
+  // [弟|おとうと] は [文句|もんく] を [言|い]い ＿＿、 [手伝|てつだ]って くれた。 (ながら も)
+  "n2-time/tsutsu#tn15c2": ["ながら", "つつ も", "つつ"],
+  // [弟|おとうと] は [文句|もんく] を [言|い]い ＿＿、 [手伝|てつだ]って くれました。 (ながら も)
+  "n2-time/tsutsu#gedphp": ["ながら", "つつ も", "つつ"],
+  // [運動|うんどう] しない と いけない と [思|おも]い ＿＿、 [今日|きょう] も [何|なに] も しなかった よ。 (つつ)
+  "n2-time/tsutsu#6rufm": ["つつ も", "ながら も", "ながら"],
+  // [暖|あたた]かく なる に＿＿、 [花見|はなみ] の [客|きゃく] が [増|ふ]えて きた。 (したがって)
+  "n2-time/ni-shitagatte#x4pg9i": ["したがい", "つれて", "つれ", "[伴|ともな]って", "[伴|ともな]い"],
+  // [暖|あたた]かく なる に＿＿、 [花見|はなみ] の [客|きゃく] が [増|ふ]えて きました。 (したがって)
+  "n2-time/ni-shitagatte#4l4eyp": ["したがい", "つれて", "つれ", "[伴|ともな]って", "[伴|ともな]い"],
+  // [仕事|しごと] が [増|ふ]える に＿＿、 [休|やす]み が [少|すく]なく なりました。 (したがって)
+  "n2-time/ni-shitagatte#o6mdzp": ["したがい", "つれて", "つれ", "[伴|ともな]って", "[伴|ともな]い"],
+  // [仕事|しごと] が [増|ふ]える に＿＿、 [休|やす]み が [少|すく]なく なった。 (したがって)
+  "n2-time/ni-shitagatte#i0u7el": ["したがい", "つれて", "つれ", "[伴|ともな]って", "[伴|ともな]い"],
+  // [北|きた] へ [行|い]く に＿＿、 [雪|ゆき] が [深|ふか]く なる。 (したがって)
+  "n2-time/ni-shitagatte#1qotnge": ["したがい", "つれて", "つれ"],
+  // [北|きた] へ [行|い]く に＿＿、 [雪|ゆき] が [深|ふか]く なります。 (したがって)
+  "n2-time/ni-shitagatte#p4xui8": ["したがい", "つれて", "つれ"],
+  // [説明書|せつめいしょ] に ＿＿、 テーブル を [作|つく]った。 ([従|したが]って)
+  "n2-time/ni-shitagatte#bwqgrh": ["[従|したが]い", "[沿|そ]って"],
+  // [説明書|せつめいしょ] に ＿＿、 テーブル を [作|つく]りました。 ([従|したが]って)
+  "n2-time/ni-shitagatte#1xd1np1": ["[従|したが]い", "[沿|そ]って"],
+  // [生活|せいかつ] が [便利|べんり] に なる に＿＿、 [歩|ある]く [人|ひと] が [減|へ]った。 ([伴|ともな]って)
+  "n2-time/ni-shitagatte#3o7mq2": ["[伴|ともな]い", "つれて", "つれ", "したがって", "したがい"],
+  // [生活|せいかつ] が [便利|べんり] に なる に＿＿、 [歩|ある]く [人|ひと] が [減|へ]りました。 ([伴|ともな]って)
+  "n2-time/ni-shitagatte#12mmx8e": ["[伴|ともな]い", "つれて", "つれ", "したがって", "したがい"],
+  // [客|きゃく] が [増|ふ]える に＿＿、 [店|みせ] が にぎやか に なった。 (つれて)
+  "n2-time/ni-shitagatte#1tbwes3": ["つれ", "したがって", "したがい", "[伴|ともな]って", "[伴|ともな]い"],
+  // うん。 [説明書|せつめいしょ] に ＿＿ [作|つく]った よ。 ([従|したが]って)
+  "n2-time/ni-shitagatte#16rmwr2": ["[従|したが]い", "[沿|そ]って"],
+  // この [写真|しゃしん] を [見|み]る に＿＿、 [楽|たの]しかった [旅行|りょこう] を [思|おも]い[出|だ]す。 (つけ)
+  "n2-time/ni-tsuke#asvlgb": ["つけて"],
+  // この [写真|しゃしん] を [見|み]る に＿＿、 [楽|たの]しかった [旅行|りょこう] を [思|おも]い[出|だ]します。 (つけ)
+  "n2-time/ni-tsuke#1ygj2lq": ["つけて"],
+  // [彼女|かのじょ] の [歌|うた] を [聞|き]く に＿＿、 [素晴|すば]らしい [歌手|かしゅ] だ と [思|おも]う。 (つけ)
+  "n2-time/ni-tsuke#1tbe8": ["つけて"],
+  // [彼女|かのじょ] の [歌|うた] を [聞|き]く に＿＿、 [素晴|すば]らしい [歌手|かしゅ] だ と [思|おも]います。 (つけ)
+  "n2-time/ni-tsuke#1yvalql": ["つけて"],
+  // [母|はは] の [手紙|てがみ] を [読|よ]む に＿＿、 [早|はや]く [国|くに] に [帰|かえ]りたく なります。 (つけ)
+  "n2-time/ni-tsuke#9eeyfo": ["つけて"],
+  // [母|はは] の [手紙|てがみ] を [読|よ]む に＿＿、 [早|はや]く [国|くに] に [帰|かえ]りたく なる。 (つけ)
+  "n2-time/ni-tsuke#1rkzwqy": ["つけて"],
+  // [将来|しょうらい] の こと を [考|かんが]える に＿＿、 [不安|ふあん] に なる。 (つけ)
+  "n2-time/ni-tsuke#1150dz3": ["つけて"],
+  // [将来|しょうらい] の こと を [考|かんが]える に＿＿、 [不安|ふあん] に なります。 (つけ)
+  "n2-time/ni-tsuke#1da9091": ["つけて"],
+  // [祖母|そぼ] は [何|なに]か に＿＿ [電話|でんわ] を くれる。 (つけ)
+  "n2-time/ni-tsuke#1t6lv5y": ["つけて"],
+  // [祖母|そぼ] は [何|なに]か に＿＿ [電話|でんわ] を くれます。 (つけ)
+  "n2-time/ni-tsuke#eo9yxs": ["つけて"],
+  // [先輩|せんぱい] は [何|なに]か に＿＿ [私|わたし] を [助|たす]けて くれました。 (つけて)
+  "n2-time/ni-tsuke#1lt2xiy": ["つけ"],
+  // [先輩|せんぱい] は [何|なに]か に＿＿ [私|わたし] を [助|たす]けて くれた。 (つけて)
+  "n2-time/ni-tsuke#1005bd": ["つけ"],
+  // [隣|となり] の [人|ひと] は [何|なに]か に＿＿ [文句|もんく] を [言|い]って くる。 (つけて)
+  "n2-time/ni-tsuke#1jnw1n": ["つけ"],
+  // [隣|となり] の [人|ひと] は [何|なに]か に＿＿ [文句|もんく] を [言|い]って きます。 (つけて)
+  "n2-time/ni-tsuke#iqgh0t": ["つけ"],
+  // この [歌|うた] を [聞|き]く に＿＿、 [父|ちち] を [思|おも]い[出|だ]す。 (つけ)
+  "n2-time/ni-tsuke#1yroklw": ["つけて"],
+  // うん。 [何|なに]か に＿＿ [野菜|やさい] を [送|おく]って くれる ん だ。 (つけて)
+  "n2-time/ni-tsuke#mryzyc": ["つけ"],
 };

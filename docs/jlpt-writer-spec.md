@@ -79,6 +79,8 @@ Same order as the exemplar:
 - A cloze gap whose answer is the same on every card with a printed remainder (＿＿から → こと) tests nothing: exclude the cards and let the quiz drill the point.
 - A card left out for 後 (後に) on noun lines (試験の＿＿): check the verb cards too (悩んだ＿＿に), even if that leaves a point with no cloze card.
 - A rule about what may follow a pattern (からといって ends in a “not”, only a fact after 末に) that real sentences break: write “usually”, in the text and the callout title alike.
+- Two points of one lesson that fit each other's gaps (にあたって and に先立って, に際して and both): exclude the cards on both sides.
+- A conjugated `CLOZE_ALSO` answer that is ungrammatical before what follows the gap (従い + ください): check each variant in the whole line.
 
 ## Japanese rules (STYLE.md has the full text)
 
@@ -96,7 +98,7 @@ Same order as the exemplar:
   - A new word goes into the fitting file with a short British-English meaning, the right verb class and a topic.
   - From `content/words/extra.ts`: move the line into the lesson lists.
   - From an expansion batch (`content/words/expansion/batch-*.ts`): replace its line with `// moved to the lessons (<unit>/<lesson>): <jmdict id> <jp>`, and add the id to `MOVED_TO_LESSONS` in `content/words/expansion/index.ts` (also for a candidate past the batches, which has no line to replace).
-  - `npm run check-words -- "<JMDICT>"`: 23 known findings today (affixes, おばさん, ござる, 尊敬語, 謙譲語, もうすぐ…); a new one needs fixing or a reason.
+  - `npm run check-words -- "<JMDICT>"`: 28 known findings today (affixes, に伴って, に先立って, わあ, おばさん, ござる, 尊敬語, 謙譲語, もうすぐ…); a new one needs fixing or a reason.
   - A contracted or compound form that doesn't resolve: add minimal support in `lib/words.ts` beside the existing helpers, and a label in `FORM_LABELS` in `lib/lookup.ts`. Never edit `lib/conjugate.ts`, `lib/romaji.ts`, `lib/markup.ts` or the conjugation trainer; if the engine lacks a form, write the line so it doesn't need it, or report it.
 - **Kanji**: each new kanji gets an entry at the end of `content/kanji.ts`: `k("座", ["sit","seat"], 10, ["[座|すわ]る"])`, stroke count from `<KANJIDIC>`, meanings trimmed for learners, one or two example words from `content/words`.
 - **Grammar overview** (`content/grammar.ts`): one topic per point, in a group for your unit (`slug` = unit slug, `title` = unit title). Each topic: a unique `slug`, `pattern` (English placeholders, Japanese without word spaces, no 「」, never the word "dictionary": say "plain non-past verb"), `meaning`, `lesson`, `jlpt`, and 1–2 highlighted examples copied **verbatim** from the lesson, a polite/casual pair labelled with `register`.

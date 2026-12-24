@@ -173,4 +173,16 @@ export const OTHER: Word[] = [
   w("conjunction", "したがって", "therefore, consequently (formal)", "language"),
   w("conjunction", "[要|よう]するに", "in short, what it boils down to", "language"),
   w("expression", "あげく", "after all that (with a bad outcome)", "language"),
+  // Occasions, order and change (unit 二十二)
+  w("interjection", "わあ", "wow", "feelings"),
+  w("pronoun", "そっち", "there, your side; that one (casual そちら)", "language"),
+  w("expression", "に[際|さい]して", "on the occasion of (formal)", "time"),
+  w("expression", "に[際|さい]し", "on the occasion of (written)", "time"),
+  w("expression", "に[先立|さきだ]って", "ahead of, prior to (formal)", "time"),
+  w("expression", "に[先立|さきだ]ち", "ahead of, prior to (written)", "time"),
+  w("expression", "に[伴|ともな]って", "along with, as a result of (formal)", "language"),
+  w("expression", "に[伴|ともな]い", "along with, as a result of (written)", "language"),
+  w("suffix", "ぶり", "for the first time in: [五年|ごねん]ぶりに", "time"),
+  w("suffix", "がけ", "on one's way (after a few verb stems): [帰|かえ]りがけに", "time"),
+  w("expression", "[次第|しだい]", "as soon as (after a verb stem)", "time"),
 ];

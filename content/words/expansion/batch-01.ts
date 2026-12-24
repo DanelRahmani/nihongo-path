@@ -79,7 +79,7 @@ export const BATCH_01: Word[] = [
   // moved to the lessons (n4-plans/hajimeru): 1405800 [続|つづ]ける
   // moved to the lessons (n4-plans/you-ni): 1259140 [見|み]える
   // moved to the lessons (n3-reasons/wake-da): 1293810 [最後|さいご]
-  x("1355850", "[場所|ばしょ]", "noun", "place, location", "places"),
+  // moved to the lessons (n2-time/shidai): 1355850 [場所|ばしょ]
   x("1499290", "[部|ぶ]", "noun", "department, section; club", "school-work"),
   x("1509430", "[別|べつ]", "noun", "different, separate, other", "everyday"),
   // moved to the lessons (n4-giving-voice/requests): 1587290 いただく
@@ -138,7 +138,7 @@ export const BATCH_01: Word[] = [
   x("1517150", "[法|ほう]", "noun", "law; method", "school-work"),
   // skipped: 2037700 [機|き] (rare as a bare word (chance, machine); mostly a suffix)
   // moved to the lessons (n5-essentials/nakereba): 1404975 [早|はや]い
-  x("1329590", "[受|う]ける", "verb", "to receive; to take (a test); to catch", "school-work", "ichidan"),
+  // moved to the lessons (n2-time/ni-atatte): 1329590 [受|う]ける
   // skipped: 1399970 かく (artefact: かく is mostly 書く, 描く or 掻く; the kana form is ambiguous)
   // moved to the lessons (n3-time/te-hajimete): 1342550 [初|はじ]めて
   x("1355790", "[場|ば]", "noun", "place, spot; scene", "places"),
@@ -190,7 +190,7 @@ export const BATCH_01: Word[] = [
   x("1150410", "[愛|あい]", "noun", "love, affection", "feelings"),
   x("1351430", "[紹介|しょうかい]", "noun", "introduction (する: to introduce)", "people"),
   x("1390360", "[戦争|せんそう]", "noun", "war", "everyday"),
-  x("1394840", "[全員|ぜんいん]", "noun", "all members, everyone", "people"),
+  // moved to the lessons (n2-time/ni-shitagatte): 1394840 [全員|ぜんいん]
   x("1444810", "[登録|とうろく]", "noun", "registration (する: to register)", "everyday"),
   // moved to the lessons (n4-plans/you-to-omou): 1543240 [予定|よてい]
   // moved to the lessons (n3-more/ppanashi): 1304510 [残|のこ]る
@@ -208,7 +208,7 @@ export const BATCH_01: Word[] = [
   x("1202760", "[開始|かいし]", "noun", "start (する: to start)", "time"),
   x("1202880", "[開発|かいはつ]", "noun", "development (する: to develop)", "school-work"),
   x("1223240", "[記事|きじ]", "noun", "article, news story", "school-work"),
-  x("1296300", "[際|さい]", "noun", "occasion, time (when) (formal)", "time"),
+  // moved to the lessons (n2-time/sai-ni): 1296300 [際|さい]
   // moved to the lessons (n4-giving-voice/sonkeigo): 1318720 [自由|じゆう]
   x("1368370", "[人生|じんせい]", "noun", "life (of a person)", "everyday"),
   // moved to the lessons (n4-seeming/rashii): 1382370 [昔|むかし]

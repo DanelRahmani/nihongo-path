@@ -6,6 +6,7 @@ import { n3States } from "@/content/lessons/n3-states";
 import { n3Attitude } from "@/content/lessons/n3-attitude";
 import { n3More } from "@/content/lessons/n3-more";
 import { n2Reasons } from "@/content/lessons/n2-reasons";
+import { n2Time } from "@/content/lessons/n2-time";
 import { n3Reasons } from "@/content/lessons/n3-reasons";
 import { n3Relations } from "@/content/lessons/n3-relations";
 import { n3Time } from "@/content/lessons/n3-time";
@@ -199,6 +200,14 @@ export const UNITS: Unit[] = [
     titleJp: "[原因|げんいん]",
     description: "Now that it's settled, it's just that and but …!, knowing them they will, just what you'd expect and all the more because, all because of one thing and perhaps because, the につき and にて of notices, what set it off, what it all came to, just because doesn't mean, worth the trouble or all for nothing, and therefore, in short and so that means.",
     lessons: n2Reasons,
+  },
+  {
+    slug: "n2-time",
+    kind: "grammar",
+    title: "Occasions, order and change",
+    titleJp: "[機会|きかい]",
+    description: "The formal when of notices, at a big step and ahead of it, ever since and for the first time in years, as soon as it's ready, barely had it … when, just then along came …, on the way and partway through, the written while and even though, a change under way, in step with and following, and whenever I see it.",
+    lessons: n2Time,
   },
 ];
 

@@ -54,7 +54,7 @@ export const BATCH_05: Word[] = [
   x("1333730", "[集団|しゅうだん]", "noun", "group, crowd", "people"),
   // skipped: 1337000 [銃|じゅう] (weapon term)
   x("1369530", "[人類|じんるい]", "noun", "humankind", "people"),
-  x("1449870", "[到着|とうちゃく]", "noun", "arrival (する: to arrive)", "travel"),
+  // moved to the lessons (n2-time/shidai): 1449870 [到着|とうちゃく]
   x("1459030", "[内部|ないぶ]", "noun", "inside, interior", "everyday"),
   x("1533820", "[毛|け]", "noun", "hair (on the body), fur; wool", "body"),
   x("1559700", "[連中|れんちゅう]", "noun", "bunch of people, those guys (casual, often disparaging)", "people"),
@@ -95,7 +95,7 @@ export const BATCH_05: Word[] = [
   // moved to the lessons (n3-reasons/okage-sei): 1532710 [迷|まよ]う
   x("1597790", "[付|つ]き[合|あ]う", "verb", "to go out with; to keep company", "people", "godan"),
   x("1041030", "キス", "noun", "kiss (する: to kiss)", "feelings"),
-  x("1227370", "[久|ひさ]しぶり", "noun", "first time in a long while; long time no see (casual)", "time"),
+  // moved to the lessons (n2-time/irai-buri): 1227370 [久|ひさ]しぶり
   // moved to the lessons (n4-giving-voice/te-ageru-kureru-morau): 1253190 [迎|むか]える
   x("1160570", "[育|そだ]てる", "verb", "to raise, to bring up", "people", "ichidan"),
   x("1401910", "[草|くさ]", "noun", "grass, weed", "nature"),
@@ -223,7 +223,7 @@ export const BATCH_05: Word[] = [
   x("1472720", "[背景|はいけい]", "noun", "background, backdrop", "everyday"),
   x("1533720", "[模様|もよう]", "noun", "pattern, design; state of things", "everyday"),
   x("1550190", "[裏|うら]", "noun", "back, reverse side", "everyday"),
-  x("1335210", "[従|したが]う", "verb", "to obey, to follow", "everyday", "godan"),
+  // moved to the lessons (n2-time/ni-shitagatte): 1335210 [従|したが]う
   // moved to the lessons (n3-degree/amari): 1543890 あまりに
   x("1600720", "[激|はげ]しい", "i-adj", "intense, violent, fierce", "everyday"),
   x("1605270", "[基|もと]づく", "verb", "to be based on", "everyday", "godan"),

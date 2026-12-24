@@ -52,6 +52,12 @@ export const KANA_WORDS: [string, string][] = [
   ["挙げ句", "あげく"],
   ["挙句", "あげく"],
   ["揚げ句", "あげく"],
+  // がけに (n2-time: [帰|かえ]りがけ に): a keyboard offers 掛け, which stands for かけ below, so these come first.
+  ["帰り掛け", "帰りがけ"],
+  ["行き掛け", "行きがけ"],
+  ["来掛け", "来がけ"],
+  ["通り掛け", "通りがけ"],
+  ["出掛けに", "出がけに"],
   // かける and つける (n3-states: [飲|の]みかけ, つけた まま): a keyboard offers 掛ける, 付ける (after を only: 片付ける keeps its kanji) and 点ける.
   ["掛け", "かけ"],
   ["を付け", "をつけ"],
@@ -142,6 +148,14 @@ function kanaOptions(text: string, whole: boolean, afterTe: boolean, afterWake: 
   if (whole && text === "とともに") out.push("と共に");
   // において / における, whole or after its に: a keyboard offers に於いて and に置いて.
   if (whole && /^に?お(いて|ける)$/.test(text)) out.push(text.replace("お", "於"), ...(text.endsWith("いて") ? [text.replace("お", "置")] : []));
+  // ぶり after a length of time, and [久|ひさ]しぶり: a keyboard offers 振り.
+  if (/^し?ぶり$/.test(text)) out.push(text.replace("ぶり", "振り"));
+  // やんだ and やみ, of rain or noise: a keyboard offers 止んだ.
+  if (whole && /^や(んだ|み)$/.test(text)) out.push(text.replace("や", "止"));
+  // にあたって, にしたがい and につけ, whole or after their に: a keyboard offers 当たって, 従い and 付け.
+  if (whole && /^に?あた(って|り)$/.test(text)) out.push(text.replace("あた", "当た"));
+  if (whole && /^に?したがい$/.test(text)) out.push(text.replace("したが", "従"));
+  if (whole && /^に?つけて?$/.test(text)) out.push(text.replace("つけ", "付け"));
   const [, core, punct] = /^(.*?)([。、？！…」]*)$/u.exec(text)!;
   if (whole && FORMAL_NOUNS[core]) out.push(FORMAL_NOUNS[core] + punct);
   // すぎる after a stem ([食|た]べすぎた → 食べ過ぎた), and ほしい (欲しい) in any form.

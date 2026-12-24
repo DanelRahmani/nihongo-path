@@ -176,4 +176,8 @@ export const DESCRIBING: Word[] = [
   w("adverb", "さすが", "just what you'd expect of; さすがに: even so", "language"),
   w("adverb", "きっと", "surely, I'm sure", "language"),
   w("adverb", "さんざん", "no end, thoroughly (of something tiresome)", "language"),
+  // Occasions, order and change (unit 二十二)
+  iAdj("[詳|くわ]しい", "detailed; knowledgeable (about)", "everyday"),
+  naAdj("[順調|じゅんちょう]", "going well, smooth", "everyday"),
+  naAdj("[不安|ふあん]", "anxious; anxiety", "feelings"),
 ];

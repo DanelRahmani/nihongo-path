@@ -43,7 +43,6 @@ export const EXTRA_WORDS: Word[] = [
   noun("[表|ひょう]", "table, chart", "school-work"),
   noun("[表示|ひょうじ]", "display, sign", "everyday"),
   noun("[日常|にちじょう]", "everyday life", "everyday"),
-  noun("[用事|ようじ]", "errand, something to do", "everyday"),
   noun("[力|ちから]", "strength, power", "everyday"),
   noun("[主人|しゅじん]", "owner; (my) husband", "people"),
   noun("[省略|しょうりゃく]", "abbreviation, omission", "language"),
@@ -59,5 +58,4 @@ export const EXTRA_WORDS: Word[] = [
   noun("[配達|はいたつ]", "delivery (する: to deliver)", "everyday"),
   noun("[谷|たに]", "valley", "nature"),
   noun("[女|おんな]の[人|ひと]", "woman", "people"),
-  noun("[空|そら]", "sky", "nature"),
 ];

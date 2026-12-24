@@ -21,6 +21,7 @@
 態度 | たいど | (label: no romaji)
 補足 | ほそく | (label: no romaji)
 原因 | げんいん | (label: no romaji)
+機会 | きかい | (label: no romaji)
 
 ## kinds
 基本 | きほん | (label: no romaji)
@@ -7909,6 +7910,465 @@
 ってことは | って こと は | tte koto wa
 要するに | ようするに | yousuruni
 外は寒いよ。だから、上着を着て。 | そと は さむい よ。 だから、 うわぎ を きて。 | soto wa samui yo. dakara, uwagi o kite.
+
+## n2-time/sai-ni
+際に・に際して | さいに・にさいして | (label: no romaji)
+本を借りる際に | ほん を かりる さい に | hon o kariru sai ni
+計画を変えるに際して | けいかく を かえる にさいして | keikaku o kaeru nisaishite
+出張した際に | しゅっちょう した さい に | shutchou shita sai ni
+地震の際に | じしん の さい に | jishin no sai ni
+出発に際して | しゅっぱつ にさいして | shuppatsu nisaishite
+このカードは、本を借りる際に必要です。 | この カード は、 ほん を かりる さい に ひつよう です。 | kono kaado wa, hon o kariru sai ni hitsuyou desu.
+このカードは、本を借りる際に必要だ。 | この カード は、 ほん を かりる さい に ひつよう だ。 | kono kaado wa, hon o kariru sai ni hitsuyou da.
+お降りの際は、お忘れ物にご注意ください。 | おおり の さい は、 おわすれもの に ごちゅうい ください。 | oori no sai wa, owasuremono ni gochuui kudasai.
+地震の際には、エレベーターを使わないでください。 | じしん の さい に は、 エレベーター を つかわないで ください。 | jishin no sai ni wa, erebeetaa o tsukawanaide kudasai.
+先月大阪に出張した際に、大学の先輩に会いました。 | せんげつ おおさか に しゅっちょう した さい に、 だいがく の せんぱい に あいました。 | sengetsu oosaka ni shutchou shita sai ni, daigaku no senpai ni aimashita.
+先月大阪に出張した際に、大学の先輩に会った。 | せんげつ おおさか に しゅっちょう した さい に、 だいがく の せんぱい に あった。 | sengetsu oosaka ni shutchou shita sai ni, daigaku no senpai ni atta.
+留学に際して、両親から時計をもらった。 | りゅうがく にさいして、 りょうしん から とけい を もらった。 | ryuugaku nisaishite, ryoushin kara tokei o moratta.
+留学に際して、両親から時計をもらいました。 | りゅうがく にさいして、 りょうしん から とけい を もらいました。 | ryuugaku nisaishite, ryoushin kara tokei o moraimashita.
+出発に際して、大切なことを二つお話しします。 | しゅっぱつ にさいして、 たいせつ な こと を ふたつ おはなし します。 | shuppatsu nisaishite, taisetsu na koto o futatsu ohanashi shimasu.
+計画を変えるに際して、みんなの意見を聞いた。 | けいかく を かえる にさいして、 みんな の いけん を きいた。 | keikaku o kaeru nisaishite, minna no iken o kiita.
+計画を変えるに際して、みんなの意見を聞きました。 | けいかく を かえる にさいして、 みんな の いけん を ききました。 | keikaku o kaeru nisaishite, minna no iken o kikimashita.
+新しい店を始めるに際して、銀行からお金を借りました。 | あたらしい みせ を はじめる にさいして、 ぎんこう から おかね を かりました。 | atarashii mise o hajimeru nisaishite, ginkou kara okane o karimashita.
+新しい店を始めるに際して、銀行からお金を借りた。 | あたらしい みせ を はじめる にさいして、 ぎんこう から おかね を かりた。 | atarashii mise o hajimeru nisaishite, ginkou kara okane o karita.
+この薬を飲むときは、注意してください。 | この くすり を のむ とき は、 ちゅうい して ください。 | kono kusuri o nomu toki wa, chuui shite kudasai.
+この薬を飲む際は、注意してください。 | この くすり を のむ さい は、 ちゅうい して ください。 | kono kusuri o nomu sai wa, chuui shite kudasai.
+この本、いつまでに返せばいいですか？ | この ほん、 いつ まで に かえせば いい です か？ | kono hon, itsu made ni kaeseba ii desu ka?
+再来週の金曜日です。お返しの際にも、このカードをお持ちください。 | さらいしゅう の きんようび です。 おかえし の さい に も、 この カード を おもち ください。 | saraishuu no kin'youbi desu. okaeshi no sai ni mo, kono kaado o omochi kudasai.
+分かりました。ありがとうございます。 | わかりました。 ありがとう ございます。 | wakarimashita. arigatou gozaimasu.
+予約する際に | よやく する さい に | yoyaku suru sai ni
+予約する際には | よやく する さい に は | yoyaku suru sai ni wa
+予約する際は | よやく する さい は | yoyaku suru sai wa
+予約する際 | よやく する さい | yoyaku suru sai
+予約をする際に | よやく を する さい に | yoyaku o suru sai ni
+予約をする際には | よやく を する さい に は | yoyaku o suru sai ni wa
+予約をする際は | よやく を する さい は | yoyaku o suru sai wa
+予約をする際 | よやく を する さい | yoyaku o suru sai
+予約の際に | よやく の さい に | yoyaku no sai ni
+予約の際には | よやく の さい に は | yoyaku no sai ni wa
+予約の際は | よやく の さい は | yoyaku no sai wa
+予約の際 | よやく の さい | yoyaku no sai
+ご予約の際に | ごよやく の さい に | goyoyaku no sai ni
+ご予約の際には | ごよやく の さい に は | goyoyaku no sai ni wa
+ご予約の際は | ごよやく の さい は | goyoyaku no sai wa
+ご予約の際 | ごよやく の さい | goyoyaku no sai
+とき | とき | toki
+ときは | とき は | toki wa
+ときに | とき に | toki ni
+結婚に際して | けっこん にさいして | kekkon nisaishite
+結婚に際し | けっこん にさいし | kekkon nisaishi
+結婚するに際して | けっこん する にさいして | kekkon suru nisaishite
+結婚するに際し | けっこん する にさいし | kekkon suru nisaishi
+の | の | no
+フランスに行った際に、赤いかばんを買いました。 | フランス に いった さい に、 あかい かばん を かいました。 | furansu ni itta sai ni, akai kaban o kaimashita.
+
+## n2-time/ni-atatte
+にあたって・に先立って | にあたって・にさきだって | (label: no romaji)
+家を建てるにあたって | いえ を たてる にあたって | ie o tateru niatatte
+発表するに先立って | はっぴょう する にさきだって | happyou suru nisakidatte
+留学にあたって | りゅうがく にあたって | ryuugaku niatatte
+会議に先立って | かいぎ にさきだって | kaigi nisakidatte
+新しい仕事を始めるにあたって、スーツを買いました。 | あたらしい しごと を はじめる にあたって、 スーツ を かいました。 | atarashii shigoto o hajimeru niatatte, suutsu o kaimashita.
+新しい仕事を始めるにあたって、スーツを買った。 | あたらしい しごと を はじめる にあたって、 スーツ を かった。 | atarashii shigoto o hajimeru niatatte, suutsu o katta.
+家を建てるにあたって、家族で何度も話し合った。 | いえ を たてる にあたって、 かぞく で なんど も はなしあった。 | ie o tateru niatatte, kazoku de nando mo hanashiatta.
+家を建てるにあたって、家族で何度も話し合いました。 | いえ を たてる にあたって、 かぞく で なんど も はなしあいました。 | ie o tateru niatatte, kazoku de nando mo hanashiaimashita.
+試験を受けるにあたって、次のことに注意してください。 | しけん を うける にあたって、 つぎ の こと に ちゅうい して ください。 | shiken o ukeru niatatte, tsugi no koto ni chuui shite kudasai.
+留学にあたって、必要な物を全部メモに書いた。 | りゅうがく にあたって、 ひつよう な もの を ぜんぶ メモ に かいた。 | ryuugaku niatatte, hitsuyou na mono o zenbu memo ni kaita.
+留学にあたって、必要な物を全部メモに書きました。 | りゅうがく にあたって、 ひつよう な もの を ぜんぶ メモ に かきました。 | ryuugaku niatatte, hitsuyou na mono o zenbu memo ni kakimashita.
+開会にあたり、一言ご挨拶申し上げます。 | かいかい にあたり、 ひとこと ごあいさつ もうしあげます。 | kaikai niatari, hitokoto goaisatsu moushiagemasu.
+会議に先立って、資料をメールで送りました。 | かいぎ にさきだって、 しりょう を メール で おくりました。 | kaigi nisakidatte, shiryou o meeru de okurimashita.
+会議に先立って、資料をメールで送った。 | かいぎ にさきだって、 しりょう を メール で おくった。 | kaigi nisakidatte, shiryou o meeru de okutta.
+工事に先立って、近所の人たちに説明が行われた。 | こうじ にさきだって、 きんじょ の ひとたち に せつめい が おこなわれた。 | kouji nisakidatte, kinjo no hitotachi ni setsumei ga okonawareta.
+工事に先立って、近所の人たちに説明が行われました。 | こうじ にさきだって、 きんじょ の ひとたち に せつめい が おこなわれました。 | kouji nisakidatte, kinjo no hitotachi ni setsumei ga okonawaremashita.
+試合に先立ち、選手の代表が挨拶をしました。 | しあい にさきだち、 せんしゅ の だいひょう が あいさつ を しました。 | shiai nisakidachi, senshu no daihyou ga aisatsu o shimashita.
+試合に先立ち、選手の代表が挨拶をした。 | しあい にさきだち、 せんしゅ の だいひょう が あいさつ を した。 | shiai nisakidachi, senshu no daihyou ga aisatsu o shita.
+新しい計画を発表するに先立って、社長の意見を聞いた。 | あたらしい けいかく を はっぴょう する にさきだって、 しゃちょう の いけん を きいた。 | atarashii keikaku o happyou suru nisakidatte, shachou no iken o kiita.
+新しい計画を発表するに先立って、社長の意見を聞きました。 | あたらしい けいかく を はっぴょう する にさきだって、 しゃちょう の いけん を ききました。 | atarashii keikaku o happyou suru nisakidatte, shachou no iken o kikimashita.
+会議にあたって、部長が注意を伝えた。 | かいぎ にあたって、 ぶちょう が ちゅうい を つたえた。 | kaigi niatatte, buchou ga chuui o tsutaeta.
+会議に先立って、部長が注意を伝えた。 | かいぎ にさきだって、 ぶちょう が ちゅうい を つたえた。 | kaigi nisakidatte, buchou ga chuui o tsutaeta.
+大会の準備はどうですか？ | たいかい の じゅんび は どう です か？ | taikai no junbi wa dou desu ka?
+順調です。開会に先立って、選手にルールを説明する予定です。 | じゅんちょう です。 かいかい にさきだって、 せんしゅ に ルール を せつめい する よてい です。 | junchou desu. kaikai nisakidatte, senshu ni ruuru o setsumei suru yotei desu.
+挨拶は誰がしますか？ | あいさつ は だれ が します か？ | aisatsu wa dare ga shimasu ka?
+社長にお願いしました。 | しゃちょう に おねがい しました。 | shachou ni onegai shimashita.
+引っ越すにあたって | ひっこす にあたって | hikkosu niatatte
+引っ越すにあたり | ひっこす にあたり | hikkosu niatari
+引っ越しにあたって | ひっこし にあたって | hikkoshi niatatte
+引っ越しにあたり | ひっこし にあたり | hikkoshi niatari
+引っ越しをするにあたって | ひっこし を する にあたって | hikkoshi o suru niatatte
+引っ越しをするにあたり | ひっこし を する にあたり | hikkoshi o suru niatari
+引っ越しするにあたって | ひっこし する にあたって | hikkoshi suru niatatte
+引っ越しするにあたり | ひっこし する にあたり | hikkoshi suru niatari
+出発に先立って | しゅっぱつ にさきだって | shuppatsu nisakidatte
+出発に先立ち | しゅっぱつ にさきだち | shuppatsu nisakidachi
+出発するに先立って | しゅっぱつ する にさきだって | shuppatsu suru nisakidatte
+出発するに先立ち | しゅっぱつ する にさきだち | shuppatsu suru nisakidachi
+前に | まえ に | mae ni
+に先立って | にさきだって | nisakidatte
+に先立ち | にさきだち | nisakidachi
+結婚するにあたって、二人でルールを作った。 | けっこん する にあたって、 ふたり で ルール を つくった。 | kekkon suru niatatte, futari de ruuru o tsukutta.
+結婚にあたって、二人でルールを作った。 | けっこん にあたって、 ふたり で ルール を つくった。 | kekkon niatatte, futari de ruuru o tsukutta.
+
+## n2-time/irai-buri
+て以来・ぶりに | ていらい・ぶりに | (label: no romaji)
+日本に来て以来 | にほん に きて いらい | nihon ni kite irai
+去年の冬以来 | きょねん の ふゆ いらい | kyonen no fuyu irai
+五年ぶりに | ごねんぶり に | gonenburi ni
+一年ぶりの旅行 | いちねんぶり の りょこう | ichinenburi no ryokou
+日本に来て以来、毎日日記を書いている。 | にほん に きて いらい、 まいにち にっき を かいて いる。 | nihon ni kite irai, mainichi nikki o kaite iru.
+日本に来て以来、毎日日記を書いています。 | にほん に きて いらい、 まいにち にっき を かいて います。 | nihon ni kite irai, mainichi nikki o kaite imasu.
+大学を卒業して以来、彼には一度も会っていません。 | だいがく を そつぎょう して いらい、 かれ に は いちど も あって いません。 | daigaku o sotsugyou shite irai, kare ni wa ichido mo atte imasen.
+大学を卒業して以来、彼には一度も会っていない。 | だいがく を そつぎょう して いらい、 かれ に は いちど も あって いない。 | daigaku o sotsugyou shite irai, kare ni wa ichido mo atte inai.
+父は病気をして以来、お酒を飲まなくなった。 | ちち は びょうき を して いらい、 おさけ を のまなく なった。 | chichi wa byouki o shite irai, osake o nomanaku natta.
+父は病気をして以来、お酒を飲まなくなりました。 | ちち は びょうき を して いらい、 おさけ を のまなく なりました。 | chichi wa byouki o shite irai, osake o nomanaku narimashita.
+去年の冬以来、一度もスキーに行っていない。 | きょねん の ふゆ いらい、 いちど も スキー に いって いない。 | kyonen no fuyu irai, ichido mo sukii ni itte inai.
+去年の冬以来、一度もスキーに行っていません。 | きょねん の ふゆ いらい、 いちど も スキー に いって いません。 | kyonen no fuyu irai, ichido mo sukii ni itte imasen.
+昨日、五年ぶりに兄に会った。 | きのう、 ごねんぶり に あに に あった。 | kinou, gonenburi ni ani ni atta.
+昨日、五年ぶりに兄に会いました。 | きのう、 ごねんぶり に あに に あいました。 | kinou, gonenburi ni ani ni aimashita.
+三日ぶりに晴れて、洗濯物がよく乾いた。 | みっかぶり に はれて、 せんたくもの が よく かわいた。 | mikkaburi ni harete, sentakumono ga yoku kawaita.
+三日ぶりに晴れて、洗濯物がよく乾きました。 | みっかぶり に はれて、 せんたくもの が よく かわきました。 | mikkaburi ni harete, sentakumono ga yoku kawakimashita.
+週末は、久しぶりに家族みんなでご飯を食べました。 | しゅうまつ は、 ひさしぶり に かぞく みんな で ごはん を たべました。 | shuumatsu wa, hisashiburi ni kazoku minna de gohan o tabemashita.
+週末は、久しぶりに家族みんなでご飯を食べた。 | しゅうまつ は、 ひさしぶり に かぞく みんな で ごはん を たべた。 | shuumatsu wa, hisashiburi ni kazoku minna de gohan o tabeta.
+十年ぶりに北海道へ帰ったら、町が全然違っていた。 | じゅうねんぶり に ほっかいどう へ かえったら、 まち が ぜんぜん ちがって いた。 | juunenburi ni hokkaidou e kaettara, machi ga zenzen chigatte ita.
+十年ぶりに北海道へ帰ったら、町が全然違っていました。 | じゅうねんぶり に ほっかいどう へ かえったら、 まち が ぜんぜん ちがって いました。 | juunenburi ni hokkaidou e kaettara, machi ga zenzen chigatte imashita.
+一年ぶりの旅行なので、とても楽しみです。 | いちねんぶり の りょこう な ので、 とても たのしみ です。 | ichinenburi no ryokou na node, totemo tanoshimi desu.
+一年ぶりの旅行だから、とても楽しみ。 | いちねんぶり の りょこう だ から、 とても たのしみ。 | ichinenburi no ryokou da kara, totemo tanoshimi.
+一年ぶりに髪を切った。 | いちねんぶり に かみ を きった。 | ichinenburi ni kami o kitta.
+一年前に髪を切った。 | いちねん まえ に かみ を きった。 | ichinen mae ni kami o kitta.
+健太くん！久しぶり！ | けんたくん！ ひさしぶり！ | kenta-kun! hisashiburi!
+わあ、高校を卒業して以来だね。 | わあ、 こうこう を そつぎょう して いらい だ ね。 | waa, koukou o sotsugyou shite irai da ne.
+そうだね。全然変わってないね。 | そう だ ね。 ぜんぜん かわって ない ね。 | sou da ne. zenzen kawatte nai ne.
+え、髪、赤くしたんだけど… | え、 かみ、 あかく した ん だ けど… | e, kami, akaku shita n da kedo...
+引っ越して以来 | ひっこして いらい | hikkoshite irai
+引っ越し以来 | ひっこし いらい | hikkoshi irai
+引っ越しして以来 | ひっこし して いらい | hikkoshi shite irai
+引っ越しをして以来 | ひっこし を して いらい | hikkoshi o shite irai
+二週間ぶりに | にしゅうかんぶり に | nishuukanburi ni
+2週間ぶりに | 2しゅうかんぶり に | 2shuukanburi ni
+てから | て から | te kara
+ぶり | ぶり | buri
+祖母が入院して以来、母は毎日病院に通っている。 | そぼ が にゅういん して いらい、 はは は まいにち びょういん に かよって いる。 | sobo ga nyuuin shite irai, haha wa mainichi byouin ni kayotte iru.
+
+## n2-time/shidai
+次第 | しだい | (label: no romaji)
+終わり次第 | おわり しだい | owari shidai
+準備し次第 | じゅんび し しだい | junbi shi shidai
+できる | できる | dekiru
+準備ができ次第 | じゅんび が でき しだい | junbi ga deki shidai
+暖かくなり次第 | あたたかく なり しだい | atatakaku nari shidai
+詳しいことが分かり次第、ご連絡します。 | くわしい こと が わかり しだい、 ごれんらく します。 | kuwashii koto ga wakari shidai, gorenraku shimasu.
+詳しいことが分かり次第、連絡する。 | くわしい こと が わかり しだい、 れんらく する。 | kuwashii koto ga wakari shidai, renraku suru.
+雨がやみ次第、試合を始めます。 | あめ が やみ しだい、 しあい を はじめます。 | ame ga yami shidai, shiai o hajimemasu.
+雨がやみ次第、試合を始める。 | あめ が やみ しだい、 しあい を はじめる。 | ame ga yami shidai, shiai o hajimeru.
+会議が終わり次第、そちらに向かいます。 | かいぎ が おわり しだい、 そちら に むかいます。 | kaigi ga owari shidai, sochira ni mukaimasu.
+会議が終わり次第、そっちに向かう。 | かいぎ が おわり しだい、 そっち に むかう。 | kaigi ga owari shidai, sotchi ni mukau.
+準備ができ次第、出発しましょう。 | じゅんび が でき しだい、 しゅっぱつ しましょう。 | junbi ga deki shidai, shuppatsu shimashou.
+準備ができ次第、出発しよう。 | じゅんび が でき しだい、 しゅっぱつ しよう。 | junbi ga deki shidai, shuppatsu shiyou.
+荷物が届き次第、電話をください。 | にもつ が とどき しだい、 でんわ を ください。 | nimotsu ga todoki shidai, denwa o kudasai.
+読み終わり次第、返してください。 | よみおわり しだい、 かえして ください。 | yomiowari shidai, kaeshite kudasai.
+読み終わり次第、返して。 | よみおわり しだい、 かえして。 | yomiowari shidai, kaeshite.
+時間と場所が決まり次第、教えてくださいね。 | じかん と ばしょ が きまり しだい、 おしえて ください ね。 | jikan to basho ga kimari shidai, oshiete kudasai ne.
+時間と場所が決まり次第、教えてね。 | じかん と ばしょ が きまり しだい、 おしえて ね。 | jikan to basho ga kimari shidai, oshiete ne.
+家に着き次第、電話します。 | いえ に つき しだい、 でんわ します。 | ie ni tsuki shidai, denwa shimasu.
+家に着いたとたん、電話が鳴った。 | いえ に ついた とたん、 でんわ が なった。 | ie ni tsuita totan, denwa ga natta.
+新しいメニューはもうできましたか？ | あたらしい メニュー は もう できました か？ | atarashii menyuu wa mou dekimashita ka?
+今、作っているところです。でき次第、お送りします。 | いま、 つくって いる ところ です。 でき しだい、 おおくり します。 | ima, tsukutte iru tokoro desu. deki shidai, ookuri shimasu.
+明日でも大丈夫ですよ。 | あした で も だいじょうぶ です よ。 | ashita de mo daijoubu desu yo.
+ありがとうございます。でも、今日中にできると思います。 | ありがとう ございます。 でも、 きょうじゅう に できる と おもいます。 | arigatou gozaimasu. demo, kyoujuu ni dekiru to omoimasu.
+見つかり次第 | みつかり しだい | mitsukari shidai
+相談し次第 | そうだん し しだい | soudan shi shidai
+相談次第 | そうだん しだい | soudan shidai
+とたん | とたん | totan
+とたんに | とたん に | totan ni
+帰り次第 | かえり しだい | kaeri shidai
+帰ってき次第 | かえって き しだい | kaette ki shidai
+お帰りになり次第 | おかえり に なり しだい | okaeri ni nari shidai
+お帰り次第 | おかえり しだい | okaeri shidai
+天気がよくなり次第、行きましょう。 | てんき が よく なり しだい、 いきましょう。 | tenki ga yoku nari shidai, ikimashou.
+
+## n2-time/ka-nai-ka
+かのうちに・かと思ったら | かのうちに・かとおもったら | (label: no romaji)
+鳴るか鳴らないかのうちに | なる か ならない か の うち に | naru ka naranai ka no uchi ni
+鳴ったか鳴らないかのうちに | なった か ならない か の うち に | natta ka naranai ka no uchi ni
+帰ってきたかと思ったら | かえって きた か と おもったら | kaette kita ka to omottara
+泣いていたかと思ったら | ないて いた か と おもったら | naite ita ka to omottara
+ベルが鳴るか鳴らないかのうちに、学生たちは教室を出ていった。 | ベル が なる か ならない か の うち に、 がくせいたち は きょうしつ を でて いった。 | beru ga naru ka naranai ka no uchi ni, gakuseitachi wa kyoushitsu o dete itta.
+ベルが鳴るか鳴らないかのうちに、学生たちは教室を出ていきました。 | ベル が なる か ならない か の うち に、 がくせいたち は きょうしつ を でて いきました。 | beru ga naru ka naranai ka no uchi ni, gakuseitachi wa kyoushitsu o dete ikimashita.
+「いただきます」と言うか言わないかのうちに、子供たちは食べ始めました。 | 「いただきます」 と いう か いわない か の うち に、 こどもたち は たべはじめました。 | "itadakimasu" to iu ka iwanai ka no uchi ni, kodomotachi wa tabehajimemashita.
+「いただきます」と言うか言わないかのうちに、子供たちは食べ始めた。 | 「いただきます」 と いう か いわない か の うち に、 こどもたち は たべはじめた。 | "itadakimasu" to iu ka iwanai ka no uchi ni, kodomotachi wa tabehajimeta.
+映画が終わるか終わらないかのうちに、前の人が立った。 | えいが が おわる か おわらない か の うち に、 まえ の ひと が たった。 | eiga ga owaru ka owaranai ka no uchi ni, mae no hito ga tatta.
+映画が終わるか終わらないかのうちに、前の人が立ちました。 | えいが が おわる か おわらない か の うち に、 まえ の ひと が たちました。 | eiga ga owaru ka owaranai ka no uchi ni, mae no hito ga tachimashita.
+電話を切ったか切らないかのうちに、また電話がかかってきた。 | でんわ を きった か きらない か の うち に、 また でんわ が かかって きた。 | denwa o kitta ka kiranai ka no uchi ni, mata denwa ga kakatte kita.
+電話を切ったか切らないかのうちに、また電話がかかってきました。 | でんわ を きった か きらない か の うち に、 また でんわ が かかって きました。 | denwa o kitta ka kiranai ka no uchi ni, mata denwa ga kakatte kimashita.
+空が暗くなったかと思ったら、大雨になった。 | そら が くらく なった か と おもったら、 おおあめ に なった。 | sora ga kuraku natta ka to omottara, ooame ni natta.
+空が暗くなったかと思ったら、大雨になりました。 | そら が くらく なった か と おもったら、 おおあめ に なりました。 | sora ga kuraku natta ka to omottara, ooame ni narimashita.
+娘は泣いていたかと思ったら、もう笑っている。 | むすめ は ないて いた か と おもったら、 もう わらって いる。 | musume wa naite ita ka to omottara, mou waratte iru.
+娘は泣いていたかと思ったら、もう笑っています。 | むすめ は ないて いた か と おもったら、 もう わらって います。 | musume wa naite ita ka to omottara, mou waratte imasu.
+息子は帰ってきたかと思うと、すぐ遊びに行ってしまいました。 | むすこ は かえって きた か と おもう と、 すぐ あそび に いって しまいました。 | musuko wa kaette kita ka to omou to, sugu asobi ni itte shimaimashita.
+息子は帰ってきたかと思うと、すぐ遊びに行ってしまった。 | むすこ は かえって きた か と おもう と、 すぐ あそび に いって しまった。 | musuko wa kaette kita ka to omou to, sugu asobi ni itte shimatta.
+やっと静かになったかと思えば、また工事の音が始まった。 | やっと しずか に なった か と おもえば、 また こうじ の おと が はじまった。 | yatto shizuka ni natta ka to omoeba, mata kouji no oto ga hajimatta.
+やっと静かになったかと思えば、また工事の音が始まりました。 | やっと しずか に なった か と おもえば、 また こうじ の おと が はじまりました。 | yatto shizuka ni natta ka to omoeba, mata kouji no oto ga hajimarimashita.
+駅に着いたとたん、電車が来た。 | えき に ついた とたん、 でんしゃ が きた。 | eki ni tsuita totan, densha ga kita.
+駅に着くか着かないかのうちに、電車が来た。 | えき に つく か つかない か の うち に、 でんしゃ が きた。 | eki ni tsuku ka tsukanai ka no uchi ni, densha ga kita.
+お兄さん、もう起きた？ | おにいさん、 もう おきた？ | oniisan, mou okita?
+うん。でも、起きたかと思ったら、もうソファーで寝てる。 | うん。 でも、 おきた か と おもったら、 もう ソファー で ねてる。 | un. demo, okita ka to omottara, mou sofaa de neteru.
+疲れてるんだね。 | つかれてる ん だ ね。 | tsukareteru n da ne.
+昨日も夜中までゲームをしていたからね。 | きのう も よなか まで ゲーム を して いた から ね。 | kinou mo yonaka made geemu o shite ita kara ne.
+座るか座らないかのうちに | すわる か すわらない か の うち に | suwaru ka suwaranai ka no uchi ni
+座ったか座らないかのうちに | すわった か すわらない か の うち に | suwatta ka suwaranai ka no uchi ni
+座るか座らないうちに | すわる か すわらない うち に | suwaru ka suwaranai uchi ni
+座ったか座らないうちに | すわった か すわらない うち に | suwatta ka suwaranai uchi ni
+やんだかと思ったら | やんだ か と おもったら | yanda ka to omottara
+やんだと思ったら | やんだ と おもったら | yanda to omottara
+やんだかと思うと | やんだ か と おもう と | yanda ka to omou to
+やんだと思うと | やんだ と おもう と | yanda to omou to
+やんだかと思えば | やんだ か と おもえば | yanda ka to omoeba
+やんだと思えば | やんだ と おもえば | yanda to omoeba
+たら | たら | tara
+怒っているかと思うと | おこって いる か と おもう と | okotte iru ka to omou to
+怒っていたかと思うと | おこって いた か と おもう と | okotte ita ka to omou to
+怒っていると思うと | おこって いる と おもう と | okotte iru to omou to
+怒っていたと思うと | おこって いた と おもう と | okotte ita to omou to
+料理が来るか来ないかのうちに、父は食べ始めた。 | りょうり が くる か こない か の うち に、 ちち は たべはじめた。 | ryouri ga kuru ka konai ka no uchi ni, chichi wa tabehajimeta.
+料理が来たか来ないかのうちに、父は食べ始めた。 | りょうり が きた か こない か の うち に、 ちち は たべはじめた。 | ryouri ga kita ka konai ka no uchi ni, chichi wa tabehajimeta.
+
+## n2-time/tokoro-ni
+ところに・ところへ | ところに・ところへ | (label: no romaji)
+出かけるところに | でかける ところ に | dekakeru tokoro ni
+出かけようとしたところに | でかけよう と した ところ に | dekakeyou to shita tokoro ni
+食べているところへ | たべて いる ところ へ | tabete iru tokoro e
+駅に着いたところへ | えき に ついた ところ へ | eki ni tsuita tokoro e
+いいところに | いい ところ に | ii tokoro ni
+出かけようとしたところに、友達が来た。 | でかけよう と した ところ に、 ともだち が きた。 | dekakeyou to shita tokoro ni, tomodachi ga kita.
+出かけようとしたところに、友達が来ました。 | でかけよう と した ところ に、 ともだち が きました。 | dekakeyou to shita tokoro ni, tomodachi ga kimashita.
+道が分からなくて困っていたところに、駅員が来てくれました。 | みち が わからなくて こまって いた ところ に、 えきいん が きて くれました。 | michi ga wakaranakute komatte ita tokoro ni, ekiin ga kite kuremashita.
+道が分からなくて困っていたところに、駅員が来てくれた。 | みち が わからなくて こまって いた ところ に、 えきいん が きて くれた。 | michi ga wakaranakute komatte ita tokoro ni, ekiin ga kite kureta.
+昼ご飯を食べ始めたところに、社長から電話がかかってきた。 | ひるごはん を たべはじめた ところ に、 しゃちょう から でんわ が かかって きた。 | hirugohan o tabehajimeta tokoro ni, shachou kara denwa ga kakatte kita.
+昼ご飯を食べ始めたところに、社長から電話がかかってきました。 | ひるごはん を たべはじめた ところ に、 しゃちょう から でんわ が かかって きました。 | hirugohan o tabehajimeta tokoro ni, shachou kara denwa ga kakatte kimashita.
+ちょうどいいところに来たね。今ケーキを切るよ。 | ちょうど いい ところ に きた ね。 いま ケーキ を きる よ。 | choudo ii tokoro ni kita ne. ima keeki o kiru yo.
+ちょうどいいところに来ましたね。今ケーキを切りますよ。 | ちょうど いい ところ に きました ね。 いま ケーキ を きります よ。 | choudo ii tokoro ni kimashita ne. ima keeki o kirimasu yo.
+晩ご飯を作っているところへ、夫が帰ってきた。 | ばんごはん を つくって いる ところ へ、 おっと が かえって きた。 | bangohan o tsukutte iru tokoro e, otto ga kaette kita.
+晩ご飯を作っているところへ、夫が帰ってきました。 | ばんごはん を つくって いる ところ へ、 おっと が かえって きました。 | bangohan o tsukutte iru tokoro e, otto ga kaette kimashita.
+駅に着いたところへ、ちょうど急行が入ってきました。 | えき に ついた ところ へ、 ちょうど きゅうこう が はいって きました。 | eki ni tsuita tokoro e, choudo kyuukou ga haitte kimashita.
+駅に着いたところへ、ちょうど急行が入ってきた。 | えき に ついた ところ へ、 ちょうど きゅうこう が はいって きた。 | eki ni tsuita tokoro e, choudo kyuukou ga haitte kita.
+やっと仕事が終わったところへ、また新しい仕事が来た。 | やっと しごと が おわった ところ へ、 また あたらしい しごと が きた。 | yatto shigoto ga owatta tokoro e, mata atarashii shigoto ga kita.
+やっと仕事が終わったところへ、また新しい仕事が来ました。 | やっと しごと が おわった ところ へ、 また あたらしい しごと が きました。 | yatto shigoto ga owatta tokoro e, mata atarashii shigoto ga kimashita.
+みんなで彼の話をしているところへ、彼が部屋に入ってきた。 | みんな で かれ の はなし を して いる ところ へ、 かれ が へや に はいって きた。 | minna de kare no hanashi o shite iru tokoro e, kare ga heya ni haitte kita.
+みんなで彼の話をしているところへ、彼が部屋に入ってきました。 | みんな で かれ の はなし を して いる ところ へ、 かれ が へや に はいって きました。 | minna de kare no hanashi o shite iru tokoro e, kare ga heya ni haitte kimashita.
+もう少しで飛行機に遅れるところだった。 | もう すこし で ひこうき に おくれる ところ だった。 | mou sukoshi de hikouki ni okureru tokoro datta.
+もう少しで飛行機に遅れるところでした。 | もう すこし で ひこうき に おくれる ところ でした。 | mou sukoshi de hikouki ni okureru tokoro deshita.
+もう少しで自転車にぶつかるところでした。 | もう すこし で じてんしゃ に ぶつかる ところ でした。 | mou sukoshi de jitensha ni butsukaru tokoro deshita.
+もう少しで自転車にぶつかるところだった。 | もう すこし で じてんしゃ に ぶつかる ところ だった。 | mou sukoshi de jitensha ni butsukaru tokoro datta.
+母が起こしてくれなかったら、試験に遅れるところだった。 | はは が おこして くれなかったら、 しけん に おくれる ところ だった。 | haha ga okoshite kurenakattara, shiken ni okureru tokoro datta.
+母が起こしてくれなかったら、試験に遅れるところでした。 | はは が おこして くれなかったら、 しけん に おくれる ところ でした。 | haha ga okoshite kurenakattara, shiken ni okureru tokoro deshita.
+家を出ようとしたとき、忘れ物に気づいた。 | いえ を でよう と した とき、 わすれもの に きづいた。 | ie o deyou to shita toki, wasuremono ni kizuita.
+家を出ようとしたところに、母から電話があった。 | いえ を でよう と した ところ に、 はは から でんわ が あった。 | ie o deyou to shita tokoro ni, haha kara denwa ga atta.
+あ、健太くん。いいところに来た！ | あ、 けんたくん。 いい ところ に きた！ | a, kenta-kun. ii tokoro ni kita!
+え、何？ | え、 なに？ | e, nani?
+この机、二階に運びたいんだけど、手伝ってくれない？ | この つくえ、 にかい に はこびたい ん だ けど、 てつだって くれない？ | kono tsukue, nikai ni hakobitai n da kedo, tetsudatte kurenai?
+あ、用事を思い出した。 | あ、 ようじ を おもいだした。 | a, youji o omoidashita.
+寝ようとしたところに | ねよう と した ところ に | neyou to shita tokoro ni
+寝ようとしたところへ | ねよう と した ところ へ | neyou to shita tokoro e
+寝ようとしていたところに | ねよう と して いた ところ に | neyou to shite ita tokoro ni
+寝ようとしていたところへ | ねよう と して いた ところ へ | neyou to shite ita tokoro e
+寝ようとしているところに | ねよう と して いる ところ に | neyou to shite iru tokoro ni
+寝ようとしているところへ | ねよう と して いる ところ へ | neyou to shite iru tokoro e
+歌っているところへ | うたって いる ところ へ | utatte iru tokoro e
+歌っていたところへ | うたって いた ところ へ | utatte ita tokoro e
+歌っているところに | うたって いる ところ に | utatte iru tokoro ni
+歌っていたところに | うたって いた ところ に | utatte ita tokoro ni
+とき | とき | toki
+ときに | とき に | toki ni
+いいところに帰ってきた | いい ところ に かえって きた | ii tokoro ni kaette kita
+いいところに帰ってきてくれた | いい ところ に かえって きて くれた | ii tokoro ni kaette kite kureta
+いいところへ帰ってきた | いい ところ へ かえって きた | ii tokoro e kaette kita
+いいところへ帰ってきてくれた | いい ところ へ かえって きて くれた | ii tokoro e kaette kite kureta
+落ちるところだった | おちる ところ だった | ochiru tokoro datta
+落ちるところでした | おちる ところ でした | ochiru tokoro deshita
+
+## n2-time/tochuu-de
+途中で・がけに | とちゅうで・がけに | (label: no romaji)
+学校に行く途中で | がっこう に いく とちゅう で | gakkou ni iku tochuu de
+映画の途中で | えいが の とちゅう で | eiga no tochuu de
+途中でやめる | とちゅう で やめる | tochuu de yameru
+帰りがけに | かえりがけ に | kaerigake ni
+学校に行く途中で、雨が降ってきた。 | がっこう に いく とちゅう で、 あめ が ふって きた。 | gakkou ni iku tochuu de, ame ga futte kita.
+学校に行く途中で、雨が降ってきました。 | がっこう に いく とちゅう で、 あめ が ふって きました。 | gakkou ni iku tochuu de, ame ga futte kimashita.
+駅へ向かう途中で、忘れ物に気づきました。 | えき へ むかう とちゅう で、 わすれもの に きづきました。 | eki e mukau tochuu de, wasuremono ni kizukimashita.
+駅へ向かう途中で、忘れ物に気づいた。 | えき へ むかう とちゅう で、 わすれもの に きづいた。 | eki e mukau tochuu de, wasuremono ni kizuita.
+映画の途中で、眠ってしまった。 | えいが の とちゅう で、 ねむって しまった。 | eiga no tochuu de, nemutte shimatta.
+映画の途中で、眠ってしまいました。 | えいが の とちゅう で、 ねむって しまいました。 | eiga no tochuu de, nemutte shimaimashita.
+マラソンは大変で、途中でやめてしまった。 | マラソン は たいへん で、 とちゅう で やめて しまった。 | marason wa taihen de, tochuu de yamete shimatta.
+マラソンは大変で、途中でやめてしまいました。 | マラソン は たいへん で、 とちゅう で やめて しまいました。 | marason wa taihen de, tochuu de yamete shimaimashita.
+家に帰る途中に、新しい喫茶店がある。 | いえ に かえる とちゅう に、 あたらしい きっさてん が ある。 | ie ni kaeru tochuu ni, atarashii kissaten ga aru.
+家に帰る途中に、新しい喫茶店があります。 | いえ に かえる とちゅう に、 あたらしい きっさてん が あります。 | ie ni kaeru tochuu ni, atarashii kissaten ga arimasu.
+会社の帰りがけに、スーパーに寄った。 | かいしゃ の かえりがけ に、 スーパー に よった。 | kaisha no kaerigake ni, suupaa ni yotta.
+会社の帰りがけに、スーパーに寄りました。 | かいしゃ の かえりがけ に、 スーパー に よりました。 | kaisha no kaerigake ni, suupaa ni yorimashita.
+出がけに電話がかかってきて、バスに遅れてしまいました。 | でがけ に でんわ が かかって きて、 バス に おくれて しまいました。 | degake ni denwa ga kakatte kite, basu ni okurete shimaimashita.
+出がけに電話がかかってきて、バスに遅れてしまった。 | でがけ に でんわ が かかって きて、 バス に おくれて しまった。 | degake ni denwa ga kakatte kite, basu ni okurete shimatta.
+通りがけに店の中を見たら、友達が働いていた。 | とおりがけ に みせ の なか を みたら、 ともだち が はたらいて いた。 | toorigake ni mise no naka o mitara, tomodachi ga hataraite ita.
+通りがけに店の中を見たら、友達が働いていました。 | とおりがけ に みせ の なか を みたら、 ともだち が はたらいて いました。 | toorigake ni mise no naka o mitara, tomodachi ga hataraite imashita.
+行きがけに、この手紙を出してくれない？ | いきがけ に、 この てがみ を だして くれない？ | ikigake ni, kono tegami o dashite kurenai?
+行きがけに、この手紙を出してくれませんか？ | いきがけ に、 この てがみ を だして くれません か？ | ikigake ni, kono tegami o dashite kuremasen ka?
+食事の途中で、電話に出た。 | しょくじ の とちゅう で、 でんわ に でた。 | shokuji no tochuu de, denwa ni deta.
+食事の最中に、電話に出た。 | しょくじ の さいちゅう に、 でんわ に でた。 | shokuji no saichuu ni, denwa ni deta.
+もしもし、今どこ？ | もしもし、 いま どこ？ | moshimoshi, ima doko?
+そっちに行く途中だよ。 | そっち に いく とちゅう だ よ。 | sotchi ni iku tochuu da yo.
+じゃあ、来がけに牛乳を買ってきてくれない？ | じゃあ、 きがけ に ぎゅうにゅう を かって きて くれない？ | jaa, kigake ni gyuunyuu o katte kite kurenai?
+いいよ。一本でいい？ | いい よ。 いっぽん で いい？ | ii yo. ippon de ii?
+行く途中で | いく とちゅう で | iku tochuu de
+行く途中に | いく とちゅう に | iku tochuu ni
+行く途中 | いく とちゅう | iku tochuu
+帰りがけに | かえりがけ に | kaerigake ni
+帰りがけ | かえりがけ | kaerigake
+に | に | ni
+には | に は | ni wa
+の途中で | の とちゅう で | no tochuu de
+家に帰る途中で、手袋を落とした。 | いえ に かえる とちゅう で、 てぶくろ を おとした。 | ie ni kaeru tochuu de, tebukuro o otoshita.
+
+## n2-time/tsutsu
+つつ・ながらも・つつある | つつ・ながらも・つつある | (label: no romaji)
+考えつつ | かんがえ つつ | kangae tsutsu
+知りつつも | しり つつ も | shiri tsutsu mo
+緊張しながらも | きんちょう し ながら も | kinchou shi nagara mo
+狭いながらも | せまい ながら も | semai nagara mo
+不便ながらも | ふべん ながら も | fuben nagara mo
+減りつつある | へり つつ ある | heri tsutsu aru
+健康に気をつけつつ、楽しくお酒を飲みたい。 | けんこう に き を つけ つつ、 たのしく おさけ を のみたい。 | kenkou ni ki o tsuke tsutsu, tanoshiku osake o nomitai.
+健康に気をつけつつ、楽しくお酒を飲みたいです。 | けんこう に き を つけ つつ、 たのしく おさけ を のみたい です。 | kenkou ni ki o tsuke tsutsu, tanoshiku osake o nomitai desu.
+古い写真を見つつ、祖母のことを思い出した。 | ふるい しゃしん を み つつ、 そぼ の こと を おもいだした。 | furui shashin o mi tsutsu, sobo no koto o omoidashita.
+古い写真を見つつ、祖母のことを思い出しました。 | ふるい しゃしん を み つつ、 そぼ の こと を おもいだしました。 | furui shashin o mi tsutsu, sobo no koto o omoidashimashita.
+みなさんの意見を聞きつつ、計画を進めます。 | みなさん の いけん を きき つつ、 けいかく を すすめます。 | minasan no iken o kiki tsutsu, keikaku o susumemasu.
+みんなの意見を聞きつつ、計画を進める。 | みんな の いけん を きき つつ、 けいかく を すすめる。 | minna no iken o kiki tsutsu, keikaku o susumeru.
+将来のことを考えつつ、毎日働いている。 | しょうらい の こと を かんがえ つつ、 まいにち はたらいて いる。 | shourai no koto o kangae tsutsu, mainichi hataraite iru.
+将来のことを考えつつ、毎日働いています。 | しょうらい の こと を かんがえ つつ、 まいにち はたらいて います。 | shourai no koto o kangae tsutsu, mainichi hataraite imasu.
+体に悪いと知りつつも、毎晩ラーメンを食べてしまう。 | からだ に わるい と しり つつ も、 まいばん ラーメン を たべて しまう。 | karada ni warui to shiri tsutsu mo, maiban raamen o tabete shimau.
+体に悪いと知りつつも、毎晩ラーメンを食べてしまいます。 | からだ に わるい と しり つつ も、 まいばん ラーメン を たべて しまいます。 | karada ni warui to shiri tsutsu mo, maiban raamen o tabete shimaimasu.
+悪いと思いつつも、妹の日記を読んでしまいました。 | わるい と おもい つつ も、 いもうと の にっき を よんで しまいました。 | warui to omoi tsutsu mo, imouto no nikki o yonde shimaimashita.
+悪いと思いつつも、妹の日記を読んでしまった。 | わるい と おもい つつ も、 いもうと の にっき を よんで しまった。 | warui to omoi tsutsu mo, imouto no nikki o yonde shimatta.
+早く寝ようと思いつつ、三時まで映画を見てしまった。 | はやく ねよう と おもい つつ、 さんじ まで えいが を みて しまった。 | hayaku neyou to omoi tsutsu, sanji made eiga o mite shimatta.
+早く寝ようと思いつつ、三時まで映画を見てしまいました。 | はやく ねよう と おもい つつ、 さんじ まで えいが を みて しまいました。 | hayaku neyou to omoi tsutsu, sanji made eiga o mite shimaimashita.
+大変だと言いつつも、彼女は楽しそうだ。 | たいへん だ と いい つつ も、 かのじょ は たのしそう だ。 | taihen da to ii tsutsu mo, kanojo wa tanoshisou da.
+大変だと言いつつも、彼女は楽しそうです。 | たいへん だ と いい つつ も、 かのじょ は たのしそう です。 | taihen da to ii tsutsu mo, kanojo wa tanoshisou desu.
+この部屋は狭いながらも、とても明るい。 | この へや は せまい ながら も、 とても あかるい。 | kono heya wa semai nagara mo, totemo akarui.
+この部屋は狭いながらも、とても明るいです。 | この へや は せまい ながら も、 とても あかるい です。 | kono heya wa semai nagara mo, totemo akarui desu.
+緊張しながらも、最後まで上手に話せました。 | きんちょう し ながら も、 さいご まで じょうず に はなせました。 | kinchou shi nagara mo, saigo made jouzu ni hanasemashita.
+緊張しながらも、最後まで上手に話せた。 | きんちょう し ながら も、 さいご まで じょうず に はなせた。 | kinchou shi nagara mo, saigo made jouzu ni hanaseta.
+弟は文句を言いながらも、手伝ってくれた。 | おとうと は もんく を いい ながら も、 てつだって くれた。 | otouto wa monku o ii nagara mo, tetsudatte kureta.
+弟は文句を言いながらも、手伝ってくれました。 | おとうと は もんく を いい ながら も、 てつだって くれました。 | otouto wa monku o ii nagara mo, tetsudatte kuremashita.
+不便ながらも、田舎の生活は楽しい。 | ふべん ながら も、 いなか の せいかつ は たのしい。 | fuben nagara mo, inaka no seikatsu wa tanoshii.
+不便ながらも、田舎の生活は楽しいです。 | ふべん ながら も、 いなか の せいかつ は たのしい です。 | fuben nagara mo, inaka no seikatsu wa tanoshii desu.
+残念ながら、明日のパーティーには行けません。 | ざんねん ながら、 あした の パーティー に は いけません。 | zannen nagara, ashita no paatii ni wa ikemasen.
+残念ながら、明日のパーティーには行けない。 | ざんねん ながら、 あした の パーティー に は いけない。 | zannen nagara, ashita no paatii ni wa ikenai.
+この町の人口は減りつつある。 | この まち の じんこう は へり つつ ある。 | kono machi no jinkou wa heri tsutsu aru.
+この町の人口は減りつつあります。 | この まち の じんこう は へり つつ あります。 | kono machi no jinkou wa heri tsutsu arimasu.
+強い台風が九州に近づきつつあります。 | つよい たいふう が きゅうしゅう に ちかづき つつ あります。 | tsuyoi taifuu ga kyuushuu ni chikazuki tsutsu arimasu.
+強い台風が九州に近づきつつある。 | つよい たいふう が きゅうしゅう に ちかづき つつ ある。 | tsuyoi taifuu ga kyuushuu ni chikazuki tsutsu aru.
+島の古い文化が消えつつある。 | しま の ふるい ぶんか が きえ つつ ある。 | shima no furui bunka ga kie tsutsu aru.
+島の古い文化が消えつつあります。 | しま の ふるい ぶんか が きえ つつ あります。 | shima no furui bunka ga kie tsutsu arimasu.
+私たちの生活は大きく変わりつつあります。 | わたしたち の せいかつ は おおきく かわり つつ あります。 | watashitachi no seikatsu wa ookiku kawari tsutsu arimasu.
+私たちの生活は大きく変わりつつある。 | わたしたち の せいかつ は おおきく かわり つつ ある。 | watashitachi no seikatsu wa ookiku kawari tsutsu aru.
+火が消えつつある。 | ひ が きえ つつ ある。 | hi ga kie tsutsu aru.
+火が消えている。 | ひ が きえて いる。 | hi ga kiete iru.
+運動しないといけないと思いつつ、今日も何もしなかったよ。 | うんどう しない と いけない と おもい つつ、 きょう も なに も しなかった よ。 | undou shinai to ikenai to omoi tsutsu, kyou mo nani mo shinakatta yo.
+私も同じ。昨日はずっと寝てた。 | わたし も おなじ。 きのう は ずっと ねてた。 | watashi mo onaji. kinou wa zutto neteta.
+じゃあ、明日一緒に走らない？ | じゃあ、 あした いっしょ に はしらない？ | jaa, ashita issho ni hashiranai?
+残念ながら、明日は雨だよ。 | ざんねん ながら、 あした は あめ だ よ。 | zannen nagara, ashita wa ame da yo.
+守りつつ | まもり つつ | mamori tsutsu
+思いつつも | おもい つつ も | omoi tsutsu mo
+思いつつ | おもい つつ | omoi tsutsu
+小さいながらも | ちいさい ながら も | chiisai nagara mo
+小さいながら | ちいさい ながら | chiisai nagara
+増えつつある | ふえ つつ ある | fue tsutsu aru
+今、昼ご飯を食べている。 | いま、 ひるごはん を たべて いる。 | ima, hirugohan o tabete iru.
+今、昼ご飯を食べているところ。 | いま、 ひるごはん を たべて いる ところ。 | ima, hirugohan o tabete iru tokoro.
+今、昼ご飯を食べているところだ。 | いま、 ひるごはん を たべて いる ところ だ。 | ima, hirugohan o tabete iru tokoro da.
+今、昼ご飯を食べているよ。 | いま、 ひるごはん を たべて いる よ。 | ima, hirugohan o tabete iru yo.
+今、昼ご飯を食べているところだよ。 | いま、 ひるごはん を たべて いる ところ だ よ。 | ima, hirugohan o tabete iru tokoro da yo.
+今、昼ご飯を食べているんだ。 | いま、 ひるごはん を たべて いる ん だ。 | ima, hirugohan o tabete iru n da.
+
+## n2-time/ni-shitagatte
+にしたがって・に伴って | にしたがって・にともなって | (label: no romaji)
+増えるにしたがって | ふえる にしたがって | fueru nishitagatte
+減るに伴って | へる にともなって | heru nitomonatte
+変化にしたがって | へんか にしたがって | henka nishitagatte
+増加に伴って | ぞうか にともなって | zouka nitomonatte
+工事に伴って | こうじ にともなって | kouji nitomonatte
+指示に従って | しじ に したがって | shiji ni shitagatte
+暖かくなるにしたがって、花見の客が増えてきた。 | あたたかく なる にしたがって、 はなみ の きゃく が ふえて きた。 | atatakaku naru nishitagatte, hanami no kyaku ga fuete kita.
+暖かくなるにしたがって、花見の客が増えてきました。 | あたたかく なる にしたがって、 はなみ の きゃく が ふえて きました。 | atatakaku naru nishitagatte, hanami no kyaku ga fuete kimashita.
+仕事が増えるにしたがって、休みが少なくなりました。 | しごと が ふえる にしたがって、 やすみ が すくなく なりました。 | shigoto ga fueru nishitagatte, yasumi ga sukunaku narimashita.
+仕事が増えるにしたがって、休みが少なくなった。 | しごと が ふえる にしたがって、 やすみ が すくなく なった。 | shigoto ga fueru nishitagatte, yasumi ga sukunaku natta.
+北へ行くにしたがって、雪が深くなる。 | きた へ いく にしたがって、 ゆき が ふかく なる。 | kita e iku nishitagatte, yuki ga fukaku naru.
+北へ行くにしたがって、雪が深くなります。 | きた へ いく にしたがって、 ゆき が ふかく なります。 | kita e iku nishitagatte, yuki ga fukaku narimasu.
+社会の変化にしたがって、言葉も変わっていく。 | しゃかい の へんか にしたがって、 ことば も かわって いく。 | shakai no henka nishitagatte, kotoba mo kawatte iku.
+社会の変化にしたがって、言葉も変わっていきます。 | しゃかい の へんか にしたがって、 ことば も かわって いきます。 | shakai no henka nishitagatte, kotoba mo kawatte ikimasu.
+説明書に従って、テーブルを作った。 | せつめいしょ に したがって、 テーブル を つくった。 | setsumeisho ni shitagatte, teeburu o tsukutta.
+説明書に従って、テーブルを作りました。 | せつめいしょ に したがって、 テーブル を つくりました。 | setsumeisho ni shitagatte, teeburu o tsukurimashita.
+医者の指示に従って、毎朝薬を飲んでいます。 | いしゃ の しじ に したがって、 まいあさ くすり を のんで います。 | isha no shiji ni shitagatte, maiasa kusuri o nonde imasu.
+医者の指示に従って、毎朝薬を飲んでいる。 | いしゃ の しじ に したがって、 まいあさ くすり を のんで いる。 | isha no shiji ni shitagatte, maiasa kusuri o nonde iru.
+会社のルールに従って、全員がヘルメットをかぶっている。 | かいしゃ の ルール に したがって、 ぜんいん が ヘルメット を かぶって いる。 | kaisha no ruuru ni shitagatte, zen'in ga herumetto o kabutte iru.
+会社のルールに従って、全員がヘルメットをかぶっています。 | かいしゃ の ルール に したがって、 ぜんいん が ヘルメット を かぶって います。 | kaisha no ruuru ni shitagatte, zen'in ga herumetto o kabutte imasu.
+地震の際は、先生の言うことに従ってください。 | じしん の さい は、 せんせい の いう こと に したがって ください。 | jishin no sai wa, sensei no iu koto ni shitagatte kudasai.
+人口の増加に伴って、新しい家がたくさん建てられた。 | じんこう の ぞうか にともなって、 あたらしい いえ が たくさん たてられた。 | jinkou no zouka nitomonatte, atarashii ie ga takusan taterareta.
+人口の増加に伴って、新しい家がたくさん建てられました。 | じんこう の ぞうか にともなって、 あたらしい いえ が たくさん たてられました。 | jinkou no zouka nitomonatte, atarashii ie ga takusan tateraremashita.
+生活が便利になるに伴って、歩く人が減った。 | せいかつ が べんり に なる にともなって、 あるく ひと が へった。 | seikatsu ga benri ni naru nitomonatte, aruku hito ga hetta.
+生活が便利になるに伴って、歩く人が減りました。 | せいかつ が べんり に なる にともなって、 あるく ひと が へりました。 | seikatsu ga benri ni naru nitomonatte, aruku hito ga herimashita.
+引っ越しに伴って、電話番号が変わりました。 | ひっこし にともなって、 でんわ ばんごう が かわりました。 | hikkoshi nitomonatte, denwa bangou ga kawarimashita.
+引っ越しに伴って、電話番号が変わった。 | ひっこし にともなって、 でんわ ばんごう が かわった。 | hikkoshi nitomonatte, denwa bangou ga kawatta.
+工事に伴い、駅の北改札は使えません。 | こうじ にともない、 えき の きた かいさつ は つかえません。 | kouji nitomonai, eki no kita kaisatsu wa tsukaemasen.
+客が増えるにつれて、店がにぎやかになった。 | きゃく が ふえる につれて、 みせ が にぎやか に なった。 | kyaku ga fueru nitsurete, mise ga nigiyaka ni natta.
+客が増えるにしたがって、店を大きくしていった。 | きゃく が ふえる にしたがって、 みせ を おおきく して いった。 | kyaku ga fueru nishitagatte, mise o ookiku shite itta.
+このいす、健太くんが作ったの？ | この いす、 けんたくん が つくった の？ | kono isu, kenta-kun ga tsukutta no?
+うん。説明書に従って作ったよ。 | うん。 せつめいしょ に したがって つくった よ。 | un. setsumeisho ni shitagatte tsukutta yo.
+でも、ちょっと曲がってない？ | でも、 ちょっと まがって ない？ | demo, chotto magatte nai?
+うん。足が一本残ってるんだよね。 | うん。 あし が いっぽん のこってる ん だ よ ね。 | un. ashi ga ippon nokotteru n da yo ne.
+大きくなるにしたがって | おおきく なる にしたがって | ookiku naru nishitagatte
+大きくなるにしたがい | おおきく なる にしたがい | ookiku naru nishitagai
+大きくなっていくにしたがって | おおきく なって いく にしたがって | ookiku natte iku nishitagatte
+大きくなっていくにしたがい | おおきく なって いく にしたがい | ookiku natte iku nishitagai
+変化に伴って | へんか にともなって | henka nitomonatte
+変化に伴い | へんか にともない | henka nitomonai
+に伴って | にともなって | nitomonatte
+に伴い | にともない | nitomonai
+従って | したがって | shitagatte
+従い | したがい | shitagai
+夜が遅くなるにしたがって、客が減っていった。 | よる が おそく なる にしたがって、 きゃく が へって いった。 | yoru ga osoku naru nishitagatte, kyaku ga hette itta.
+
+## n2-time/ni-tsuke
+につけ | につけ | (label: no romaji)
+写真を見るにつけ | しゃしん を みる につけ | shashin o miru nitsuke
+何か | なにか | nanika
+何かにつけ·何かにつけて | なにか につけ · なにか につけて | nanika nitsuke · nanika nitsukete
+いいにつけ悪いにつけ | いい につけ わるい につけ | ii nitsuke warui nitsuke
+この写真を見るにつけ、楽しかった旅行を思い出す。 | この しゃしん を みる につけ、 たのしかった りょこう を おもいだす。 | kono shashin o miru nitsuke, tanoshikatta ryokou o omoidasu.
+この写真を見るにつけ、楽しかった旅行を思い出します。 | この しゃしん を みる につけ、 たのしかった りょこう を おもいだします。 | kono shashin o miru nitsuke, tanoshikatta ryokou o omoidashimasu.
+彼女の歌を聞くにつけ、素晴らしい歌手だと思う。 | かのじょ の うた を きく につけ、 すばらしい かしゅ だ と おもう。 | kanojo no uta o kiku nitsuke, subarashii kashu da to omou.
+彼女の歌を聞くにつけ、素晴らしい歌手だと思います。 | かのじょ の うた を きく につけ、 すばらしい かしゅ だ と おもいます。 | kanojo no uta o kiku nitsuke, subarashii kashu da to omoimasu.
+母の手紙を読むにつけ、早く国に帰りたくなります。 | はは の てがみ を よむ につけ、 はやく くに に かえりたく なります。 | haha no tegami o yomu nitsuke, hayaku kuni ni kaeritaku narimasu.
+母の手紙を読むにつけ、早く国に帰りたくなる。 | はは の てがみ を よむ につけ、 はやく くに に かえりたく なる。 | haha no tegami o yomu nitsuke, hayaku kuni ni kaeritaku naru.
+将来のことを考えるにつけ、不安になる。 | しょうらい の こと を かんがえる につけ、 ふあん に なる。 | shourai no koto o kangaeru nitsuke, fuan ni naru.
+将来のことを考えるにつけ、不安になります。 | しょうらい の こと を かんがえる につけ、 ふあん に なります。 | shourai no koto o kangaeru nitsuke, fuan ni narimasu.
+祖母は何かにつけ電話をくれる。 | そぼ は なにか につけ でんわ を くれる。 | sobo wa nanika nitsuke denwa o kureru.
+祖母は何かにつけ電話をくれます。 | そぼ は なにか につけ でんわ を くれます。 | sobo wa nanika nitsuke denwa o kuremasu.
+先輩は何かにつけて私を助けてくれました。 | せんぱい は なにか につけて わたし を たすけて くれました。 | senpai wa nanika nitsukete watashi o tasukete kuremashita.
+先輩は何かにつけて私を助けてくれた。 | せんぱい は なにか につけて わたし を たすけて くれた。 | senpai wa nanika nitsukete watashi o tasukete kureta.
+隣の人は何かにつけて文句を言ってくる。 | となり の ひと は なにか につけて もんく を いって くる。 | tonari no hito wa nanika nitsukete monku o itte kuru.
+隣の人は何かにつけて文句を言ってきます。 | となり の ひと は なにか につけて もんく を いって きます。 | tonari no hito wa nanika nitsukete monku o itte kimasu.
+いいにつけ悪いにつけ、子供は親に似るものだ。 | いい につけ わるい につけ、 こども は おや に にる もの だ。 | ii nitsuke warui nitsuke, kodomo wa oya ni niru mono da.
+この歌を聞くにつけ、父を思い出す。 | この うた を きく につけ、 ちち を おもいだす。 | kono uta o kiku nitsuke, chichi o omoidasu.
+この歌を聞くたびに、一緒に歌う。 | この うた を きく たび に、 いっしょ に うたう。 | kono uta o kiku tabi ni, issho ni utau.
+またお母さんから荷物？ | また おかあさん から にもつ？ | mata okaasan kara nimotsu?
+うん。何かにつけて野菜を送ってくれるんだ。 | うん。 なにか につけて やさい を おくって くれる ん だ。 | un. nanika nitsukete yasai o okutte kureru n da.
+いいお母さんだね。 | いい おかあさん だ ね。 | ii okaasan da ne.
+うん。でも、今日は魚が六匹だよ。 | うん。 でも、 きょう は さかな が ろっぴき だ よ。 | un. demo, kyou wa sakana ga roppiki da yo.
+聞くにつけ | きく につけ | kiku nitsuke
+聞くにつけて | きく につけて | kiku nitsukete
+たびに | たび に | tabi ni
+たび | たび | tabi
+何かにつけ | なにか につけ | nanika nitsuke
+何かにつけて | なにか につけて | nanika nitsukete
+古い学校を見るにつけ、友達に会いたくなる。 | ふるい がっこう を みる につけ、 ともだち に あいたく なる。 | furui gakkou o miru nitsuke, tomodachi ni aitaku naru.
+古い学校を見るにつけて、友達に会いたくなる。 | ふるい がっこう を みる につけて、 ともだち に あいたく なる。 | furui gakkou o miru nitsukete, tomodachi ni aitaku naru.
 
 ## read/shop-sign
 本日休業 | ほんじつ きゅうぎょう | honjitsu kyuugyou

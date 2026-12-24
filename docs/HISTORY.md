@@ -433,6 +433,12 @@ Content rules: `content/STYLE.md`. Before changing the reading engine (`lib/roma
   - Levels: もの・もん and ばかりに are N3 (Bunpro); せいか is on JLPT Sensei's N2 list only.
   - Checked: 1,069 tests, typecheck, lint, build; all 11 lessons at 375 px; the accessibility sweep on two lessons, no findings.
   - For a native speaker: 本日の営業は九時にて終了いたします; 上は on casual lines (走るしかないよ); 地震を契機に、建物に関する法律が厳しくなった; 急な話だけに; 誰も食べてくれないなら、作ったかいがない; ここに車を止めていいということにはならない.
+- **JLPT Phase 3, unit 二十二 `n2-time` (2026-12-24):** 10 lessons, 19 topics: 際に/に際して, にあたって/に先立って, て以来/ぶりに, stem + 次第, か〜ないかのうちに/かと思ったら, ところに/ところへ, 途中で/がけに, つつ/つつも/ながらも/つつある, にしたがって/に伴って, につけ. The "nearly" ところだった is a note in `tokoro-ni`.
+  - One Opus writer, one Sonnet review (6 errors, 10 should-fix, 8 polish), applied except とこ in one answer (it doesn't resolve).
+  - No cloze cards for 際に, に際して, にあたって, に先立って, て以来, かと思ったら, ところに and がけに: とき, から or each other fit every gap. The quizzes cover them. 94 cards left in the unit.
+  - `lib/words.ts` resolves がけ after a stem. 次第 straight after a noun of action (到着次第) is mentioned; "depending on" comes with `n2-conditions/shidai-de`.
+  - Checked: 1,079 tests, typecheck, lint, build, check-words (28 known findings: に伴って, に先立って, わあ and others aren't in the common-words JMdict); all 10 lessons at 375 px; the accessibility sweep on two lessons, no findings.
+  - For a native speaker: 社会の変化にしたがって beside に伴って; 不便ながらも、田舎の生活は楽しい; 家を出ようとしたところに、母から電話があった; 高校を卒業して以来だね; 子供の際に as the ✗; whether パーティーを途中で帰った should be accepted.
 - **JLPT Phase 2, unit 十七 `n3-degree` (2026-12-22):** 12 lessons, 24 topics; checkpoint 56c28dd. (Units 十四–十六: under Next above.)
   - Written by Opus in October. The first review's findings file was lost with its session, so a fresh Sonnet reviewer read the unit again (8 errors, 18 should-fix, 9 polish); the orchestrating session applied them.
   - Four examples for each of the six adverbs, for いくら and for number + ほど; たとえ + い-adjective shown; the では and ばっかり forms accepted; a "Fix it" line that was good Japanese (歩きしかない) replaced; まったく no longer said to need a negative.

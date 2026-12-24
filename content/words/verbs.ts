@@ -254,4 +254,14 @@ export const VERBS: Word[] = [
   // Reasons, triggers and results (unit 二十一)
   verb("[生|う]まれる", "ichidan", "to be born", "people"),
   verb("[悩|なや]む", "godan", "to worry, to be troubled", "feelings"),
+  // Occasions, order and change (unit 二十二)
+  verb("[受|う]ける", "ichidan", "to take (a test); to receive; to catch", "school-work"),
+  verb("[申|もう]し[上|あ]げる", "ichidan", "to say (very humble, to customers and in speeches)", "language"),
+  verb("[届|とど]く", "godan", "to reach; to be delivered", "everyday"),
+  verb("ぶつかる", "godan", "to bump into, to collide with", "everyday"),
+  verb("[通|とお]る", "godan", "to pass, to go through", "travel"),
+  verb("[進|すす]める", "ichidan", "to move forward, to advance", "everyday"),
+  verb("かぶる", "godan", "to put on (the head), to wear (a hat); to be covered in", "shopping"),
+  verb("[従|したが]う", "godan", "to follow, to obey", "everyday"),
+  verb("[伴|ともな]う", "godan", "to come with, to involve; to accompany", "everyday"),
 ];

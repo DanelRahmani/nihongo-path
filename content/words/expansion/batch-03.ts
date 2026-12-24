@@ -16,7 +16,7 @@ export const BATCH_03: Word[] = [
   // skipped: 1297240 [作|さく] (mostly a suffix: 新作)
   x("1425790", "[仲間|なかま]", "noun", "companion, fellow, group of friends", "people"),
   x("1480210", "[反応|はんのう]", "noun", "reaction, response (する: to react)", "everyday"),
-  x("1482290", "[番号|ばんごう]", "noun", "number (in a series)", "numbers"),
+  // moved to the lessons (n2-time/ni-shitagatte): 1482290 [番号|ばんごう]
   x("1522750", "[本人|ほんにん]", "noun", "the person themselves, the person in question", "people"),
   // moved to the lessons (n4-plans/te-oku): 1543750 [予約|よやく]
   // moved to the lessons (n5-essentials/naide-kudasai): 1350110 [消|け]す
@@ -56,7 +56,7 @@ export const BATCH_03: Word[] = [
   x("1287070", "[国民|こくみん]", "noun", "the people of a country, citizens", "people"),
   x("1316340", "[時点|じてん]", "noun", "point in time, moment", "time"),
   x("1377590", "[正直|しょうじき]", "na-adj", "honest; honestly", "feelings"),
-  x("1405890", "[卒業|そつぎょう]", "noun", "graduation (する: to graduate)", "school-work"),
+  // moved to the lessons (n2-time/irai-buri): 1405890 [卒業|そつぎょう]
   // skipped: 1407450 [多|た] (prefix 'multi-')
   x("1410050", "[対策|たいさく]", "noun", "measures, countermeasure", "everyday"),
   x("1414650", "[大統領|だいとうりょう]", "noun", "president (of a country)", "people"),
@@ -69,7 +69,7 @@ export const BATCH_03: Word[] = [
   x("1085030", "トップ", "noun", "top, first place", "everyday"),
   x("1155110", "[以降|いこう]", "noun", "from … on, after (a time)", "time"),
   x("1189500", "[価格|かかく]", "noun", "price (formal)", "shopping"),
-  x("1193610", "[火|ひ]", "noun", "fire, flame", "nature"),
+  // moved to the lessons (n2-time/tsutsu): 1193610 [火|ひ]
   // moved to the lessons (n3-reasons/okage-sei): 1207230 [楽|らく]
   x("1213720", "[監督|かんとく]", "noun", "director, coach; supervision (する: to supervise)", "hobbies"),
   x("1251130", "[経営|けいえい]", "noun", "management of a business (する: to run a business)", "school-work"),
@@ -80,7 +80,7 @@ export const BATCH_03: Word[] = [
   x("1532310", "[明|あき]らか", "na-adj", "clear, obvious", "everyday"),
   // skipped: 1955900 [学|がく] (suffix-like '-ology'; learning sense is rare as a bare word)
   // skipped: 1957070 [良|りょう] (grade 'good'; the lessons write the adjective in kana)
-  x("1351730", "[詳|くわ]しい", "i-adj", "detailed; knowledgeable (about)", "everyday"),
+  // moved to the lessons (n2-time/shidai): 1351730 [詳|くわ]しい
   x("1157510", "[異|こと]なる", "verb", "to differ, to be different (formal)", "everyday", "godan"),
   x("1168650", "ちなみに", "conjunction", "by the way, incidentally", "language"),
   x("1599120", "[取引|とりひき]", "noun", "transaction, deal (する: to do business)", "school-work"),
@@ -222,7 +222,7 @@ export const BATCH_03: Word[] = [
   // moved to the lessons (n3-reasons/ni-yotte): 1348430 [小説|しょうせつ]
   x("1406060", "それでも", "conjunction", "even so, still", "language"),
   x("1447320", "[投票|とうひょう]", "noun", "vote (する: to vote)", "everyday"),
-  x("1491150", "[不安|ふあん]", "na-adj", "anxious; anxiety", "feelings"), // pos: was noun
+  // moved to the lessons (n2-time/ni-tsuke): 1491150 [不安|ふあん]
   // moved to the lessons (n5-essentials/no-nominaliser): 1553170 [旅行|りょこう]
   // skipped: 1247660 [軍|ぐん] (military term, mostly a suffix: 'army')
   // skipped: 1012840 やばい (slang: 'awful', 'amazing', 'risky')
@@ -232,7 +232,7 @@ export const BATCH_03: Word[] = [
   x("1579170", "[魂|たましい]", "noun", "soul, spirit", "feelings"),
   x("1427900", "[張|は]る", "verb", "to stretch, to spread; to put up (a tent)", "everyday", "godan"),
   // skipped: 1370860 たれ (artefact: spells the ending of たれる; the sauce sense is minor)
-  x("1365990", "[進|すす]める", "verb", "to move forward, to advance", "everyday", "ichidan"),
+  // moved to the lessons (n2-time/tsutsu): 1365990 [進|すす]める
   // moved to the lessons (n3-attitude/you-ni-mieru): 1170650 [隠|かく]す
   x("1078830", "テーマ", "noun", "theme, topic", "school-work"),
   // skipped: 1094900 ハイ (na-adj 'high (spirits)': a katakana artefact of はい 'yes' and 'high-' compounds)

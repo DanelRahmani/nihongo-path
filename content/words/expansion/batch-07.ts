@@ -7,7 +7,7 @@ export const BATCH_07: Word[] = [
   x("1580700", "[人数|にんずう]", "noun", "number of people", "people"),
   x("2164660", "さっぽろ", "noun", "Sapporo (city in Hokkaido)", "places"),
   x("2164730", "[新潟|にいがた]", "noun", "Niigata (city and prefecture)", "places"),
-  x("1478370", "[伴|ともな]う", "verb", "to come with, to involve; to accompany", "everyday", "godan"),
+  // moved to the lessons (n2-time/ni-shitagatte): 1478370 [伴|ともな]う
   x("1457320", "トン", "noun", "tonne (1,000 kg)", "numbers"),
   x("1590970", "[完璧|かんぺき]", "na-adj", "perfect, flawless", "everyday"),
   // moved to the lessons (n5-essentials/hou-ga-ii): 1423000 [着|き]る
@@ -37,7 +37,7 @@ export const BATCH_07: Word[] = [
   x("1558330", "[列|れつ]", "noun", "line, row, queue", "everyday"),
   x("1049110", "コーナー", "noun", "corner; section (of a show or shop)", "places"),
   x("1158760", "[衣装|いしょう]", "noun", "costume, outfit", "shopping"),
-  x("1484330", "かぶる", "verb", "to put on (the head), to wear (a hat); to be covered in", "shopping", "godan"),
+  // moved to the lessons (n2-time/ni-shitagatte): 1484330 かぶる
   x("1269330", "のち", "noun", "later, afterwards (written); then (in weather forecasts)", "time"),
   x("1236690", "[恐|おそ]ろしい", "i-adj", "frightening, terrible", "feelings"),
   x("1552650", "たまる", "verb", "to pile up, to accumulate; to be saved", "everyday", "godan"),

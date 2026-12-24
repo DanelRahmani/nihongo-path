@@ -3962,6 +3962,221 @@ export const GRAMMAR: GrammarGroup[] = [
       },
     ],
   },
+  {
+    slug: "n2-time",
+    title: "Occasions, order and change",
+    topics: [
+      {
+        slug: "sai-ni",
+        pattern: "Verb, plain form + [際|さい]に · Noun + の + [際|さい]に · [際|さい]は",
+        meaning: "When, in notices, instructions and business: a formal とき.",
+        lesson: "n2-time/sai-ni",
+        jlpt: jlpt("N2", "JLPT Sensei lists it at N3."),
+        examples: [
+          { jp: "この カード は、 [本|ほん] を [借|か]りる {[際|さい] に} [必要|ひつよう] です。", en: "This card is needed when borrowing books.", register: "Polite" },
+          { jp: "[先月|せんげつ] [大阪|おおさか] に [出張|しゅっちょう] した {[際|さい] に}、 [大学|だいがく] の [先輩|せんぱい] に [会|あ]った。", en: "When I was in Osaka on business last month, I met someone who was a few years above me at university.", register: "Casual" },
+        ],
+      },
+      {
+        slug: "ni-saishite",
+        pattern: "Noun + に[際|さい]して · Verb, plain non-past + に[際|さい]して",
+        meaning: "On the occasion of something important (formal).",
+        lesson: "n2-time/sai-ni",
+        jlpt: jlpt("N2"),
+        examples: [
+          { jp: "[新|あたら]しい [店|みせ] を [始|はじ]める に{[際|さい]して}、 [銀行|ぎんこう] から お[金|かね] を [借|か]りました。", en: "On starting a new shop, I borrowed money from the bank.", register: "Polite" },
+          { jp: "[留学|りゅうがく] に{[際|さい]して}、 [両親|りょうしん] から [時計|とけい] を もらった。", en: "On the occasion of my going to study abroad, I was given a watch by my parents.", register: "Casual" },
+        ],
+      },
+      {
+        slug: "ni-atatte",
+        pattern: "Verb, plain non-past + にあたって · Noun + にあたって",
+        meaning: "On taking an important step.",
+        lesson: "n2-time/ni-atatte",
+        jlpt: jlpt("N2"),
+        examples: [
+          { jp: "[新|あたら]しい [仕事|しごと] を [始|はじ]める に{あたって}、 スーツ を [買|か]いました。", en: "On starting my new job, I bought a suit.", register: "Polite" },
+          { jp: "[家|いえ] を [建|た]てる に{あたって}、 [家族|かぞく] で [何度|なんど] も [話|はな]し[合|あ]った。", en: "When it came to building our house, we talked it over as a family many times.", register: "Casual" },
+        ],
+      },
+      {
+        slug: "ni-sakidatte",
+        pattern: "Noun + に[先立|さきだ]って · Verb, plain non-past + に[先立|さきだ]って",
+        meaning: "Ahead of, prior to an event (formal).",
+        lesson: "n2-time/ni-atatte",
+        jlpt: jlpt("N2"),
+        examples: [
+          { jp: "[会議|かいぎ] に{[先立|さきだ]って}、 [資料|しりょう] を メール で [送|おく]りました。", en: "Ahead of the meeting, I emailed everyone the documents.", register: "Polite" },
+          { jp: "[工事|こうじ] に{[先立|さきだ]って}、 [近所|きんじょ] の [人|ひと]たち に [説明|せつめい] が [行|おこな]われた。", en: "Prior to the building work, there was an explanation for the neighbours.", register: "Casual" },
+        ],
+      },
+      {
+        slug: "te-irai",
+        pattern: "Verb て form + [以来|いらい] · Noun + [以来|いらい]",
+        meaning: "Ever since: a state or habit that has gone on until now.",
+        lesson: "n2-time/irai-buri",
+        jlpt: jlpt("N2"),
+        examples: [
+          { jp: "[大学|だいがく] を [卒業|そつぎょう] して {[以来|いらい]}、 [彼|かれ] に は [一度|いちど] も [会|あ]って いません。", en: "I haven't seen him once since we graduated from university.", register: "Polite" },
+          { jp: "[日本|にほん] に [来|き]て {[以来|いらい]}、 [毎日|まいにち] [日記|にっき] を [書|か]いて いる。", en: "Ever since I came to Japan, I've kept a diary every day.", register: "Casual" },
+        ],
+      },
+      {
+        slug: "buri-ni",
+        pattern: "Length of time + ぶりに · Length of time + ぶりの + noun",
+        meaning: "For the first time in that long.",
+        lesson: "n2-time/irai-buri",
+        jlpt: jlpt("N2", "JLPT Sensei lists it at N3."),
+        examples: [
+          { jp: "[週末|しゅうまつ] は、 {[久|ひさ]しぶり に} [家族|かぞく] みんな で ご[飯|はん] を [食|た]べました。", en: "At the weekend the whole family had a meal together for the first time in ages.", register: "Polite" },
+          { jp: "[昨日|きのう]、 [五年|ごねん]{ぶり に} [兄|あに] に [会|あ]った。", en: "Yesterday I saw my older brother for the first time in five years.", register: "Casual" },
+        ],
+      },
+      {
+        slug: "stem-shidai",
+        pattern: "Verb stem + [次第|しだい]",
+        meaning: "As soon as it's done, I will … or please …",
+        lesson: "n2-time/shidai",
+        jlpt: jlpt("N3", "JLPT Sensei lists it at N2."),
+        examples: [
+          { jp: "[詳|くわ]しい こと が [分|わ]かり {[次第|しだい]}、 ご[連絡|れんらく] します。", en: "We will contact you as soon as we know the details.", register: "Polite" },
+          { jp: "[雨|あめ] が やみ {[次第|しだい]}、 [試合|しあい] を [始|はじ]める。", en: "We'll start the match as soon as the rain stops.", register: "Casual" },
+        ],
+      },
+      {
+        slug: "ka-nai-ka-no-uchi-ni",
+        pattern: "Verb, plain form + か + ない form + かのうちに",
+        meaning: "Barely had one thing happened when the next began.",
+        lesson: "n2-time/ka-nai-ka",
+        jlpt: jlpt("N2"),
+        examples: [
+          { jp: "「いただきます」 と [言|い]う か [言|い]わない {か の うち に}、 [子供|こども]たち は [食|た]べ[始|はじ]めました。", en: "The words “itadakimasu” were barely out when the children started eating.", register: "Polite" },
+          { jp: "ベル が [鳴|な]る か [鳴|な]らない {か の うち に}、 [学生|がくせい]たち は [教室|きょうしつ] を [出|で]て いった。", en: "The bell had barely rung when the students left the classroom.", register: "Casual" },
+        ],
+      },
+      {
+        slug: "ka-to-omottara",
+        pattern: "Verb た form + かと[思|おも]ったら / かと[思|おも]うと / かと[思|おも]えば",
+        meaning: "No sooner … than: a quick turn that surprises you.",
+        lesson: "n2-time/ka-nai-ka",
+        jlpt: jlpt("N2"),
+        examples: [
+          { jp: "[息子|むすこ] は [帰|かえ]って きた {か と [思|おも]う と}、 すぐ [遊|あそ]び に [行|い]って しまいました。", en: "My son had only just come home, and he was straight off out to play again.", register: "Polite" },
+          { jp: "[空|そら] が [暗|くら]く なった {か と [思|おも]ったら}、 [大雨|おおあめ] に なった。", en: "No sooner had the sky gone dark than it was pouring with rain.", register: "Casual" },
+        ],
+      },
+      {
+        slug: "tokoro-ni",
+        pattern: "Verb + ところに / ところへ · い-adjective + ところに",
+        meaning: "Just at that moment, someone or something came along.",
+        lesson: "n2-time/tokoro-ni",
+        jlpt: jlpt("N2"),
+        examples: [
+          { jp: "[道|みち] が [分|わ]からなくて [困|こま]って いた {ところ に}、 [駅員|えきいん] が [来|き]て くれました。", en: "I was stuck, not knowing the way, and just then a station attendant came to help me.", register: "Polite" },
+          { jp: "[出|で]かけよう と した {ところ に}、 [友達|ともだち] が [来|き]た。", en: "Just as I was about to go out, a friend turned up.", register: "Casual" },
+        ],
+      },
+      {
+        slug: "tochuu-de",
+        pattern: "Verb, plain non-past + [途中|とちゅう]で / に · Noun + の + [途中|とちゅう]で",
+        meaning: "On the way; partway through.",
+        lesson: "n2-time/tochuu-de",
+        jlpt: jlpt("N2", "JLPT Sensei lists it at N3."),
+        examples: [
+          { jp: "[駅|えき] へ [向|む]かう {[途中|とちゅう] で}、 [忘|わす]れ[物|もの] に [気|き]づきました。", en: "On the way to the station, I realised I'd forgotten something.", register: "Polite" },
+          { jp: "[映画|えいが] の {[途中|とちゅう] で}、 [眠|ねむ]って しまった。", en: "I fell asleep partway through the film.", register: "Casual" },
+        ],
+      },
+      {
+        slug: "gake-ni",
+        pattern: "Stem of [行|い]く, [帰|かえ]る, [来|く]る, [通|とお]る or [出|で]る + がけに",
+        meaning: "On one's way; just as one leaves.",
+        lesson: "n2-time/tochuu-de",
+        jlpt: jlpt("N2", "JLPT Sensei has no entry for がけに."),
+        examples: [
+          { jp: "[出|で]{がけ に} [電話|でんわ] が かかって きて、 バス に [遅|おく]れて しまいました。", en: "The phone went just as I was going out, and I missed my bus.", register: "Polite" },
+          { jp: "[会社|かいしゃ] の [帰|かえ]り{がけ に}、 スーパー に [寄|よ]った。", en: "On my way home from work, I stopped by the supermarket.", register: "Casual" },
+        ],
+      },
+      {
+        slug: "tsutsu",
+        pattern: "Verb stem + つつ",
+        meaning: "While (written): two things at once.",
+        lesson: "n2-time/tsutsu",
+        jlpt: jlpt("N2"),
+        examples: [
+          { jp: "みなさん の [意見|いけん] を [聞|き]き {つつ}、 [計画|けいかく] を [進|すす]めます。", en: "We will move forward with the plan while listening to what you all think.", register: "Polite" },
+          { jp: "[健康|けんこう] に [気|き] を つけ {つつ}、 [楽|たの]しく お[酒|さけ] を [飲|の]みたい。", en: "I want to enjoy a drink while still taking care of my health.", register: "Casual" },
+        ],
+      },
+      {
+        slug: "tsutsu-mo",
+        pattern: "Verb stem + つつ(も)",
+        meaning: "Even while: you know better, but …",
+        lesson: "n2-time/tsutsu",
+        jlpt: jlpt("N2"),
+        examples: [
+          { jp: "[悪|わる]い と [思|おも]い {つつ も}、 [妹|いもうと] の [日記|にっき] を [読|よ]んで しまいました。", en: "Even while feeling bad about it, I read my little sister's diary.", register: "Polite" },
+          { jp: "[体|からだ] に [悪|わる]い と [知|し]り {つつ も}、 [毎晩|まいばん] ラーメン を [食|た]べて しまう。", en: "Even though I know it's bad for me, I end up eating ramen every night.", register: "Casual" },
+        ],
+      },
+      {
+        slug: "nagara-mo",
+        pattern: "Verb stem, い-adjective or な-adjective + ながらも",
+        meaning: "Although, and yet.",
+        lesson: "n2-time/tsutsu",
+        jlpt: jlpt("N3"),
+        examples: [
+          { jp: "[緊張|きんちょう] し {ながら も}、 [最後|さいご] まで [上手|じょうず] に [話|はな]せました。", en: "Nervous as I was, I managed to speak well right to the end.", register: "Polite" },
+          { jp: "この [部屋|へや] は [狭|せま]い {ながら も}、 とても [明|あか]るい。", en: "This room is small, and yet it's very light.", register: "Casual" },
+        ],
+      },
+      {
+        slug: "tsutsu-aru",
+        pattern: "Verb stem + つつある",
+        meaning: "A change is under way (news, reports).",
+        lesson: "n2-time/tsutsu",
+        jlpt: jlpt("N2"),
+        examples: [
+          { jp: "[強|つよ]い [台風|たいふう] が [九州|きゅうしゅう] に [近|ちか]づき {つつ あります}。", en: "A strong typhoon is drawing closer to Kyushu.", register: "Polite" },
+          { jp: "この [町|まち] の [人口|じんこう] は [減|へ]り {つつ ある}。", en: "The population of this town is gradually shrinking.", register: "Casual" },
+        ],
+      },
+      {
+        slug: "ni-shitagatte",
+        pattern: "Verb of change, plain non-past + にしたがって · Noun of change + にしたがって · Rule or instructions + に[従|したが]って",
+        meaning: "As one thing changes, another does; following, in accordance with.",
+        lesson: "n2-time/ni-shitagatte",
+        jlpt: jlpt("N2", "JLPT Sensei lists it at N3."),
+        examples: [
+          { jp: "[仕事|しごと] が [増|ふ]える に{したがって}、 [休|やす]み が [少|すく]なく なりました。", en: "As my work increased, I got fewer and fewer days off.", register: "Polite" },
+          { jp: "[説明書|せつめいしょ] に {[従|したが]って}、 テーブル を [作|つく]った。", en: "I put the table together following the instructions.", register: "Casual" },
+        ],
+      },
+      {
+        slug: "ni-tomonatte",
+        pattern: "Verb, plain non-past + に[伴|ともな]って · Noun + に[伴|ともな]って",
+        meaning: "Along with a change or an event (formal).",
+        lesson: "n2-time/ni-shitagatte",
+        jlpt: jlpt("N2"),
+        examples: [
+          { jp: "[引|ひ]っ[越|こ]し に{[伴|ともな]って}、 [電話|でんわ] [番号|ばんごう] が [変|か]わりました。", en: "With the move, our phone number has changed.", register: "Polite" },
+          { jp: "[人口|じんこう] の [増加|ぞうか] に{[伴|ともな]って}、 [新|あたら]しい [家|いえ] が たくさん [建|た]てられた。", en: "With the increase in population, a lot of new houses were built.", register: "Casual" },
+        ],
+      },
+      {
+        slug: "ni-tsuke",
+        pattern: "Verb of seeing, hearing or thinking, plain non-past + につけ · [何|なに]かにつけ(て)",
+        meaning: "Whenever I see, hear or think of it, a feeling comes up; at every turn.",
+        lesson: "n2-time/ni-tsuke",
+        jlpt: jlpt("N2"),
+        examples: [
+          { jp: "[母|はは] の [手紙|てがみ] を [読|よ]む に{つけ}、 [早|はや]く [国|くに] に [帰|かえ]りたく なります。", en: "Whenever I read my mother's letters, I find myself longing to go home soon.", register: "Polite" },
+          { jp: "この [写真|しゃしん] を [見|み]る に{つけ}、 [楽|たの]しかった [旅行|りょこう] を [思|おも]い[出|だ]す。", en: "Whenever I see this photo, that happy trip comes back to me.", register: "Casual" },
+        ],
+      },
+    ],
+  },
 ];
 
 export const GRAMMAR_TOPICS: GrammarTopic[] = GRAMMAR.flatMap((g) => g.topics);

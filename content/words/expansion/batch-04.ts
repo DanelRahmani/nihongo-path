@@ -23,7 +23,7 @@ export const BATCH_04: Word[] = [
   x("1254480", "[穴|あな]", "noun", "hole", "everyday"),
   x("1555710", "[輪|わ]", "noun", "ring, circle, loop", "everyday"),
   // skipped: 1472630 [杯|さかずき] (rare reading; 杯 is mostly the counter はい)
-  x("1433030", "[通|とお]る", "verb", "to pass, to go through", "travel", "godan"),
+  // moved to the lessons (n2-time/tochuu-de): 1433030 [通|とお]る
   x("1592270", "[首|くび]", "noun", "neck", "body"),
   x("1593830", "[様々|さまざま]", "na-adj", "various, diverse", "everyday"),
   // moved to the lessons (n4-seeming/hazu): 1497980 [負|ま]ける
@@ -161,7 +161,7 @@ export const BATCH_04: Word[] = [
   x("1544590", "[余裕|よゆう]", "noun", "margin, room to spare", "everyday"),
   x("1583870", "[平均|へいきん]", "noun", "average (する: to average out)", "numbers"),
   x("2648780", "[品|ひん]", "noun", "elegance, class, refinement", "everyday"),
-  x("1457200", "[届|とど]く", "verb", "to reach; to be delivered", "everyday", "godan"),
+  // moved to the lessons (n2-time/shidai): 1457200 [届|とど]く
   x("1357990", "[触|ふ]れる", "verb", "to touch; to mention", "everyday", "ichidan"),
   x("1151230", "[悪|あく]", "noun", "evil", "everyday"),
   x("1342050", "[巡|めぐ]る", "verb", "to go around; to revolve around", "travel", "godan"),

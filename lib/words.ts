@@ -37,6 +37,9 @@ export const FUNCTION_WORDS = new Set([
   // につき (owing to) and にて (at, by) in notices; からといって and だからといって (just because), one word because いって alone would
   // show [行|い]く.
   ..."につき にて からといって だからといって".split(" "),
+  // にあたって and にあたり (on taking a step), にしたがって and にしたがい (as … changes), につけ and につけて (whenever I see …),
+  // and つつ (written ながら), which stands apart from the stem as ながら does: [考|かんが]え つつ, つつ も, つつ ある.
+  ..."にあたって にあたり にしたがって にしたがい につけ につけて つつ".split(" "),
   // あろう (であろう, the written だろう): ある's old volitional, which the engine doesn't build.
   "あろう",
 ]);
@@ -412,6 +415,8 @@ export const KANA_CHOICES: Record<string, Jp> = {
   いって: "[行|い]く",
   いった: "[行|い]く",
   きて: "[来|く]る",
+  // [帰|かえ]って き [次第|しだい].
+  き: "[来|く]る",
   きます: "[来|く]る",
   きました: "[来|く]る",
   きません: "[来|く]る",
@@ -420,8 +425,8 @@ export const KANA_CHOICES: Record<string, Jp> = {
   とき: "[時|とき]",
 };
 
-/** Suffixes that follow a verb's ます stem: [読|よ]み[方|かた] (how to read), [忘|わす]れがち (tend to), [疲|つか]れ[気味|ぎみ] (a bit). */
-const STEM_SUFFIXES = new Set(["方|かた", "がち|がち", "気味|ぎみ"]);
+/** Suffixes that follow a verb's ます stem: [読|よ]み[方|かた] (how to read), [忘|わす]れがち (tend to), [疲|つか]れ[気味|ぎみ] (a bit), [帰|かえ]りがけ (on the way). */
+const STEM_SUFFIXES = new Set(["方|かた", "がち|がち", "気味|ぎみ", "がけ|がけ"]);
 
 /** Titles that follow a name like a suffix: [山田|やまだ]-[先生|せんせい]. */
 const TITLES = new Set(["先生", "先輩", "部長", "社長"]);

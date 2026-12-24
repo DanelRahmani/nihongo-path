@@ -416,6 +416,10 @@ Content rules: `content/STYLE.md`. Before changing the reading engine (`lib/roma
   - Checker (`lib/quiz.ts`): a keyboard's kanji for grammar nouns, すぎ, ほしい, helper verbs after て and keigo verbs (致し, 頂き, 仰る), and the ている contraction. Resolver (`lib/words.ts`): contractions (ちゃ, なきゃ, ちゃう, とく), たり, すぎる, stem compounds, そう, やすい/にくい, がる. `registerOf` gives lines ending in かも, かな, かしら, らしい, みたい the casual register.
   - 205 expansion words moved into the lessons (`MOVED_TO_LESSONS`); 135 new kanji. Test changes: the More words floor and order checks, the search-split ratio (a third), the word-lessons ceiling (40 KB), the vitest timeout (20 s); no new tests beyond the engine's golden rows.
 
+- **JLPT Phase 3 (N2), step 0 and preparation (2026-12-24):** brief `docs/PLAN-jlpt-phase3.md`, inventory `docs/jlpt-phase3-inventory.md`; all 108 lessons (units 二十–二十七) approved by the owner.
+  - The word card's lesson links in `/dictionary-data.json` are an array in the order of `words`, each lesson a step from the one before: 63,983 → 33,008 bytes, the 64 KB cap unchanged. All 1,109 words show the same links as the build before.
+  - A copy of the file cached before the change still gives a working card (meaning, reading, kanji), without "In other lessons" until the new file loads; the old code with the new file does the same. Checked in a browser with the old format served.
+  - `KANJI_NUMERALS` goes to 二十七. The writer spec has a section on N2 points.
 - **JLPT Phase 2, unit 十七 `n3-degree` (2026-12-22):** 12 lessons, 24 topics; checkpoint 56c28dd. (Units 十四–十六: under Next above.)
   - Written by Opus in October. The first review's findings file was lost with its session, so a fresh Sonnet reviewer read the unit again (8 errors, 18 should-fix, 9 polish); the orchestrating session applied them.
   - Four examples for each of the six adverbs, for いくら and for number + ほど; たとえ + い-adjective shown; the では and ばっかり forms accepted; a "Fix it" line that was good Japanese (歩きしかない) replaced; まったく no longer said to need a negative.

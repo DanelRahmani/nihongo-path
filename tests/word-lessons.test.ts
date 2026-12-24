@@ -48,10 +48,13 @@ describe("the word card's lesson links", () => {
   it("points every entry at valid lessons, each listed once, in path order", () => {
     expect(new Set(links.list.map(([k]) => k)).size).toBe(links.list.length);
     expect(inOrder(links.list.map(([k]) => k))).toBe(true);
-    for (const ids of Object.values(links.words)) {
-      for (const i of ids) expect(links.list[i]).toBeDefined();
-      expect(inOrder(ids.map((i) => links.list[i][0]))).toBe(true);
-    }
+    expect(links.words).toHaveLength(WORDS.length);
+    WORDS.forEach((w, n) => {
+      const steps = links.words[n] || [];
+      const found = hrefs(w).map((h) => h.replace("/learn/", ""));
+      expect(found, w.jp).toHaveLength(steps.length);
+      expect(inOrder(found), w.jp).toBe(true);
+    });
     const title = new Map(ALL_LESSONS.map((l) => [l.key, l.lesson.title]));
     for (const [key, t] of links.list) expect(t).toBe(title.get(key));
   });

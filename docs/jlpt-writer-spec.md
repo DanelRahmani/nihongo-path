@@ -41,6 +41,15 @@ Same order as the exemplar:
 - Where you are not sure a sentence is natural, or that an answer list is complete, add `needsReview: "<the reason>"`. Don't guess, and don't flag what you are sure of.
 - Two points share one lesson only where the contrast is the lesson.
 
+## N2 points (Phase 3)
+
+- Many are written, formal or fixed to a few verbs. Say which: where a learner meets it (news, notices, essays, business mail, conversation), and name the everyday equivalent. Don't call a point "formal" or "only written" unless you are sure.
+- Give `alt` only where both registers are natural for that pattern. An essay-only pattern doesn't need a casual line; a casual-only one (っこない, もんか, っけ) doesn't need a polite one.
+- Contrast with the N3 or N4 look-alike already taught (the inventory's "builds on" column) with a link, and don't teach that one again. Say what each can and can't do only as far as a reference supports it.
+- State the restrictions that decide the test questions: what may follow (no request or intention after ものの, a result out of the ordinary after だけあって…), and what it attaches to.
+- A lesson with three or more points still needs four examples per point. If that makes it too long to read, split it and report the new slug.
+- JLPT Sensei-only points are tagged N2 with the note "Not on Bunpro's lists; JLPT Sensei lists it at N2."
+
 ## What reviewers kept finding (avoid them)
 
 - Sub-patterns with fewer than 4 examples.
@@ -49,7 +58,7 @@ Same order as the exemplar:
 - English that fits another pattern as well as the taught one: make the English carry the nuance ("I've gone and left…", "It's been decided that…", "I hear…").
 - Unnatural or textbook-only lines (帰ったとき for a future promise, 分からなければ declared impossible): if unsure, flag it.
 - Lines ending in `…。` (it prints as "...." in the romaji): end with … alone.
-- Vocabulary above the level (N2 words in N3 points) unless the point needs it.
+- Vocabulary above the point's level (N2 words in N3 points; N1 words anywhere) unless the point needs it. Prefer words the lessons already have.
 - A grammar verb written in kana (いく in わけにはいかない) that a keyboard turns into kanji: fold it narrowly in `lib/quiz.ts` (only right after the idiom's own words), or the right answer is marked wrong in the quiz, the cloze and the polite ↔ casual drills alike.
 - Cloze cards another pattern fits (けど for のに, から for し, と for ば, ばかり for ところ, the plain polite verb for keigo): exclude the card in `content/cloze-exclusions.ts` with the reason, rather than accepting the other pattern in `CLOZE_ALSO`, so the card still tests the point. `CLOZE_ALSO` is for true variants the lesson teaches (よう/みたい, かも/かもしれない). Check every card against the look-alikes of its pattern, not only the obvious one: 間に for うちに ("while still …" cards), と for たびに (verb lines), あとで for た上で, ごとに for たびに on noun lines, 一方だ for ばかりだ.
 - A suffix a keyboard writes in kanji (ごとに → 毎に, おきに → 置きに) is folded in `lib/quiz.ts` as a suffix after a number or noun, not as a whole word.
@@ -76,7 +85,7 @@ Same order as the exemplar:
 
 ## Integration (you do it, then run the checks)
 
-- **Unit**: a new unit goes at the end of `UNITS` in `content/units.ts` (slug, `kind: "grammar"`, title, a short `titleJp` in 常用 kanji with ruby, description) with `content/lessons/<unit-slug>.ts`. Otherwise append to the existing file. `KANJI_NUMERALS` goes to 十三; a unit beyond needs it extended.
+- **Unit**: a new unit goes at the end of `UNITS` in `content/units.ts` (slug, `kind: "grammar"`, title, a short `titleJp` in 常用 kanji with ruby, description) with `content/lessons/<unit-slug>.ts`. Otherwise append to the existing file. `KANJI_NUMERALS` goes to 二十七; a unit beyond needs it extended.
 - **Words**: every word of every Japanese line must resolve (`tests/words.test.ts`).
   - Prefer words already in `content/words/{nouns,verbs,describing,other}.ts`.
   - A new word goes into the fitting file with a short British-English meaning, the right verb class and a topic.
@@ -93,7 +102,7 @@ Same order as the exemplar:
 ## Checks
 
 - `npx vitest run`. Expected snapshot changes: `tests/__snapshots__/corpus.txt` (only your lines added, nothing existing changed, romaji right), the cloze counts in `tests/cloze.test.ts`, the placement snapshot. Accept with `-u` only after reading the diff.
-- `tests/word-lessons.test.ts`'s size ceiling may be raised in 4 KB steps; say so.
+- `tests/word-lessons.test.ts`'s size ceiling (64 KB) stays: the index was packed smaller for Phase 3. Report it if it's reached.
 - A test failing only because words left the More words deck: report it, don't change it.
 - Add no new tests. Don't weaken any other test; if one seems wrong, report it.
 - `npx tsc --noEmit` and `npm run lint` clean. Don't run `npm run build` (the orchestrator does).

@@ -17,6 +17,15 @@ export interface KanjiInfo extends Kanji {
   special: string[];
 }
 
+/**
+ * `list` names each lesson once. `words[i]` holds the lessons of the data's `words[i]` as places in `list`, the first
+ * as it is and each later one as the distance from the one before; 0 for a word no lesson line uses.
+ */
+export interface WordLessonLinks {
+  list: [key: string, title: string][];
+  words: (number[] | 0)[];
+}
+
 export interface DictionaryData {
   /** The data's licence and sources (/credits). */
   licence?: string;
@@ -26,16 +35,19 @@ export interface DictionaryData {
   names: Jp[];
   kanji: KanjiInfo[];
   /**
-   * The lessons whose lines use each lesson word, keyed by entry id (`${jp}#${pos}`), as indices into `list`
-   * (lib/word-lessons.ts packs it): the word card's "In the lessons".
+   * The lessons whose lines use each lesson word, in the order of `words` (lib/word-lessons.ts packs it): the word
+   * card's "In the lessons".
    */
-  lessons?: { list: [key: string, title: string][]; words: Record<string, number[]> };
+  lessons?: WordLessonLinks;
 }
 
 /** The lessons that use a dictionary entry, as links, in path order; none for a word outside the lessons. */
 export function lessonsOf(word: Word, data: DictionaryData): { href: string; title: string }[] {
-  const ids = data.lessons?.words[`${word.jp}#${word.pos}`] ?? [];
-  return ids.flatMap((i) => {
+  // A copy cached before the links were packed in word order has no entry here: the card then shows no lessons.
+  const steps = data.lessons?.words[data.words.indexOf(word)] || [];
+  let i = 0;
+  return steps.flatMap((step) => {
+    i += step;
     const lesson = data.lessons?.list[i];
     return lesson ? [{ href: `/learn/${lesson[0]}`, title: lesson[1] }] : [];
   });

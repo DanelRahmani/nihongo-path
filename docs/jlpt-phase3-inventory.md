@@ -11,7 +11,7 @@ Sources: bunpro.jp/grammar_points (N2 section, 221 points) and jlptsensei.com/jl
 
 The plan also takes 39 Bunpro N3 points that Phase 2 marked optional or skipped, and the N2 points only JLPT Sensei lists.
 
-## Unit plan (108 lessons; waiting for approval)
+## Unit plan (108 lessons, approved by the owner 2026-12-24)
 
 B = Bunpro, S = JLPT Sensei. Existing lessons a lesson builds on, or must be contrasted with, are in the last column. Slugs are fixed once a unit is written.
 

@@ -1,6 +1,7 @@
 import type { Block, Jp, Word } from "@/content/types";
 import { ALL_LESSONS } from "@/content/units";
 import { NAMES, WORDS } from "@/content/words";
+import type { WordLessonLinks } from "@/lib/lookup";
 import { plainOf } from "@/lib/markup";
 import { buildIndex, lineWords, resolveWord } from "@/lib/words";
 
@@ -97,19 +98,15 @@ function cardLessons(): Map<string, string[]> {
   return lessons;
 }
 
-/** The lessons a word card can link: each lesson as [key, title], and each entry's lessons as indices into it. */
-export interface WordLessonLinks {
-  list: [key: string, title: string][];
-  words: Record<string, number[]>;
-}
-
-/** cardLessons() packed for /dictionary-data.json: only lessons some word uses, each title once. Build time only. */
+/** cardLessons() packed for /dictionary-data.json, in the order of WORDS: only lessons some word uses, each title once. Build time only. */
 export function wordLessonLinks(): WordLessonLinks {
   const byEntry = cardLessons();
   const used = inPathOrder([...byEntry.values()].flat());
   const index = new Map(used.map((k, i) => [k, i]));
   const title = new Map(ALL_LESSONS.map((l) => [l.key, l.lesson.title]));
-  const words: Record<string, number[]> = {};
-  for (const [id, lessons] of byEntry) words[id] = lessons.map((k) => index.get(k)!);
+  const words = WORDS.map((w) => {
+    const places = byEntry.get(entryId(w))?.map((k) => index.get(k)!);
+    return places ? places.map((p, i) => (i === 0 ? p : p - places[i - 1])) : 0;
+  });
   return { list: used.map((k) => [k, title.get(k)!]), words };
 }

@@ -5,6 +5,8 @@
 // its new contents, and every page and payload that named it is updated: build files are cached as immutable (by the
 // host and the service worker), so a changed file must not keep its old name. Exits 1 when the scan missed content
 // (a lesson kanji or a drill kana absent) or a page still names an old stylesheet.
+// Skipped on Vercel: since Next 16.5 its adapter collects the stylesheets during `next build`, before this runs, so the
+// renamed ones are never deployed and every page loses its styles (BACKLOG.md).
 import { createHash } from "node:crypto";
 import { readdirSync, readFileSync, statSync, unlinkSync, writeFileSync } from "node:fs";
 import { basename, dirname, join } from "node:path";
@@ -19,6 +21,11 @@ function files(dir: string): string[] {
     const path = join(dir, name);
     return statSync(path).isDirectory() ? files(path) : [path];
   });
+}
+
+if (process.env.VERCEL || process.env.NEXT_ADAPTER_PATH) {
+  console.log("Fonts not trimmed: Vercel has already collected the stylesheets.");
+  process.exit(0);
 }
 
 const out = process.argv[2] ?? fileURLToPath(new URL("../../out", import.meta.url));
